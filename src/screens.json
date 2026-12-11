@@ -10,28 +10,6 @@
     "source": "f-armed.png",
     "sourceSha256": "90a3db67f7eaf2c3cf8b7e27dfd4f3ee7d8ee9a2844ca882be9c605c5de67c33"
   },
-  "lock": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880,
-      1320
-    ],
-    "source": "f-lock-peach.png",
-    "sourceSha256": "8ea248a34073f96ed5f8dbc5387cf79864307e4ac902b32e5980c8884e1acf47"
-  },
-  "home": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880,
-      1320
-    ],
-    "source": "f-home-peach.png",
-    "sourceSha256": "e9e417931b410c747bc3e03c4b3af40e0aeb8c0340a0d52521bca8489e89513e"
-  },
   "now": {
     "width": 1320,
     "height": 2868,
@@ -42,17 +20,6 @@
     ],
     "source": "f-now.png",
     "sourceSha256": "e53f5ee4d27a969e23cce2d5232120b11367fd4558d6d732320898d8eb0504a4"
-  },
-  "moving": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880,
-      1320
-    ],
-    "source": "f-keepmoving-28.png",
-    "sourceSha256": "b97b88792fbc4f388811342ff413cff26e888177f05f3aef9fa989a27161d30f"
   },
   "out": {
     "width": 1320,
@@ -87,28 +54,6 @@
     "source": "f-routines.png",
     "sourceSha256": "9864683ce4fed9200a7b0750b09cfb8301dd498fddf3b240e7dc1d910756e962"
   },
-  "arrive": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880,
-      1320
-    ],
-    "source": "f-confirm-destination-statusbar.png",
-    "sourceSha256": "87d7640963dbae7d258e39a5caa760229a62f7a8dcf2af498bd1a4ffab7acec7"
-  },
-  "saved": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880,
-      1320
-    ],
-    "source": "f-savedtrips-plus-statusbar.png",
-    "sourceSha256": "4f80fefce891e5a1af097dddce166bcb009e4b6e1dda39616673e470e37f7262"
-  },
   "set-card": {
     "width": 1320,
     "height": 1040,
@@ -124,6 +69,92 @@
       "top": 690,
       "width": 1320,
       "height": 1040
+    }
+  },
+  "poster-hero": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880
+    ],
+    "source": "large/01-hero.png",
+    "sourceSha256": "21a7f2a11fbf8d4389ec8d4268911314041f12313efccd2793a8a72b1c9289c6"
+  },
+  "poster-out": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880
+    ],
+    "source": "large/02-out-the-door.png",
+    "sourceSha256": "059bef3cc6df2f7cc242d9b7f5a7fdf2e6812924e35d962eac10e3e6c790c6f5"
+  },
+  "poster-arrive": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880
+    ],
+    "source": "large/03-arrive-by.png",
+    "sourceSha256": "599d99b7eb1be451b62ff6165ff32b81c462c1a8e45f4742c085cc41a7e4bd7b"
+  },
+  "poster-ringing": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880
+    ],
+    "source": "large/04-keeps-ringing.png",
+    "sourceSha256": "dc6d8f496426694e279ca9a7eccfad6967410a1ea7bd5c3f8b4a20919950c8ec"
+  },
+  "poster-glance": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880
+    ],
+    "source": "large/05-at-a-glance.png",
+    "sourceSha256": "be7ab329bb7e579a2fc29751ce6740ea474eebefe6e88c6ff6b4ddc5923bfb32"
+  },
+  "poster-routines": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880
+    ],
+    "source": "large/06-routines.png",
+    "sourceSha256": "b8022cd593407e240873eb6e218eedde5673ca2875fa79342ee63f70051ca71b"
+  },
+  "poster-trips": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880
+    ],
+    "source": "large/07-saved-trips.png",
+    "sourceSha256": "1204a4a0fb104c746b34502e0ecf94eecb4295c2ac5131cec2b43ffc7f63f4ee"
+  },
+  "art-cards": {
+    "width": 2160,
+    "height": 880,
+    "widths": [
+      800,
+      1600
+    ],
+    "source": "search.png",
+    "sourceSha256": "fb7f5b19c74497e9bc0b367c8db90b0d4966018c025da857c34dd3e88f4bb618",
+    "crop": {
+      "left": 840,
+      "top": 950,
+      "width": 2160,
+      "height": 880
     }
   }
 }

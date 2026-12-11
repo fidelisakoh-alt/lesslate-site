@@ -1,86 +1,101 @@
 [
   {
     "id": "what-is-lesslate",
-    "home": true,
+    "group": "basics",
     "q": "What is LessLate?",
     "a": "LessLate is an iPhone app that helps you leave on time. You set a leave time, get an alarm when it is time to go, and receive follow up reminders if you are still at your starting place. When LessLate confirms you have left, the reminder ends."
   },
   {
     "id": "how-it-knows",
+    "group": "basics",
     "q": "How does LessLate know I have left?",
     "a": "LessLate checks your iPhone’s location against the starting place it saved when you set the reminder. The check starts after you stop the alarm and happens on your iPhone. Carry your iPhone with you so the check can see you leave."
   },
   {
     "id": "what-counts-as-leaving",
+    "group": "basics",
     "home": true,
     "q": "What counts as leaving?",
     "a": "Leaving means moving more than 50 metres from your saved starting place. LessLate looks for two location readings in a row beyond 50 metres, each accurate to within 25 metres. Stopping the alarm on its own does not count."
   },
   {
     "id": "alarm-stops",
+    "group": "basics",
     "home": true,
     "q": "Does the alarm stop when I leave?",
     "a": "The reminder and its follow ups end once LessLate confirms you have left your starting area. Stopping the alarm starts the departure check; it does not finish the reminder. You can also end a reminder yourself if your plans change."
   },
   {
     "id": "free",
+    "group": "plans",
     "home": true,
     "q": "Is LessLate free?",
     "a": "LessLate is free to download, and Leave by reminders are free. Free also includes follow up reminders every 2 minutes, departure detection, Today, widgets and one automatic weekly routine. LessLate Plus is an optional subscription that adds more."
   },
   {
     "id": "plus-price",
+    "group": "plans",
     "home": true,
     "q": "What does LessLate Plus add, and what does it cost?",
     "a": "LessLate Plus adds Arrive by, saved trips, more than one automatic weekly routine and a choice of reminder timing. In the UK App Store it costs {{priceMonthly}} a month or {{priceAnnual}} a year. Other regions show local prices, and the app shows the price before you buy."
   },
   {
     "id": "if-plus-ends",
+    "group": "plans",
     "q": "What happens if my LessLate Plus subscription ends?",
     "a": "Leave by reminders and departure detection stay free if LessLate Plus ends. Routines you already have stay yours to edit, pause, resume or delete. Creating another routine beyond the free one, new Arrive by plans and saved trips need an active subscription."
   },
   {
     "id": "account",
+    "group": "privacy",
     "q": "Do I need an account?",
     "a": "No LessLate account is required. Your reminders, routines, saved trips and departure history are stored on your iPhone. A subscription belongs to the Apple Account used to buy it."
   },
   {
     "id": "location-access",
+    "group": "privacy",
     "q": "What location access does LessLate need, and why?",
     "a": "LessLate needs Always Location access with Precise Location turned on. That lets it check whether you have left while your iPhone is locked or you are using another app. You control both permissions in iPhone Settings."
   },
   {
     "id": "analytics",
+    "group": "privacy",
     "q": "What is shared with analytics providers?",
     "a": "Nothing is shared for analytics unless you turn on Share usage analytics, which is off by default. If you opt in, LessLate sends limited usage events to Mixpanel with a random installation identifier. Your location, addresses, reminder names and exact alarm times are not sent to Mixpanel. The Privacy Policy has the full details."
   },
   {
     "id": "devices",
+    "group": "devices",
     "q": "Which iPhones and iOS versions does LessLate support?",
     "a": "LessLate needs an iPhone running {{ios}} or later. The App Store listing shows whether your iPhone is compatible."
   },
   {
     "id": "offline",
+    "group": "devices",
     "q": "Does LessLate work without an internet connection?",
     "a": "The core Leave by alarm and departure check can work without an internet connection, with the required permissions and a usable location signal. Map searches, journey estimates, purchases and restoring a purchase need a connection."
   },
   {
     "id": "widgets",
+    "group": "devices",
     "q": "What do the LessLate widgets show?",
     "a": "The Leave by widgets show your next leave time on your Home Screen or Lock Screen. A separate Momentum Run widget for the Home Screen shows your on time departures in a row. You add them the same way as any other iPhone widget."
   },
   {
     "id": "updating",
+    "group": "devices",
     "q": "Will I keep my reminders if I update from an earlier version?",
     "a": "Updating from version 1.3.1 keeps your reminders, routines, saved trips and history. LessLate stores them on your iPhone, not in an account."
   },
   {
     "id": "restore",
+    "group": "plans",
     "q": "How do I restore a purchase?",
     "a": "Open the LessLate Plus screen and choose Restore Purchases. You can reach that screen from the Plus button on Set or from Settings. Use the Apple Account that made the purchase and an internet connection."
   },
   {
     "id": "contact",
+    "group": "devices",
     "q": "How do I contact LessLate support?",
     "a": "You can email LessLate support using the address in the contact section of the Support page. For a bug, include your app version, iPhone model and iOS version, what you expected and what happened."
   }

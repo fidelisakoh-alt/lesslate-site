@@ -41,14 +41,14 @@
 <header class="site-header">
 <div class="wrap header-inner">
 <a class="logo" href="/" aria-label="LessLate home"><picture><source srcset="/assets/brand/lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/lockup-light.svg" alt="LessLate" width="146" height="28"></picture></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
 <nav id="site-nav" aria-label="Main navigation">
 <a href="/how-it-works/">How it works</a>
 <a href="/plus/">Plus</a>
 <a href="/faq/">FAQ</a>
 <a href="/support/">Support</a>
-<a class="nav-download" href="https://apps.apple.com/gb/app/lesslate/id6799200806">Get LessLate</a>
 </nav>
+<a class="nav-download" href="https://apps.apple.com/gb/app/lesslate/id6799200806">Get LessLate</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
 </div>
 </header>
 <main id="main">
@@ -61,83 +61,102 @@
 </section>
 <div class="wrap document-layout">
 <aside>
-<nav aria-label="More help">
-<p class="overline">More help</p>
-<a href="/how-it-works/">How it works</a>
-<a href="/plus/">LessLate Plus</a>
-<a href="/support/">Support</a>
-<a href="/privacy/">Privacy policy</a>
+<nav aria-label="On this page">
+<p class="overline">On this page</p>
+<a href="#basics">How it works</a>
+<a href="#plans">Free and Plus</a>
+<a href="#privacy">Privacy and location</a>
+<a href="#devices-and-help">Devices and help</a>
 </nav>
 </aside>
 <div class="document-body">
 <p class="updated">Last updated 11 December 2026</p>
-<h2>Questions about LessLate</h2>
+<section id="basics">
+<h2>How it works</h2>
 <div class="faq-list">
-<details id="what-is-lesslate" open>
+<details id="what-is-lesslate">
 <summary>What is LessLate?</summary>
 <p>LessLate is an iPhone app that helps you leave on time. You set a leave time, get an alarm when it is time to go, and receive follow up reminders if you are still at your starting place. When LessLate confirms you have left, the reminder ends.</p>
 </details>
-<details id="how-it-knows" open>
+<details id="how-it-knows">
 <summary>How does LessLate know I have left?</summary>
 <p>LessLate checks your iPhone’s location against the starting place it saved when you set the reminder. The check starts after you stop the alarm and happens on your iPhone. Carry your iPhone with you so the check can see you leave.</p>
 </details>
-<details id="what-counts-as-leaving" open>
+<details id="what-counts-as-leaving">
 <summary>What counts as leaving?</summary>
 <p>Leaving means moving more than 50 metres from your saved starting place. LessLate looks for two location readings in a row beyond 50 metres, each accurate to within 25 metres. Stopping the alarm on its own does not count.</p>
 </details>
-<details id="alarm-stops" open>
+<details id="alarm-stops">
 <summary>Does the alarm stop when I leave?</summary>
 <p>The reminder and its follow ups end once LessLate confirms you have left your starting area. Stopping the alarm starts the departure check; it does not finish the reminder. You can also end a reminder yourself if your plans change.</p>
 </details>
-<details id="free" open>
+</div>
+</section>
+<section id="plans">
+<h2>Free and Plus</h2>
+<div class="faq-list">
+<details id="free">
 <summary>Is LessLate free?</summary>
 <p>LessLate is free to download, and Leave by reminders are free. Free also includes follow up reminders every 2 minutes, departure detection, Today, widgets and one automatic weekly routine. LessLate Plus is an optional subscription that adds more.</p>
 </details>
-<details id="plus-price" open>
+<details id="plus-price">
 <summary>What does LessLate Plus add, and what does it cost?</summary>
 <p>LessLate Plus adds Arrive by, saved trips, more than one automatic weekly routine and a choice of reminder timing. In the UK App Store it costs £4.99 a month or £39.99 a year. Other regions show local prices, and the app shows the price before you buy.</p>
 </details>
-<details id="if-plus-ends" open>
+<details id="if-plus-ends">
 <summary>What happens if my LessLate Plus subscription ends?</summary>
 <p>Leave by reminders and departure detection stay free if LessLate Plus ends. Routines you already have stay yours to edit, pause, resume or delete. Creating another routine beyond the free one, new Arrive by plans and saved trips need an active subscription.</p>
 </details>
-<details id="account" open>
-<summary>Do I need an account?</summary>
-<p>No LessLate account is required. Your reminders, routines, saved trips and departure history are stored on your iPhone. A subscription belongs to the Apple Account used to buy it.</p>
-</details>
-<details id="location-access" open>
-<summary>What location access does LessLate need, and why?</summary>
-<p>LessLate needs Always Location access with Precise Location turned on. That lets it check whether you have left while your iPhone is locked or you are using another app. You control both permissions in iPhone Settings.</p>
-</details>
-<details id="analytics" open>
-<summary>What is shared with analytics providers?</summary>
-<p>Nothing is shared for analytics unless you turn on Share usage analytics, which is off by default. If you opt in, LessLate sends limited usage events to Mixpanel with a random installation identifier. Your location, addresses, reminder names and exact alarm times are not sent to Mixpanel. The Privacy Policy has the full details.</p>
-</details>
-<details id="devices" open>
-<summary>Which iPhones and iOS versions does LessLate support?</summary>
-<p>LessLate needs an iPhone running iOS 26.0 or later. The App Store listing shows whether your iPhone is compatible.</p>
-</details>
-<details id="offline" open>
-<summary>Does LessLate work without an internet connection?</summary>
-<p>The core Leave by alarm and departure check can work without an internet connection, with the required permissions and a usable location signal. Map searches, journey estimates, purchases and restoring a purchase need a connection.</p>
-</details>
-<details id="widgets" open>
-<summary>What do the LessLate widgets show?</summary>
-<p>The Leave by widgets show your next leave time on your Home Screen or Lock Screen. A separate Momentum Run widget for the Home Screen shows your on time departures in a row. You add them the same way as any other iPhone widget.</p>
-</details>
-<details id="updating" open>
-<summary>Will I keep my reminders if I update from an earlier version?</summary>
-<p>Updating from version 1.3.1 keeps your reminders, routines, saved trips and history. LessLate stores them on your iPhone, not in an account.</p>
-</details>
-<details id="restore" open>
+<details id="restore">
 <summary>How do I restore a purchase?</summary>
 <p>Open the LessLate Plus screen and choose Restore Purchases. You can reach that screen from the Plus button on Set or from Settings. Use the Apple Account that made the purchase and an internet connection.</p>
 </details>
-<details id="contact" open>
+</div>
+</section>
+<section id="privacy">
+<h2>Privacy and location</h2>
+<div class="faq-list">
+<details id="account">
+<summary>Do I need an account?</summary>
+<p>No LessLate account is required. Your reminders, routines, saved trips and departure history are stored on your iPhone. A subscription belongs to the Apple Account used to buy it.</p>
+</details>
+<details id="location-access">
+<summary>What location access does LessLate need, and why?</summary>
+<p>LessLate needs Always Location access with Precise Location turned on. That lets it check whether you have left while your iPhone is locked or you are using another app. You control both permissions in iPhone Settings.</p>
+</details>
+<details id="analytics">
+<summary>What is shared with analytics providers?</summary>
+<p>Nothing is shared for analytics unless you turn on Share usage analytics, which is off by default. If you opt in, LessLate sends limited usage events to Mixpanel with a random installation identifier. Your location, addresses, reminder names and exact alarm times are not sent to Mixpanel. The Privacy Policy has the full details.</p>
+</details>
+</div>
+</section>
+<section id="devices-and-help">
+<h2>Devices and help</h2>
+<div class="faq-list">
+<details id="devices">
+<summary>Which iPhones and iOS versions does LessLate support?</summary>
+<p>LessLate needs an iPhone running iOS 26.0 or later. The App Store listing shows whether your iPhone is compatible.</p>
+</details>
+<details id="offline">
+<summary>Does LessLate work without an internet connection?</summary>
+<p>The core Leave by alarm and departure check can work without an internet connection, with the required permissions and a usable location signal. Map searches, journey estimates, purchases and restoring a purchase need a connection.</p>
+</details>
+<details id="widgets">
+<summary>What do the LessLate widgets show?</summary>
+<p>The Leave by widgets show your next leave time on your Home Screen or Lock Screen. A separate Momentum Run widget for the Home Screen shows your on time departures in a row. You add them the same way as any other iPhone widget.</p>
+</details>
+<details id="updating">
+<summary>Will I keep my reminders if I update from an earlier version?</summary>
+<p>Updating from version 1.3.1 keeps your reminders, routines, saved trips and history. LessLate stores them on your iPhone, not in an account.</p>
+</details>
+<details id="contact">
 <summary>How do I contact LessLate support?</summary>
 <p>You can email LessLate support using the address in the contact section of the Support page. For a bug, include your app version, iPhone model and iOS version, what you expected and what happened.</p>
 </details>
 </div>
+</section>
+<p>More detail: <a href="/how-it-works/">How it works</a>, <a href="/plus/">LessLate Plus</a>, <a href="/support/">Support</a> and the <a href="/privacy/">Privacy policy</a>.</p>
+<a class="store-badge" href="https://apps.apple.com/gb/app/lesslate/id6799200806"><img src="/assets/app-store-badge.svg" alt="Download LessLate on the App Store" width="180" height="60" loading="lazy"></a>
 </div>
 </div>
 </main>

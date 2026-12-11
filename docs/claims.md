@@ -55,11 +55,27 @@ These are published today and nothing in the 2.0.1 code contradicts them, but no
 | Claim | Where |
 |---|---|
 | The core alarm and departure check can work without an internet connection | FAQ |
-| Estimates refresh when you open the app; traffic is not watched in the background | Home, How it works |
-| Available in the United Kingdom, United States, Canada, Australia and New Zealand | Home |
+| Estimates refresh when you open the app; traffic is not watched in the background | How it works |
 | One reminder is checked at a time | How it works (supported by `ReminderMVPView.swift` "This is fixed while a reminder is active") |
 | Turning analytics off clears the unsent queue and does not delete events already received | Support |
 | Starting a Live Activity later in the background is not guaranteed | Support |
+
+## Home page after the round 3 design pass
+
+The home page now leads with pictures and carries far less text. Its claims, and where each was checked:
+
+| Claim | Source |
+|---|---|
+| "The alarm that checks you’ve actually left." | App Store still 01, approved |
+| "No account needed. Your reminders stay on your iPhone." | Listing: "Your reminder information stays on your device. No LessLate account is required." The brief suggested "data stays on your iPhone"; the narrower wording is used because the privacy policy says Apple Maps, RevenueCat and optional analytics receive some data |
+| "LessLate rings at your leave time, then checks you’ve gone." | Listing; Code: `DepartureProgressPolicy.swift` |
+| "Tapping Stop isn’t leaving. The alarm repeats until you’re actually out, then confirms it." | Code: `ReminderPressure.swift`, `DepartureProgressPolicy.swift`; App Store stills 04 and 02 |
+| "Widgets, a Live Activity and one weekly routine. All free." | Code: no entitlement check in `LessLateWidgets/`, `LiveActivityEligibility`, `freeRoutineCount = 1`; App Store stills 05 and 06 |
+| "Plus works out when to leave, and saves your regular trips." | Listing; App Store stills 03 and 07 |
+| Free: "Leave by reminders, the departure check, widgets and one weekly routine." Plus: "Arrive by, saved trips, more routines and a choice of reminder timing." | As in "Verified" above |
+| "Departure detection depends on location accuracy and permissions. Travel times are estimates." | Live site wording, shortened |
+
+The seven App Store stills (`poster-*` in `src/screens.json`) and the cards cropped from the approved search art (`art-cards`) are shown whole, with their approved headlines baked in. Their alt text repeats those headlines. The five-country availability line and the privacy summary band were removed from the home page; the privacy policy is unchanged.
 
 ## Deliberately left out
 

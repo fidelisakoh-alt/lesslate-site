@@ -20,17 +20,33 @@
 </section>
 <div class="wrap document-layout">
 <aside>
-<nav aria-label="More help">
-<p class="overline">More help</p>
-<a href="/how-it-works/">How it works</a>
-<a href="/plus/">LessLate Plus</a>
-<a href="/support/">Support</a>
-<a href="/privacy/">Privacy policy</a>
+<nav aria-label="On this page">
+<p class="overline">On this page</p>
+<a href="#basics">How it works</a>
+<a href="#plans">Free and Plus</a>
+<a href="#privacy">Privacy and location</a>
+<a href="#devices-and-help">Devices and help</a>
 </nav>
 </aside>
 <div class="document-body">
 <p class="updated">Last updated {{updated}}</p>
-<h2>Questions about LessLate</h2>
-<ll-faq open></ll-faq>
+<section id="basics">
+<h2>How it works</h2>
+<ll-faq group="basics"></ll-faq>
+</section>
+<section id="plans">
+<h2>Free and Plus</h2>
+<ll-faq group="plans"></ll-faq>
+</section>
+<section id="privacy">
+<h2>Privacy and location</h2>
+<ll-faq group="privacy"></ll-faq>
+</section>
+<section id="devices-and-help">
+<h2>Devices and help</h2>
+<ll-faq group="devices"></ll-faq>
+</section>
+<p>More detail: <a href="/how-it-works/">How it works</a>, <a href="/plus/">LessLate Plus</a>, <a href="/support/">Support</a> and the <a href="/privacy/">Privacy policy</a>.</p>
+<a class="store-badge" href="{{appStoreUrl}}"><img src="/assets/app-store-badge.svg" alt="Download LessLate on the App Store" width="180" height="60" loading="lazy"></a>
 </div>
 </div>

@@ -36,8 +36,8 @@ The head, canonical URL, Open Graph and Twitter tags, JSON-LD, its Content Secur
 In the body you can use:
 
 - `{{ios}}`, `{{priceMonthly}}`, `{{priceAnnual}}`, `{{appStoreUrl}}`, `{{updated}}` and any other string in `src/site.json`.
-- `<ll-screen name="now" alt="What the screen shows" caption="Optional"></ll-screen>` for a real app screen. Add `eager` for the first image on a page.
-- `<ll-faq></ll-faq>` for the FAQ list. `set="home"` shows the home subset and `open` shows the answers.
+- `<ll-screen name="now" alt="What the screen shows" caption="Optional"></ll-screen>` for a real app screen. Add `eager` for the first image on a page, `class="poster"` for an App Store still and `class="art"` for wide art.
+- `<ll-faq></ll-faq>` for the FAQ list. `set="home"` shows the home subset, `group="plans"` shows one group and `open` shows the answers.
 
 `lastmod` is the day the page's content really changed, not the build date. Use `"release"` for pages that change with an app release; it reads `releaseDate` from `src/site.json`.
 
@@ -55,12 +55,18 @@ Copy `src/use-cases/weekly-routine.json`. The build refuses the page unless all 
 
 Record every product claim on the page in `docs/claims.md` with its source.
 
-## New screens
+## New screens and stills
 
-Only real app captures, never mock-ups. Add the capture to the list in `scripts/prepare-images.mjs` and run it (it needs `sharp`, which is free and is not needed for the normal build). It writes AVIF and WebP at 440, 880 and 1320 wide and updates `src/screens.json`.
+Only real app captures and approved App Store stills, never mock-ups. Add the image to the list in `scripts/prepare-images.mjs` and run it (it needs `sharp`, which is free and is not needed for the normal build):
+
+```sh
+SHARP=/path/to/node_modules/sharp node scripts/prepare-images.mjs /path/to/raw-captures /path/to/ll-share
+```
+
+Pass `-` for a folder you do not have; its images keep their files. The script writes AVIF and WebP at the widths each image needs and updates `src/screens.json`. The source PNGs stay outside the repo; only the optimised files are committed.
 
 ## What the build checks
 
-Title and description length and uniqueness, canonical paths, one `h1` and ordered headings, image `alt`, `width` and `height`, every internal link and anchor, retired or misspelt names (`Less Late`, `LessLate+`, and the old subscription name outside the two exact sentences in `naming.allowed`), em dashes, stray `noindex`, FAQ data matching the visible text, literal colours in `styles.css`, text contrast for every token pair (written to `docs/contrast.md`), the 150 KB first load budget and the use-case rules. It stops with a list of problems if any fail. `node scripts/build.mjs --self-test` checks the checks.
+Title and description length and uniqueness, canonical paths, one `h1` and ordered headings, image `alt`, `width` and `height`, repeated ids, every internal link and anchor, retired or misspelt names (`Less Late`, `LessLate+`, and the old subscription name outside the two exact sentences in `naming.allowed`), em dashes, stray `noindex`, FAQ data matching the visible text, literal colours in `styles.css`, text contrast for every token pair (written to `docs/contrast.md`), the 150 KB first load budget and the use-case rules. It stops with a list of problems if any fail. `node scripts/build.mjs --self-test` checks the checks.
 
 To confirm the colours still match the app: `node scripts/build.mjs --app-tokens /path/to/app/docs/rebrand/specs/tokens/tokens.json`.
