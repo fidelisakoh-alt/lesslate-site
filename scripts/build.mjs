@@ -79,9 +79,9 @@ function checkMeta(pages) {
   return errors;
 }
 
-/** Retired or misspelt names. Text inside an element marked data-retired-name is exempt. */
-function checkNaming(label, html, forbidden) {
-  const text = textOf(html.replace(/<(\w+)[^>]*\bdata-retired-name\b[^>]*>[\s\S]*?<\/\1>/g, ' '));
+/** Retired or misspelt names. Each exact sentence in allowed is exempt, once per page. */
+function checkNaming(label, html, forbidden, allowed = []) {
+  const text = allowed.reduce((t, sentence) => t.replace(sentence, ' '), textOf(html));
   const meta = [...html.matchAll(/\b(?:content|alt|aria-label|title)="([^"]*)"/g)].map(m => m[1]).join(' ');
   const errors = [];
   for (const { pattern, why } of forbidden) {
@@ -160,7 +160,10 @@ if (process.argv.includes('--self-test')) {
   const forbidden = [{ pattern: '\\bPro\\b', why: '' }, { pattern: '\\bLess Late\\b', why: '' }];
   assert.equal(checkNaming('x', '<p>A product that helps you provide. LessLate Plus.</p>', forbidden).length, 0);
   assert.equal(checkNaming('x', '<p>Get LessLate Pro today.</p>', forbidden).length, 1);
-  assert.equal(checkNaming('x', '<p data-retired-name>LessLate Pro is now LessLate Plus.</p>', forbidden).length, 0);
+  const allowed = ['LessLate Pro is renamed LessLate Plus.'];
+  assert.equal(checkNaming('x', '<p>LessLate Pro is renamed LessLate Plus.</p>', forbidden, allowed).length, 0);
+  assert.equal(checkNaming('x', '<p>LessLate Pro is renamed LessLate Plus. Buy Pro.</p>', forbidden, allowed).length, 1);
+  assert.equal(checkNaming('x', '<p>LessLate Pro is renamed LessLate Plus.</p><p>LessLate Pro is renamed LessLate Plus.</p>', forbidden, allowed).length, 1);
   assert.equal(checkNaming('x', '<img alt="Less Late screen">', forbidden).length, 1);
   assert.equal(checkStructure('x', '<header><nav></nav></header><main><h1>a</h1><h3>b</h3><img src="a"></main><footer></footer>').length, 3);
   assert.ok(Math.abs(contrast('#000000', '#FFFFFF') - 21) < 0.01);
@@ -438,7 +441,7 @@ for (const page of pages) {
 errors.push(...checkMeta(pages));
 for (const page of pages) {
   const label = page.meta.path;
-  errors.push(...checkNaming(label, page.html, site.naming.forbidden), ...checkStructure(label, page.html));
+  errors.push(...checkNaming(label, page.html, site.naming.forbidden, site.naming.allowed), ...checkStructure(label, page.html));
   const allowedNoindex = label === '/404.html' || (page.useCase && page.useCase.reviewed !== true);
   if (/noindex/i.test(page.html) && !allowedNoindex) errors.push(`${label}: "noindex" is only allowed on the 404 and on use-case pages awaiting review`);
   if (page.useCase) errors.push(...checkUseCase(page.useCase, page.body, pages.filter(p => p !== page), site.useCase));

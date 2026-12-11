@@ -65,10 +65,31 @@ These are published today and nothing in the 2.0.1 code contradicts them, but no
 
 No claim is made about any of these, because there is no device evidence: battery use, Focus and Silent Mode, Apple Watch, iPad, the Dynamic Island, how often widgets refresh, whether the alarm rings when the iPhone is locked, and the system alarm on the Lock Screen. "Momentum Mode" is no longer used as a feature name on the marketing pages because the 2.0.1 screens say "Time to go" and "Keep moving"; the subscription terms keep the word from the live text.
 
+## Intentional uses of the old name
+
+The build refuses the word "Pro" anywhere on the site except in these two exact sentences, listed in `naming.allowed` in `src/site.json`. Each is exempt once per page, word for word; any other use fails the build. To change either sentence, change it in the page and in `naming.allowed` together.
+
+| Page | Exact text | Status |
+|---|---|---|
+| `/subscriptions/`, "Plans, pricing and payment" | "In the LessLate 2.0.1 update, LessLate Pro is renamed LessLate Plus. If you have not updated yet, your app and the App Store may still show LessLate Pro. It is the same subscription. Prices and billing periods are unchanged." | Wording from the round 2 review. On hold for Fidelis's approval |
+| `/plus/`, "Price and billing" | "In the 2.0.1 update, LessLate Pro is renamed LessLate Plus. It is the same subscription." | Wording from the round 2 review |
+
+## Wording set by review
+
+Head of LessLate set this wording in the round 2 review of the preview (11 December 2026). It is used exactly as given.
+
+| Claim | Where it appears | Source |
+|---|---|---|
+| The analytics switch is called "Share usage analytics". The word "anonymous" is no longer used for it | Privacy summary | Round 2 review; Code: `AnalyticsPrivacyView.swift` |
+| Widgets can show the next leave time and the reminder or routine name, from a copy kept in storage shared only between the app and its widgets on the iPhone. The copy is not sent to LessLate or any provider. Widget names follow the hide destination setting | Privacy, "Reminders and location on your iPhone" | Round 2 review; Code: `LessLateShared/WidgetSnapshot.swift`, App Group entitlement |
+| Support Diagnostics creates a report of app version, permission states and reminder status, sent only if the user copies it into an email to support | Privacy, "Website and support" | Round 2 review. The report's contents were not checked against the code by the site author |
+| GitHub Pages hosts the website | Privacy, "Website and support" | Unchanged by decision in the round 2 review |
+| Automatic weekly routines start with a 5 minute follow up interval | Subscription terms | Kept by decision in the round 2 review; Code as above |
+
 ## Needs confirmation before release
 
-1. **Rename sentence on `/subscriptions/`** ("LessLate Pro is now called LessLate Plus. The subscription name shown in the App Store changes from Pro to Plus. Prices and billing periods are unchanged."). It is a public terms change and needs Fidelis's approval. It is the only place the old name appears.
-2. **Privacy wording for widgets and the App Group.** Not changed. See the flags in the handover.
+1. **Rename sentence on `/subscriptions/`.** The wording from the round 2 review is on the preview and is on hold for Fidelis's approval. See "Intentional uses of the old name" below.
+2. **Privacy wording for widgets and the App Group.** Decided in the round 2 review and applied. See "Wording set by review" below.
 3. **Reminder timing.** The listing says "a choice of reminder timing". Support and the terms name the intervals (every minute, 2 minutes, 5 minutes) from the code. Product Lead to confirm.
 4. **Prices and minimum iOS** against the live listing on release day.
 5. **`applicationCategory`** in the app's structured data is still `ProductivityApplication`, as on the live site.

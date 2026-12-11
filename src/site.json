@@ -30,12 +30,16 @@
     "UK App Store prices: {{priceMonthly}} a month or {{priceAnnual}} a year. Other regions show local prices."
   ],
   "naming": {
+    "allowed": [
+      "In the LessLate 2.0.1 update, LessLate Pro is renamed LessLate Plus. If you have not updated yet, your app and the App Store may still show LessLate Pro. It is the same subscription. Prices and billing periods are unchanged.",
+      "In the 2.0.1 update, LessLate Pro is renamed LessLate Plus. It is the same subscription."
+    ],
     "forbidden": [
       { "pattern": "\\bLess Late\\b", "why": "The name is LessLate, one word." },
       { "pattern": "\\bLesslate\\b", "why": "The name is LessLate, with a capital L in the middle." },
       { "pattern": "LessLate\\+", "why": "The subscription is LessLate Plus." },
       { "pattern": "LessLate Premium", "why": "The subscription is LessLate Plus." },
-      { "pattern": "\\bPro\\b", "why": "LessLate Pro is now LessLate Plus. Only an element marked data-retired-name may say Pro." },
+      { "pattern": "\\bPro\\b", "why": "LessLate Pro is now LessLate Plus. Only the exact sentences in naming.allowed may say Pro." },
       { "pattern": "Permissions (&amp;|&|and) Privacy", "why": "That screen is called Settings in 2.0.1." },
       { "pattern": "—", "why": "No em dashes in site copy." }
     ]

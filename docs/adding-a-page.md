@@ -61,6 +61,6 @@ Only real app captures, never mock-ups. Add the capture to the list in `scripts/
 
 ## What the build checks
 
-Title and description length and uniqueness, canonical paths, one `h1` and ordered headings, image `alt`, `width` and `height`, every internal link and anchor, retired or misspelt names (`Less Late`, `LessLate+`, the old subscription name), em dashes, stray `noindex`, FAQ data matching the visible text, literal colours in `styles.css`, text contrast for every token pair (written to `docs/contrast.md`), the 150 KB first load budget and the use-case rules. It stops with a list of problems if any fail. `node scripts/build.mjs --self-test` checks the checks.
+Title and description length and uniqueness, canonical paths, one `h1` and ordered headings, image `alt`, `width` and `height`, every internal link and anchor, retired or misspelt names (`Less Late`, `LessLate+`, and the old subscription name outside the two exact sentences in `naming.allowed`), em dashes, stray `noindex`, FAQ data matching the visible text, literal colours in `styles.css`, text contrast for every token pair (written to `docs/contrast.md`), the 150 KB first load budget and the use-case rules. It stops with a list of problems if any fail. `node scripts/build.mjs --self-test` checks the checks.
 
 To confirm the colours still match the app: `node scripts/build.mjs --app-tokens /path/to/app/docs/rebrand/specs/tokens/tokens.json`.
