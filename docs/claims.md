@@ -1,0 +1,74 @@
+# Claims and their sources
+
+Every product claim on the site, with where it was checked. Sources:
+
+- **Listing**: the approved 2.0.1 App Store text, `2.0.1-listing-draft.md` section 2.
+- **Code**: the app repo at `31c009c` (2.0.1 build 20), branch `feature/v3-round14-flows`, read only. File names are given so the claim can be re-checked; no source was copied.
+- **Capture**: the approved 2.0.1 simulator captures in `AppStore-2.0.1-screenshots/raw/`.
+- **Live site**: wording already published at lesslate.app (`1c11fa2`) and carried over unchanged.
+
+Checked on 11 December 2026.
+
+## Verified
+
+| Claim | Where it appears | Source |
+|---|---|---|
+| Subtitle "Leave on time. For real." and "The alarm that checks you've actually left" | Home | Listing; App Store frame 1 (`RATIONALE.md`) |
+| Set a leave time, get an alarm, follow up reminders if you are still at your starting place, reminder ends when departure is confirmed | Home, FAQ, llms.txt | Listing |
+| Needs iOS 26.0 or later | Home, FAQ, JSON-LD, llms.txt | Code: `IPHONEOS_DEPLOYMENT_TARGET = 26.0` on every target in `LessLate.xcodeproj/project.pbxproj` |
+| Version 2.0.1 | JSON-LD `softwareVersion` | Code: `MARKETING_VERSION = 2.0.1` |
+| Departure needs two consecutive readings more than 50 metres away, each accurate to 25 metres | Home, How it works, Support, FAQ | Code: `DepartureProgressPolicy.swift` (`maximumHorizontalAccuracy = 25`), `StartingAreaPresentation.swift`; Capture: "Departure completes at 50 metres" |
+| Stopping the alarm starts the departure check and does not complete the reminder | Home, How it works, Support, FAQ | Code: `ReminderPressure.swift` header; Capture: Keep moving screen |
+| Follow up reminders every 2 minutes are free | Home, Plus, Support, FAQ | Code: `ReminderPressurePolicy.default = .focused` (2 minutes), `proNote` "Every 2 minutes is included. Other intervals require Plus." |
+| Plus can choose every minute or every 5 minutes | Support, Subscription terms | Code: `ReminderPressure` (`gentle` 5 min, `focused` 2 min, `strong` 1 min) |
+| A new weekly routine follows up every 5 minutes | Support, Subscription terms, weekly routine guide | Code: `AutomaticRoutine` draft default `ReminderPressurePolicy.legacy` (5 minutes); Capture: routine editor "Every 5 min" |
+| Free includes one automatic weekly routine; more need Plus | Home, Plus, Support, FAQ, terms | Code: `AutomaticRoutineCoordinator.freeRoutineCount = 1`; Capture: "Free includes one routine. Unlock Plus to add more."; Listing |
+| Routines you already have stay yours to edit, pause, resume or delete if Plus ends | Home, Plus, Support, FAQ, terms | Listing |
+| Arrive by and saved trips are Plus | Home, Plus, How it works, Support | Code: `ProFeature` (`smartLeaveTime`, `savedRoutines`), `ProCopy.routinesArePro`; Listing |
+| Arrive by shows the leave time first, destination confirmed on a map | Home, How it works, Support | Listing; Capture: destination confirmation |
+| Four travel modes where Apple Maps has an estimate | Home, How it works, Support | Code: `ProCopy.modesBenefitTitle`; Live site |
+| Get ready nudge is a notification before the leave time and does not move the alarm; 20 minutes is an option | How it works, Support | Code: `SmartLeavePreparation` (`options`, `nudgeTitle` and its comment) |
+| Saved trips: one main button per trip, Cancel and Save in the editor, confirmation before delete | Home, Support | Listing; Capture: Saved trips |
+| "Setting a trip creates one reminder, with the leave time worked out fresh from where you are" | Home, How it works, Support | Capture: Saved trips screen text |
+| Today and Tomorrow shortcuts and a time wheel | Home, How it works, Support | Listing; Capture: Set card |
+| Widgets for Home Screen and Lock Screen show the next leave time | Home, How it works, Support, FAQ, Plus | Listing; Code: `LessLateHomeWidgets.swift` (Leave by: small, medium, three Lock Screen sizes; Momentum Run: small); Capture |
+| Widgets and Live Activity are free | Plus, Home | Code: no entitlement check in `LessLateWidgets/`; `LiveActivityEligibility` "free core feature" |
+| Live Activity appears within 4 hours of the leave time | How it works, Support | Code: `ReminderActivityWindowPolicy.leadWindow` |
+| "Hide destination on Lock Screen" is in Settings | Support | Code: `AnalyticsPrivacyView.swift`, `LiveActivityPresentation.hideDestinationSettingTitle` |
+| Settings is opened with the sliders button on Set; it lists Location, Precise Location, Alarms, Notifications, Appearance (System, Light, Dark), Share usage analytics, LessLate Plus, About LessLate | Support | Code: `ReminderMVPView.swift` (sliders button, label "Settings"), `AnalyticsPrivacyView.swift`, `AppearancePreference.swift` |
+| Restore Purchases is on the LessLate Plus screen, reached from the Plus button on Set or from Settings | Support, Plus, FAQ, terms | Code: `ProCopy.restorePurchases`, `ProHeaderBadge.swift`, `AnalyticsPrivacyView.swift` |
+| "Nothing to restore", pending purchase and Manage Subscription wording | Support | Code: `ProCopy.swift` |
+| Momentum Run: on time means within 5 minutes after the leave time | Support | Code: `MomentumRunPolicy.onTimeAllowance` |
+| Leaving a little early can count as a successful departure | Home, How it works, Support | Listing. (Code has the exact window in `EarlyDeparture.swift`; the site keeps to the approved wording.) |
+| Momentum Run, Today and history are free | Plus, terms | Code: no entitlement check in `MomentumRun.swift`, `TodayOverview.swift` |
+| Updating from 1.3.1 keeps reminders, routines, saved trips and history | Support, FAQ | Listing (device check by Fidelis, 10 December) |
+| No LessLate account; data stays on the iPhone | Home, FAQ, Plus | Listing; Code: `ProCopy` |
+| Analytics is optional and off by default; no location, addresses, reminder names or exact alarm times go to Mixpanel | Home, Support, FAQ | Listing; Live site privacy policy |
+| UK prices £4.99 monthly and £39.99 annual | Home, Plus, FAQ, JSON-LD, llms.txt | Brief (live App Store page, 11 December). **Re-check on release day.** |
+| Routine labels: New routine, Repeat on, Starting place, Use My Current Location, Routine enabled, Next alarms | Support, weekly routine guide | Code: `AutomaticRoutineEditorView.swift`, `AutomaticRoutinesListView.swift`; Capture |
+| Screen labels: Set for, Edit Time, Cancel Reminder, End without leaving, Use this destination, Save this trip, Set leave time myself, Set reminder | Support, How it works | Capture; Code |
+
+## Carried over from the live site, not re-tested for 2.0.1
+
+These are published today and nothing in the 2.0.1 code contradicts them, but nobody has device evidence for 2.0.1. Product Lead to confirm or cut.
+
+| Claim | Where |
+|---|---|
+| The core alarm and departure check can work without an internet connection | FAQ |
+| Estimates refresh when you open the app; traffic is not watched in the background | Home, How it works |
+| Available in the United Kingdom, United States, Canada, Australia and New Zealand | Home |
+| One reminder is checked at a time | How it works (supported by `ReminderMVPView.swift` "This is fixed while a reminder is active") |
+| Turning analytics off clears the unsent queue and does not delete events already received | Support |
+| Starting a Live Activity later in the background is not guaranteed | Support |
+
+## Deliberately left out
+
+No claim is made about any of these, because there is no device evidence: battery use, Focus and Silent Mode, Apple Watch, iPad, the Dynamic Island, how often widgets refresh, whether the alarm rings when the iPhone is locked, and the system alarm on the Lock Screen. "Momentum Mode" is no longer used as a feature name on the marketing pages because the 2.0.1 screens say "Time to go" and "Keep moving"; the subscription terms keep the word from the live text.
+
+## Needs confirmation before release
+
+1. **Rename sentence on `/subscriptions/`** ("LessLate Pro is now called LessLate Plus. The subscription name shown in the App Store changes from Pro to Plus. Prices and billing periods are unchanged."). It is a public terms change and needs Fidelis's approval. It is the only place the old name appears.
+2. **Privacy wording for widgets and the App Group.** Not changed. See the flags in the handover.
+3. **Reminder timing.** The listing says "a choice of reminder timing". Support and the terms name the intervals (every minute, 2 minutes, 5 minutes) from the code. Product Lead to confirm.
+4. **Prices and minimum iOS** against the live listing on release day.
+5. **`applicationCategory`** in the app's structured data is still `ProductivityApplication`, as on the live site.
