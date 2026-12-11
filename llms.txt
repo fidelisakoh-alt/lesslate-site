@@ -16,6 +16,8 @@
 
 - [Home](https://lesslate.app/): What LessLate is, how a departure runs from the plan to out of the door, and what is free.
 - [How it works](https://lesslate.app/how-it-works/): The departure check, the 50 metre rule, how Arrive by works out a leave time, saved trips and weekly routines, and known limits.
+- [Plans and pricing](https://lesslate.app/plus/): Every Free and LessLate Plus feature in one table, UK App Store prices, billing periods, and how to cancel or restore.
+- [FAQ](https://lesslate.app/faq/): Short, verified answers about how LessLate works, what counts as leaving, plans and prices, location access and analytics.
 
 ## Help
 
