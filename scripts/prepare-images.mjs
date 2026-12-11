@@ -11,10 +11,13 @@ import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 const sharp = createRequire(import.meta.url)(process.env.SHARP || 'sharp');
-// Usage: node scripts/prepare-images.mjs <captures folder or -> [stills folder]
+// Usage: node scripts/prepare-images.mjs <captures folder or -> [stills folder or -] [dark folder]
 // Only the folders you pass are processed; other entries keep their files and manifest rows.
-const folders = { captures: process.argv[2] === '-' ? undefined : process.argv[2], stills: process.argv[3] };
-if (!folders.captures && !folders.stills) throw new Error('Pass the folder of raw 1320x2868 captures, or - and the folder of approved App Store stills.');
+// The dark folder holds <name>.png for each screen (for example now.png, poster-hero.png): the same screen in dark
+// appearance, already at the pixel size of the light image it stands in for.
+const arg = i => (process.argv[i] && process.argv[i] !== '-' ? process.argv[i] : undefined);
+const folders = { captures: arg(2), stills: arg(3), dark: arg(4) };
+if (!folders.captures && !folders.stills && !folders.dark) throw new Error('Pass the folder of raw 1320x2868 captures, the folder of approved App Store stills, or the folder of dark versions (use - to skip one).');
 const out = fileURLToPath(new URL('../assets/screens/', import.meta.url));
 mkdirSync(out, { recursive: true });
 const posterWidths = [440, 880];
@@ -57,8 +60,22 @@ for (const [name, s] of Object.entries(screens)) {
     width: meta.width, height: meta.height, widths,
     source: s.file, sourceSha256: createHash('sha256').update(readFileSync(src)).digest('hex'),
     ...(s.crop ? { crop: s.crop } : {}),
+    ...(manifest[name]?.dark ? { dark: manifest[name].dark } : {}),
   };
   prepared += 1;
 }
+if (folders.dark) for (const [name, light] of Object.entries(manifest)) {
+  const src = `${folders.dark}/${name}.png`;
+  if (!existsSync(src)) continue;
+  const meta = await sharp(src).metadata();
+  // Same pixel size as the light image, or the page would shift when the colour scheme changes.
+  if (meta.width !== light.width || meta.height !== light.height) throw new Error(`${name}: dark is ${meta.width}x${meta.height} but light is ${light.width}x${light.height}`);
+  for (const w of light.widths) {
+    await sharp(src).resize(w).avif({ quality: 62, effort: 6 }).toFile(`${out}lesslate-${name}-dark-${w}.avif`);
+    await sharp(src).resize(w).webp({ quality: 84, effort: 6 }).toFile(`${out}lesslate-${name}-dark-${w}.webp`);
+  }
+  light.dark = { sourceSha256: createHash('sha256').update(readFileSync(src)).digest('hex') };
+  prepared += 1;
+}
 writeFileSync(manifestUrl, JSON.stringify(manifest, null, 2) + '\n');
-console.log(`Prepared ${prepared} of ${Object.keys(screens).length} images.`);
+console.log(`Prepared ${prepared} images.`);

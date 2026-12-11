@@ -103,6 +103,10 @@ function checkStructure(label, html) {
     if (a.alt === undefined || a.alt === true) errors.push(`${label}: image without alt: ${img.slice(0, 80)}`);
     if (!a.width || !a.height) errors.push(`${label}: image without width and height: ${img.slice(0, 80)}`);
   }
+  // App screens follow the colour scheme: a picture without dark sources would show a light screen on a dark page.
+  for (const [picture] of html.matchAll(/<picture>[\s\S]*?<\/picture>/g)) {
+    if (!picture.includes('media="(prefers-color-scheme: dark)"')) errors.push(`${label}: picture without dark sources: ${picture.match(/<img\b[^>]*/)?.[0].slice(0, 80)}`);
+  }
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
   for (const id of new Set(ids.filter((value, i) => ids.indexOf(value) !== i))) errors.push(`${label}: id "${id}" is used more than once`);
   for (const landmark of ['<header', '<nav', '<main', '<footer']) {
@@ -169,6 +173,7 @@ if (process.argv.includes('--self-test')) {
   assert.equal(checkNaming('x', '<img alt="Less Late screen">', forbidden).length, 1);
   assert.equal(checkStructure('x', '<header><nav></nav></header><main><h1>a</h1><h3>b</h3><img src="a"></main><footer></footer>').length, 3);
   assert.match(checkStructure('x', '<header><nav></nav></header><main><h1 id="a">a</h1><p id="a"></p></main><footer></footer>')[0], /more than once/);
+  assert.match(checkStructure('x', '<header><nav></nav></header><main><h1>a</h1><picture><source srcset="a"><img src="a" alt="a" width="1" height="1"></picture></main><footer></footer>')[0], /without dark sources/);
   assert.ok(Math.abs(contrast('#000000', '#FFFFFF') - 21) < 0.01);
   const rules = { minWords: 300, shingle: 12, bannedTerms: ['anxiety'] };
   const thin = checkUseCase({ path: '/t/', need: 'short' }, '<p>one two three</p>', [], rules);
@@ -283,20 +288,25 @@ if (process.argv.includes('--app-tokens')) {
 function screenSources(name, sizes) {
   const screen = screens[name];
   if (!screen) throw new Error(`Unknown screen "${name}". Add it with scripts/prepare-images.mjs.`);
-  const set = ext => screen.widths.map(w => `/assets/screens/lesslate-${name}-${w}.${ext} ${w}w`).join(', ');
-  return { screen, avif: set('avif'), webp: set('webp'), sizes };
+  if (!screen.dark) throw new Error(`Screen "${name}" has no dark appearance version. Add one with scripts/prepare-images.mjs.`);
+  const set = (ext, mode = '') => screen.widths.map(w => `/assets/screens/lesslate-${name}${mode}-${w}.${ext} ${w}w`).join(', ');
+  return { screen, avif: set('avif'), webp: set('webp'), darkAvif: set('avif', '-dark'), darkWebp: set('webp', '-dark'), sizes };
 }
 
-/** <ll-screen name="now" alt="..." caption="..." class="..." sizes="..." eager></ll-screen> */
+/** <ll-screen name="now" alt="..." caption="..." class="..." sizes="..." eager></ll-screen>
+ * Renders a <picture> whose first sources are the dark appearance files, chosen by prefers-color-scheme.
+ * Dark and light files are the same pixel size (prepare-images refuses otherwise), so the swap cannot shift the layout. */
 function renderScreen(tag) {
   const a = attrs(tag);
   if (!a.alt || a.alt === true || /screenshot/i.test(a.alt)) throw new Error(`ll-screen ${a.name}: alt must say what the screen shows`);
   const sizes = a.sizes || '(max-width: 640px) 72vw, 320px';
-  const { screen, avif, webp } = screenSources(a.name, sizes);
+  const { screen, avif, webp, darkAvif, darkWebp } = screenSources(a.name, sizes);
   const loading = a.eager ? 'fetchpriority="high"' : 'loading="lazy"';
   const caption = a.caption ? `\n<figcaption>${a.caption}</figcaption>` : '';
   return `<figure class="screen${a.class ? ` ${a.class}` : ''}">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="${darkAvif}" sizes="${sizes}">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="${darkWebp}" sizes="${sizes}">
 <source type="image/avif" srcset="${avif}" sizes="${sizes}">
 <source type="image/webp" srcset="${webp}" sizes="${sizes}">
 <img src="/assets/screens/lesslate-${a.name}-${screen.widths[Math.min(1, screen.widths.length - 1)]}.webp" alt="${a.alt}" width="${screen.width}" height="${screen.height}" ${loading} decoding="async">
@@ -413,8 +423,9 @@ function head(page) {
   ];
   if (meta.preloadScreen) {
     const sizes = meta.preloadSizes || '(max-width: 640px) 72vw, 320px';
-    const { avif } = screenSources(meta.preloadScreen, sizes);
-    lines.push(`<link rel="preload" as="image" type="image/avif" imagesrcset="${avif}" imagesizes="${sizes}" fetchpriority="high">`);
+    const { avif, darkAvif } = screenSources(meta.preloadScreen, sizes);
+    lines.push(`<link rel="preload" as="image" type="image/avif" media="(prefers-color-scheme: light)" imagesrcset="${avif}" imagesizes="${sizes}" fetchpriority="high">`);
+    lines.push(`<link rel="preload" as="image" type="image/avif" media="(prefers-color-scheme: dark)" imagesrcset="${darkAvif}" imagesizes="${sizes}" fetchpriority="high">`);
   }
   lines.push(
     '<link rel="stylesheet" href="/tokens.css">',

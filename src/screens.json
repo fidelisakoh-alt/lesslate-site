@@ -8,7 +8,10 @@
       1320
     ],
     "source": "f-armed.png",
-    "sourceSha256": "90a3db67f7eaf2c3cf8b7e27dfd4f3ee7d8ee9a2844ca882be9c605c5de67c33"
+    "sourceSha256": "90a3db67f7eaf2c3cf8b7e27dfd4f3ee7d8ee9a2844ca882be9c605c5de67c33",
+    "dark": {
+      "sourceSha256": "56d89d3fc8be208ed83c9bfeb3e9775485388b18eea72480704ab9d08772f271"
+    }
   },
   "now": {
     "width": 1320,
@@ -19,7 +22,10 @@
       1320
     ],
     "source": "f-now.png",
-    "sourceSha256": "e53f5ee4d27a969e23cce2d5232120b11367fd4558d6d732320898d8eb0504a4"
+    "sourceSha256": "e53f5ee4d27a969e23cce2d5232120b11367fd4558d6d732320898d8eb0504a4",
+    "dark": {
+      "sourceSha256": "c6061abec4be0d9bcae5a09bb495d6594fbb994b414a9bc22d5f66a12bee20d5"
+    }
   },
   "out": {
     "width": 1320,
@@ -30,7 +36,10 @@
       1320
     ],
     "source": "f-out.png",
-    "sourceSha256": "12f1471090c6ff1609a1ae2204dfe6d1ac220a49da78994c6d5fca6a76cc9b8d"
+    "sourceSha256": "12f1471090c6ff1609a1ae2204dfe6d1ac220a49da78994c6d5fca6a76cc9b8d",
+    "dark": {
+      "sourceSha256": "f7875040b7ca256db5511bd595fa760194d1338e8f063523ff2c90adcf7ca5d4"
+    }
   },
   "today": {
     "width": 1320,
@@ -52,7 +61,10 @@
       1320
     ],
     "source": "f-routines.png",
-    "sourceSha256": "9864683ce4fed9200a7b0750b09cfb8301dd498fddf3b240e7dc1d910756e962"
+    "sourceSha256": "9864683ce4fed9200a7b0750b09cfb8301dd498fddf3b240e7dc1d910756e962",
+    "dark": {
+      "sourceSha256": "84da4baa89e56daf624345d84909878db1a2bb2606a358b4ceac9d9df46472be"
+    }
   },
   "set-card": {
     "width": 1320,
@@ -69,6 +81,9 @@
       "top": 690,
       "width": 1320,
       "height": 1040
+    },
+    "dark": {
+      "sourceSha256": "7c4b69ff67bfd7d5a58736b0ccab20c1d4bf94f3302044f33ddbfef997fbb689"
     }
   },
   "poster-hero": {
@@ -79,7 +94,10 @@
       880
     ],
     "source": "large/01-hero.png",
-    "sourceSha256": "21a7f2a11fbf8d4389ec8d4268911314041f12313efccd2793a8a72b1c9289c6"
+    "sourceSha256": "21a7f2a11fbf8d4389ec8d4268911314041f12313efccd2793a8a72b1c9289c6",
+    "dark": {
+      "sourceSha256": "8e9d66b2e5a981fb69141338db65b3e28d80b9edec63d71b42c684f8a7089cf8"
+    }
   },
   "poster-out": {
     "width": 1320,
@@ -89,7 +107,10 @@
       880
     ],
     "source": "large/02-out-the-door.png",
-    "sourceSha256": "059bef3cc6df2f7cc242d9b7f5a7fdf2e6812924e35d962eac10e3e6c790c6f5"
+    "sourceSha256": "059bef3cc6df2f7cc242d9b7f5a7fdf2e6812924e35d962eac10e3e6c790c6f5",
+    "dark": {
+      "sourceSha256": "fcdeddda6534efe35fd9b3acc46cbabb2fd6f9cad7009fe00d87de2e6a6c9e13"
+    }
   },
   "poster-arrive": {
     "width": 1320,
@@ -99,7 +120,10 @@
       880
     ],
     "source": "large/03-arrive-by.png",
-    "sourceSha256": "599d99b7eb1be451b62ff6165ff32b81c462c1a8e45f4742c085cc41a7e4bd7b"
+    "sourceSha256": "599d99b7eb1be451b62ff6165ff32b81c462c1a8e45f4742c085cc41a7e4bd7b",
+    "dark": {
+      "sourceSha256": "c5085581c33117e1b4a630c50065d4763fba3a9336caf400003af1d46adbe146"
+    }
   },
   "poster-ringing": {
     "width": 1320,
@@ -109,7 +133,10 @@
       880
     ],
     "source": "large/04-keeps-ringing.png",
-    "sourceSha256": "dc6d8f496426694e279ca9a7eccfad6967410a1ea7bd5c3f8b4a20919950c8ec"
+    "sourceSha256": "dc6d8f496426694e279ca9a7eccfad6967410a1ea7bd5c3f8b4a20919950c8ec",
+    "dark": {
+      "sourceSha256": "f682b491a78724d1f43933c216dc8ce4deec68a59a2743cc3af67a1c4b2009b6"
+    }
   },
   "poster-glance": {
     "width": 1320,
@@ -119,7 +146,10 @@
       880
     ],
     "source": "large/05-at-a-glance.png",
-    "sourceSha256": "be7ab329bb7e579a2fc29751ce6740ea474eebefe6e88c6ff6b4ddc5923bfb32"
+    "sourceSha256": "be7ab329bb7e579a2fc29751ce6740ea474eebefe6e88c6ff6b4ddc5923bfb32",
+    "dark": {
+      "sourceSha256": "1bc241e6854fcd93d424ac1f6c5412db708ff4da86e5cbd326fd42b3d681e8bd"
+    }
   },
   "poster-routines": {
     "width": 1320,
@@ -129,7 +159,10 @@
       880
     ],
     "source": "large/06-routines.png",
-    "sourceSha256": "b8022cd593407e240873eb6e218eedde5673ca2875fa79342ee63f70051ca71b"
+    "sourceSha256": "b8022cd593407e240873eb6e218eedde5673ca2875fa79342ee63f70051ca71b",
+    "dark": {
+      "sourceSha256": "b59bbba43a971812e65fc72ecd036cddd438915b56366eb70fee40cf8d26e6ba"
+    }
   },
   "poster-trips": {
     "width": 1320,
@@ -139,7 +172,10 @@
       880
     ],
     "source": "large/07-saved-trips.png",
-    "sourceSha256": "1204a4a0fb104c746b34502e0ecf94eecb4295c2ac5131cec2b43ffc7f63f4ee"
+    "sourceSha256": "1204a4a0fb104c746b34502e0ecf94eecb4295c2ac5131cec2b43ffc7f63f4ee",
+    "dark": {
+      "sourceSha256": "7f349614dfd1a7ebc44aa607708474d2837082e84b46a96ca3904999c01b7323"
+    }
   },
   "art-cards": {
     "width": 2160,
@@ -155,6 +191,9 @@
       "top": 950,
       "width": 2160,
       "height": 880
+    },
+    "dark": {
+      "sourceSha256": "dce45fa70963afb152d6e982b51935002ec264b52717f824d1755a9349fb5554"
     }
   }
 }

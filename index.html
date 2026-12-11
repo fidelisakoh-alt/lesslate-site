@@ -31,7 +31,8 @@
 <meta name="twitter:image" content="https://lesslate.app/assets/lesslate-social-preview.png">
 <meta name="twitter:image:alt" content="LessLate. Leave on time. For real. A leave time of 08:30 in large light numerals on a pale pearl background.">
 <link rel="preload" href="/assets/fonts/nunito-latin-300-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" type="image/avif" imagesrcset="/assets/screens/lesslate-now-440.avif 440w, /assets/screens/lesslate-now-880.avif 880w, /assets/screens/lesslate-now-1320.avif 1320w" imagesizes="(max-width: 600px) 180px, (max-width: 1133px) 30vw, 340px" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" media="(prefers-color-scheme: light)" imagesrcset="/assets/screens/lesslate-now-440.avif 440w, /assets/screens/lesslate-now-880.avif 880w, /assets/screens/lesslate-now-1320.avif 1320w" imagesizes="(max-width: 600px) 180px, (max-width: 1133px) 30vw, 340px" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" media="(prefers-color-scheme: dark)" imagesrcset="/assets/screens/lesslate-now-dark-440.avif 440w, /assets/screens/lesslate-now-dark-880.avif 880w, /assets/screens/lesslate-now-dark-1320.avif 1320w" imagesizes="(max-width: 600px) 180px, (max-width: 1133px) 30vw, 340px" fetchpriority="high">
 <link rel="stylesheet" href="/tokens.css">
 <link rel="stylesheet" href="/styles.css">
 <script src="/site.js" defer></script>
@@ -64,6 +65,8 @@
 <div class="hero-phones">
 <figure class="screen">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-armed-dark-440.avif 440w, /assets/screens/lesslate-armed-dark-880.avif 880w, /assets/screens/lesslate-armed-dark-1320.avif 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-armed-dark-440.webp 440w, /assets/screens/lesslate-armed-dark-880.webp 880w, /assets/screens/lesslate-armed-dark-1320.webp 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
 <source type="image/avif" srcset="/assets/screens/lesslate-armed-440.avif 440w, /assets/screens/lesslate-armed-880.avif 880w, /assets/screens/lesslate-armed-1320.avif 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
 <source type="image/webp" srcset="/assets/screens/lesslate-armed-440.webp 440w, /assets/screens/lesslate-armed-880.webp 880w, /assets/screens/lesslate-armed-1320.webp 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
 <img src="/assets/screens/lesslate-armed-880.webp" alt="A reminder that is set. A map shows the starting area as a circle, and the card below says Leave in 36 min, rings at 09:41." width="1320" height="2868" loading="lazy" decoding="async">
@@ -71,13 +74,17 @@
 </figure>
 <figure class="screen">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-now-dark-440.avif 440w, /assets/screens/lesslate-now-dark-880.avif 880w, /assets/screens/lesslate-now-dark-1320.avif 1320w" sizes="(max-width: 600px) 180px, (max-width: 1133px) 30vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-now-dark-440.webp 440w, /assets/screens/lesslate-now-dark-880.webp 880w, /assets/screens/lesslate-now-dark-1320.webp 1320w" sizes="(max-width: 600px) 180px, (max-width: 1133px) 30vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-now-440.avif 440w, /assets/screens/lesslate-now-880.avif 880w, /assets/screens/lesslate-now-1320.avif 1320w" sizes="(max-width: 600px) 180px, (max-width: 1133px) 30vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-now-440.webp 440w, /assets/screens/lesslate-now-880.webp 880w, /assets/screens/lesslate-now-1320.webp 1320w" sizes="(max-width: 600px) 180px, (max-width: 1133px) 30vw, 340px">
-<img src="/assets/screens/lesslate-now-880.webp" alt="LessLate at the leave time. The screen says Time to go, then Now in large light letters on a peach sky, with Leave by 09:41 and 50 m to go." width="1320" height="2868" fetchpriority="high" decoding="async">
+<img src="/assets/screens/lesslate-now-880.webp" alt="LessLate at the leave time. The screen says Time to go, then Now in large light letters, with Leave by 09:41 and 50 m to go." width="1320" height="2868" fetchpriority="high" decoding="async">
 </picture>
 </figure>
 <figure class="screen">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-out-dark-440.avif 440w, /assets/screens/lesslate-out-dark-880.avif 880w, /assets/screens/lesslate-out-dark-1320.avif 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-out-dark-440.webp 440w, /assets/screens/lesslate-out-dark-880.webp 880w, /assets/screens/lesslate-out-dark-1320.webp 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
 <source type="image/avif" srcset="/assets/screens/lesslate-out-440.avif 440w, /assets/screens/lesslate-out-880.avif 880w, /assets/screens/lesslate-out-1320.avif 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
 <source type="image/webp" srcset="/assets/screens/lesslate-out-440.webp 440w, /assets/screens/lesslate-out-880.webp 880w, /assets/screens/lesslate-out-1320.webp 1320w" sizes="(max-width: 577px) 150px, (max-width: 1153px) 26vw, 300px">
 <img src="/assets/screens/lesslate-out-880.webp" alt="The You made it out screen. A map shows the path out of the starting area, and the card says Departure confirmed, 09:42." width="1320" height="2868" loading="lazy" decoding="async">
@@ -92,9 +99,11 @@
 <p class="lede">LessLate rings at your leave time, then checks you’ve gone.</p>
 <figure class="screen art">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-art-cards-dark-800.avif 800w, /assets/screens/lesslate-art-cards-dark-1600.avif 1600w" sizes="(max-width: 1040px) 92vw, 960px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-art-cards-dark-800.webp 800w, /assets/screens/lesslate-art-cards-dark-1600.webp 1600w" sizes="(max-width: 1040px) 92vw, 960px">
 <source type="image/avif" srcset="/assets/screens/lesslate-art-cards-800.avif 800w, /assets/screens/lesslate-art-cards-1600.avif 1600w" sizes="(max-width: 1040px) 92vw, 960px">
 <source type="image/webp" srcset="/assets/screens/lesslate-art-cards-800.webp 800w, /assets/screens/lesslate-art-cards-1600.webp 1600w" sizes="(max-width: 1040px) 92vw, 960px">
-<img src="/assets/screens/lesslate-art-cards-1600.webp" alt="Two LessLate cards side by side on a warm peach to aqua sky. The first says Leave now, with Now in large light letters, Leave by 09:41 and 50 m to go. The second says Departure confirmed, 09:42, You made it out on time." width="2160" height="880" loading="lazy" decoding="async">
+<img src="/assets/screens/lesslate-art-cards-1600.webp" alt="Two LessLate cards side by side. The first says Leave now, with Now in large light letters, Leave by 09:41 and 50 m to go. The second says Departure confirmed, 09:42, You made it out on time." width="2160" height="880" loading="lazy" decoding="async">
 </picture>
 </figure>
 </div>
@@ -110,6 +119,8 @@
 <div class="pair">
 <figure class="screen poster">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-poster-ringing-dark-440.avif 440w, /assets/screens/lesslate-poster-ringing-dark-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-poster-ringing-dark-440.webp 440w, /assets/screens/lesslate-poster-ringing-dark-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-poster-ringing-440.avif 440w, /assets/screens/lesslate-poster-ringing-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-poster-ringing-440.webp 440w, /assets/screens/lesslate-poster-ringing-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <img src="/assets/screens/lesslate-poster-ringing-880.webp" alt="App Store still with the headline It keeps ringing until you go. It repeats until you’re 50 metres away. An iPhone shows the Keep moving screen with 28 m to go." width="1320" height="2868" loading="lazy" decoding="async">
@@ -117,6 +128,8 @@
 </figure>
 <figure class="screen poster">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-poster-out-dark-440.avif 440w, /assets/screens/lesslate-poster-out-dark-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-poster-out-dark-440.webp 440w, /assets/screens/lesslate-poster-out-dark-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-poster-out-440.avif 440w, /assets/screens/lesslate-poster-out-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-poster-out-440.webp 440w, /assets/screens/lesslate-poster-out-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <img src="/assets/screens/lesslate-poster-out-880.webp" alt="App Store still with the headline Out the door? It knows. Walk 50 metres. LessLate confirms it. An iPhone shows a map and Departure confirmed, 09:42." width="1320" height="2868" loading="lazy" decoding="async">
@@ -136,6 +149,8 @@
 <div class="pair">
 <figure class="screen poster">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-poster-glance-dark-440.avif 440w, /assets/screens/lesslate-poster-glance-dark-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-poster-glance-dark-440.webp 440w, /assets/screens/lesslate-poster-glance-dark-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-poster-glance-440.avif 440w, /assets/screens/lesslate-poster-glance-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-poster-glance-440.webp 440w, /assets/screens/lesslate-poster-glance-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <img src="/assets/screens/lesslate-poster-glance-880.webp" alt="App Store still with the headline Your leave time, at a glance. Widgets and a Live Activity, on your Lock Screen and Home Screen. Two iPhones show a Lock Screen and a Home Screen with LessLate widgets." width="1320" height="2868" loading="lazy" decoding="async">
@@ -143,6 +158,8 @@
 </figure>
 <figure class="screen poster">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-poster-routines-dark-440.avif 440w, /assets/screens/lesslate-poster-routines-dark-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-poster-routines-dark-440.webp 440w, /assets/screens/lesslate-poster-routines-dark-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-poster-routines-440.avif 440w, /assets/screens/lesslate-poster-routines-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-poster-routines-440.webp 440w, /assets/screens/lesslate-poster-routines-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <img src="/assets/screens/lesslate-poster-routines-880.webp" alt="App Store still with the headline Set your week once. A routine rings on the days you choose. One is free. An iPhone shows a Morning commute routine at 08:15 on weekdays." width="1320" height="2868" loading="lazy" decoding="async">
@@ -163,13 +180,17 @@
 <div class="pair">
 <figure class="screen poster">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-poster-arrive-dark-440.avif 440w, /assets/screens/lesslate-poster-arrive-dark-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-poster-arrive-dark-440.webp 440w, /assets/screens/lesslate-poster-arrive-dark-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-poster-arrive-440.avif 440w, /assets/screens/lesslate-poster-arrive-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-poster-arrive-440.webp 440w, /assets/screens/lesslate-poster-arrive-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
-<img src="/assets/screens/lesslate-poster-arrive-880.webp" alt="App Store still marked Plus, with the headline Know exactly when to leave. Say when you need to arrive. LessLate works back from the journey. An iPhone shows Leave by 10:31 for an 11:00 arrival at London Paddington Station." width="1320" height="2868" loading="lazy" decoding="async">
+<img src="/assets/screens/lesslate-poster-arrive-880.webp" alt="App Store still marked Plus, with the headline Know exactly when to leave. Say when you need to arrive. LessLate works back from the journey. An iPhone shows a leave time worked back from an 11:00 arrival at London Paddington Station." width="1320" height="2868" loading="lazy" decoding="async">
 </picture>
 </figure>
 <figure class="screen poster">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-poster-trips-dark-440.avif 440w, /assets/screens/lesslate-poster-trips-dark-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-poster-trips-dark-440.webp 440w, /assets/screens/lesslate-poster-trips-dark-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-poster-trips-440.avif 440w, /assets/screens/lesslate-poster-trips-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-poster-trips-440.webp 440w, /assets/screens/lesslate-poster-trips-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <img src="/assets/screens/lesslate-poster-trips-880.webp" alt="App Store still marked Plus, with the headline Your regular trips, one tap away. Save a trip once, then set it any time. An iPhone shows two saved trips, Weekday commute and Gym." width="1320" height="2868" loading="lazy" decoding="async">
@@ -244,6 +265,8 @@
 </div>
 <figure class="screen poster">
 <picture>
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="/assets/screens/lesslate-poster-hero-dark-440.avif 440w, /assets/screens/lesslate-poster-hero-dark-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
+<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/assets/screens/lesslate-poster-hero-dark-440.webp 440w, /assets/screens/lesslate-poster-hero-dark-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/avif" srcset="/assets/screens/lesslate-poster-hero-440.avif 440w, /assets/screens/lesslate-poster-hero-880.avif 880w" sizes="(max-width: 879px) 68vw, 340px">
 <source type="image/webp" srcset="/assets/screens/lesslate-poster-hero-440.webp 440w, /assets/screens/lesslate-poster-hero-880.webp 880w" sizes="(max-width: 879px) 68vw, 340px">
 <img src="/assets/screens/lesslate-poster-hero-880.webp" alt="App Store still with the headline Leave on time. For real. The alarm that checks you’ve actually left. An iPhone shows the Time to go screen with Now in large light letters." width="1320" height="2868" loading="lazy" decoding="async">

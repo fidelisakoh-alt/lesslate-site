@@ -77,6 +77,20 @@ The home page now leads with pictures and carries far less text. Its claims, and
 
 The seven App Store stills (`poster-*` in `src/screens.json`) and the cards cropped from the approved search art (`art-cards`) are shown whole, with their approved headlines baked in. Their alt text repeats those headlines. The five-country availability line and the privacy summary band were removed from the home page; the privacy policy is unchanged.
 
+## Dark appearance screens
+
+In dark mode every app screen on the site is the same screen captured in dark appearance. The dark captures were made on 11 December 2026 from the 2.0.1 (20) Debug build, on the same simulator and with the same invented data as the light set. The seven stills and the two cards were drawn again with the same layout and headlines, with only the background, text and bezel colours moved to the dark Pearl palette. Nothing in the app UI was repainted.
+
+Where a dark picture differs from the light one:
+
+| Picture | Difference | Why |
+|---|---|---|
+| `poster-arrive` | Dark shows "By car 35 min" and "Leave by 10:25"; light shows 29 min and 10:31 | The travel time is Apple Maps' live estimate at the moment of capture. The alt text names the 11:00 arrival and the station, not the leave time |
+| `poster-glance` | The Lock Screen's Live Activity and notification are light in both | iOS kept them light on the light peach wallpaper while the screen was awake. The Home Screen widgets are dark |
+| `poster-arrive`, `poster-trips` | Status bar composited from a banner-free capture of the same sheet, as in the light set | A Debug build shows a "TEST PLUS ACCESS" banner in the Plus state. Only the banner pixels were replaced |
+
+`today` has no dark version. It is not shown on any page; it is only listed in the app's structured data.
+
 ## Deliberately left out
 
 No claim is made about any of these, because there is no device evidence: battery use, Focus and Silent Mode, Apple Watch, iPad, the Dynamic Island, how often widgets refresh, whether the alarm rings when the iPhone is locked, and the system alarm on the Lock Screen. "Momentum Mode" is no longer used as a feature name on the marketing pages because the 2.0.1 screens say "Time to go" and "Keep moving"; the subscription terms keep the word from the live text.
@@ -87,7 +101,7 @@ The build refuses the word "Pro" anywhere on the site except in these two exact 
 
 | Page | Exact text | Status |
 |---|---|---|
-| `/subscriptions/`, "Plans, pricing and payment" | "In the LessLate 2.0.1 update, LessLate Pro is renamed LessLate Plus. If you have not updated yet, your app and the App Store may still show LessLate Pro. It is the same subscription. Prices and billing periods are unchanged." | Wording from the round 2 review. On hold for Fidelis's approval |
+| `/subscriptions/`, "Plans, pricing and payment" | "In the LessLate 2.0.1 update, LessLate Pro is renamed LessLate Plus. If you have not updated yet, your app and the App Store may still show LessLate Pro. It is the same subscription. Prices and billing periods are unchanged." | Wording from the round 2 review. Approved by Fidelis (round 3 brief, 11 December 2026) |
 | `/plus/`, "Price and billing" | "In the 2.0.1 update, LessLate Pro is renamed LessLate Plus. It is the same subscription." | Wording from the round 2 review |
 
 ## Wording set by review
@@ -104,7 +118,7 @@ Head of LessLate set this wording in the round 2 review of the preview (11 Decem
 
 ## Needs confirmation before release
 
-1. **Rename sentence on `/subscriptions/`.** The wording from the round 2 review is on the preview and is on hold for Fidelis's approval. See "Intentional uses of the old name" above.
+1. **Rename sentence on `/subscriptions/`.** Approved by Fidelis in the round 3 brief. See "Intentional uses of the old name" above.
 2. **Privacy wording for widgets and the App Group.** Decided in the round 2 review and applied. See "Wording set by review" above.
 3. **Reminder timing.** The listing says "a choice of reminder timing". Support and the terms name the intervals (every minute, 2 minutes, 5 minutes) from the code. Product Lead to confirm.
 4. **Prices and minimum iOS** against the live listing on release day.

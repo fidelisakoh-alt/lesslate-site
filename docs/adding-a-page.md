@@ -65,8 +65,16 @@ SHARP=/path/to/node_modules/sharp node scripts/prepare-images.mjs /path/to/raw-c
 
 Pass `-` for a folder you do not have; its images keep their files. The script writes AVIF and WebP at the widths each image needs and updates `src/screens.json`. The source PNGs stay outside the repo; only the optimised files are committed.
 
+Every screen shown on a page also needs a dark appearance version, because the page shows dark screens in dark mode. Capture the same screen with the simulator in dark appearance, name the file after the screen (`now.png`, `poster-hero.png`) at the same pixel size as the light image, and pass the folder as the third argument:
+
+```sh
+SHARP=/path/to/node_modules/sharp node scripts/prepare-images.mjs - - /path/to/dark
+```
+
+The script refuses a dark image whose size differs from the light one, and the build refuses a screen with no dark version. `<ll-screen>` then renders one `<picture>`: dark sources with `media="(prefers-color-scheme: dark)"` first, light sources after, one `width` and `height` for both. The site has no theme switch of its own, so the system setting is the only thing the pictures follow.
+
 ## What the build checks
 
-Title and description length and uniqueness, canonical paths, one `h1` and ordered headings, image `alt`, `width` and `height`, repeated ids, every internal link and anchor, retired or misspelt names (`Less Late`, `LessLate+`, and the old subscription name outside the two exact sentences in `naming.allowed`), em dashes, stray `noindex`, FAQ data matching the visible text, literal colours in `styles.css`, text contrast for every token pair (written to `docs/contrast.md`), the 150 KB first load budget and the use-case rules. It stops with a list of problems if any fail. `node scripts/build.mjs --self-test` checks the checks.
+Title and description length and uniqueness, canonical paths, one `h1` and ordered headings, image `alt`, `width` and `height`, dark sources on every picture, repeated ids, every internal link and anchor, retired or misspelt names (`Less Late`, `LessLate+`, and the old subscription name outside the two exact sentences in `naming.allowed`), em dashes, stray `noindex`, FAQ data matching the visible text, literal colours in `styles.css`, text contrast for every token pair (written to `docs/contrast.md`), the 150 KB first load budget and the use-case rules. It stops with a list of problems if any fail. `node scripts/build.mjs --self-test` checks the checks.
 
 To confirm the colours still match the app: `node scripts/build.mjs --app-tokens /path/to/app/docs/rebrand/specs/tokens/tokens.json`.
