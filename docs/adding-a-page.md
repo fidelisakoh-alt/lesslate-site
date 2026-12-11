@@ -36,7 +36,8 @@ The head, canonical URL, Open Graph and Twitter tags, JSON-LD, its Content Secur
 In the body you can use:
 
 - `{{ios}}`, `{{priceMonthly}}`, `{{priceAnnual}}`, `{{appStoreUrl}}`, `{{updated}}` and any other string in `src/site.json`.
-- `<ll-screen name="now" alt="What the screen shows" caption="Optional"></ll-screen>` for a real app screen. Add `eager` for the first image on a page, `class="poster"` for an App Store still and `class="art"` for wide art.
+- `<ll-screen name="now" alt="What the screen shows" caption="Optional"></ll-screen>` for a real app screen. A whole screen shows as a phone in a CSS frame. Add `eager` for the first image on a page, `class="crop"` for a cropped card or detail and `class="crop wide"` for a wide one.
+- `class="scene scene-<name>"` on a section gives it a gradient between that screen's top and bottom edge colours, in light and dark, with text colours the build has checked for AA.
 - `<ll-faq></ll-faq>` for the FAQ list. `set="home"` shows the home subset, `group="plans"` shows one group and `open` shows the answers.
 
 `lastmod` is the day the page's content really changed, not the build date. Use `"release"` for pages that change with an app release; it reads `releaseDate` from `src/site.json`.
@@ -55,23 +56,17 @@ Copy `src/use-cases/weekly-routine.json`. The build refuses the page unless all 
 
 Record every product claim on the page in `docs/claims.md` with its source.
 
-## New screens and stills
+## New screens
 
-Only real app captures and approved App Store stills, never mock-ups. Add the image to the list in `scripts/prepare-images.mjs` and run it (it needs `sharp`, which is free and is not needed for the normal build):
-
-```sh
-SHARP=/path/to/node_modules/sharp node scripts/prepare-images.mjs /path/to/raw-captures /path/to/ll-share
-```
-
-Pass `-` for a folder you do not have; its images keep their files. The script writes AVIF and WebP at the widths each image needs and updates `src/screens.json`. The source PNGs stay outside the repo; only the optimised files are committed.
-
-Every screen shown on a page also needs a dark appearance version, because the page shows dark screens in dark mode. Capture the same screen with the simulator in dark appearance, name the file after the screen (`now.png`, `poster-hero.png`) at the same pixel size as the light image, and pass the folder as the third argument:
+Only real, clean app captures (no text added), never mock-ups, App Store stills or stock. Capture each screen twice in the Simulator, in light and in dark appearance, with the same state, data and framing, and save both under the same file name in two folders. Add the entry to the list in `scripts/prepare-images.mjs` (with a `crop`, and a `darkCrop` if the dark screen sits differently) and run it. It needs `sharp`, which is free and is not needed for the normal build:
 
 ```sh
-SHARP=/path/to/node_modules/sharp node scripts/prepare-images.mjs - - /path/to/dark
+SHARP=/path/to/node_modules/sharp node scripts/prepare-images.mjs /path/to/light /path/to/dark
 ```
 
-The script refuses a dark image whose size differs from the light one, and the build refuses a screen with no dark version. `<ll-screen>` then renders one `<picture>`: dark sources with `media="(prefers-color-scheme: dark)"` first, light sources after, one `width` and `height` for both. The site has no theme switch of its own, so the system setting is the only thing the pictures follow.
+The script writes AVIF and WebP at 440, 880 and 1320 px for both modes, samples each screen's top and bottom edge colours, and rewrites `src/screens.json` with every entry in its list. It refuses a pair whose sizes differ. The source PNGs stay outside the repo; only the optimised files are committed.
+
+`<ll-screen>` renders one `<picture>`: dark sources with `media="(prefers-color-scheme: dark)"` first, light sources after, one `width` and `height` for both, so switching themes moves nothing. The site has no theme switch of its own, so the system setting is the only thing the pictures follow.
 
 ## What the build checks
 

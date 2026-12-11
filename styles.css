@@ -140,25 +140,23 @@ main > :first-child { padding-top: calc(64px + var(--space-48)); }
     radial-gradient(80% 60% at 0% 0%, var(--sky-warm), transparent 72%),
     radial-gradient(80% 60% at 100% 0%, var(--sky-cool), transparent 72%),
     linear-gradient(180deg, var(--sky-top), var(--sky-mid) 60%, var(--bg-ground)); }
-/* The whole journey in one sweep, Go to Out, as in the App Store header art. */
-.spectrum { background: linear-gradient(100deg, var(--go-sky-warm), var(--go-sky-cool) 22%, var(--go-sky-mid) 44%, var(--left-sky-cool) 72%, var(--left-sky-warm)); }
-.ink { background: var(--fill-primary); color: var(--label-on-primary); }
-.ink .lede { color: inherit; opacity: 0.82; }
+/* Each home section sits in its own screen's light: a gradient between that screen's top and bottom edge
+   colours, sampled per mode into tokens.css (.scene-now and so on), with text colours that pass AA on it. */
+.scene { background: linear-gradient(180deg, var(--scene-top), var(--scene-bottom)); color: var(--label-primary); }
 
-/* Real app screens, unframed, at true proportions. */
-.screen { margin: 0; width: min(72vw, 320px); flex: none; }
-.screen img {
-  display: block; width: 100%;
-  border-radius: 12.5% / 5.75%;
-  box-shadow: 0 0 0 1px var(--separator), var(--shadow-screen);
+/* Real app screens. A whole screen is a phone in a CSS frame; a crop is one card or detail, zoomed. */
+.screen { --bezel: var(--label-primary); margin: 0; width: min(72vw, 320px); flex: none; }
+@media (prefers-color-scheme: dark) { .screen { --bezel: var(--label-on-primary); } }
+.screen picture {
+  display: block; padding: 3.2%; border-radius: 16.5% / 7.6%;
+  background: var(--bezel); box-shadow: 0 0 0 1px var(--rim), var(--shadow-screen);
 }
+.screen img { display: block; width: 100%; height: auto; border-radius: 13.6% / 6.3%; }
 .screen figcaption { margin-top: var(--space-16); font-size: 0.8125rem; line-height: 1.35; text-align: center; color: var(--label-secondary); }
-.screen.card-shot { width: min(100%, 420px); }
-.screen.card-shot img { border-radius: var(--radius-m); }
-/* App Store stills and art are whole pictures, so they get plain rounded corners. */
-.screen.poster { width: min(68vw, 300px); }
-.screen.poster img, .screen.art img { border-radius: var(--radius-m); box-shadow: var(--shadow-screen); }
-.screen.art { width: min(100%, 960px); margin-inline: auto; }
+.screen.crop { width: min(100%, 440px); }
+.screen.crop picture { padding: 0; border-radius: var(--radius-l); background: none; box-shadow: 0 0 0 1px var(--separator), var(--shadow-screen); }
+.screen.crop img { border-radius: var(--radius-l); }
+.screen.wide { width: min(100%, 720px); margin-inline: auto; }
 
 /* Home */
 .hero { position: relative; z-index: 1; overflow-x: clip; text-align: center; }
@@ -183,17 +181,12 @@ main > :first-child { padding-top: calc(64px + var(--space-48)); }
 .act-grid { display: grid; gap: var(--space-48); align-items: center; }
 .act-copy h2 { max-width: 9em; margin-bottom: var(--space-16); }
 .act-copy .lede { margin-bottom: var(--space-8); color: var(--label-primary); }
-/* Two stills, large and slightly overlapping. */
-.pair { display: flex; flex-direction: column; }
-.pair .poster:first-child { align-self: flex-start; rotate: -2deg; }
-.pair .poster:last-child { position: relative; align-self: flex-end; margin-top: -16%; rotate: 2deg; }
+.act-grid > .screen { justify-self: center; }
+.act .screen.crop, .final-cta .screen.crop { width: min(100%, 520px); }
+.act .screen:not(.crop) { width: min(64vw, 300px); }
 @media (min-width: 880px) {
-  .act-grid { grid-template-columns: minmax(0, 1fr) auto; gap: clamp(var(--space-48), 6vw, 96px); }
-  .act.flip .act-grid { grid-template-columns: auto minmax(0, 1fr); }
+  .act-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(var(--space-48), 6vw, 96px); }
   .act.flip .act-copy { order: 2; }
-  .pair { flex-direction: row; align-items: flex-start; }
-  .screen.poster { width: clamp(250px, 27vw, 340px); }
-  .pair .poster:last-child { margin: var(--space-64) 0 0 calc(-1 * var(--space-48)); }
 }
 
 .plans { padding: clamp(var(--space-64), 10vw, 128px) 0 var(--space-48); text-align: center; }
@@ -213,35 +206,29 @@ main > :first-child { padding-top: calc(64px + var(--space-48)); }
 .brief h2 { margin-bottom: var(--space-8); font: 600 0.8125rem/1.25 var(--font-text); letter-spacing: 0.08em; text-transform: uppercase; color: var(--label-secondary); }
 .brief p { max-width: 62em; margin: 0; }
 
-.final-cta { overflow: clip; padding-top: clamp(var(--space-64), 10vw, 128px); }
+.final-cta { padding: clamp(var(--space-64), 10vw, 128px) 0; }
 .final-grid { display: grid; gap: var(--space-48); justify-items: center; text-align: center; }
 .final-copy h2 { max-width: 9em; margin-inline: auto; }
 .final-copy .note { margin: var(--space-16) 0 var(--space-4); }
-/* The first still again, rising from the foot of the page. */
-.final-cta .poster { margin-bottom: -28%; rotate: -3deg; }
 @media (min-width: 880px) {
   .final-grid { grid-template-columns: minmax(0, 1fr) auto; justify-items: start; align-items: center; text-align: left; gap: clamp(var(--space-48), 8vw, 128px); }
   .final-copy h2 { margin-inline: 0; }
-  .final-cta .poster { margin-bottom: -18%; }
 }
 
-/* Motion: phones rise once on load, stills settle as they scroll in. Position only, never opacity,
+/* Motion: phones rise once on load, the other pictures settle as they scroll in. Position only, never opacity,
    so nothing is hidden if an animation does not run. */
 @media (prefers-reduced-motion: no-preference) {
   .hero-phones .screen { animation: rise 800ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
   .hero-phones .screen:nth-child(1) { animation-delay: 100ms; }
   .hero-phones .screen:nth-child(3) { animation-delay: 180ms; }
   @keyframes rise { from { transform: translateY(64px); } }
-  .poster img, .store-badge img { transition: transform 240ms ease-out; }
+  .store-badge img { transition: transform 240ms ease-out; }
   @media (hover: hover) {
-    .poster:hover img { transform: translateY(-6px); }
     .store-badge:hover img { transform: scale(1.04); }
   }
   @supports (animation-timeline: view()) {
-    .pair .poster, .screen.art, .final-cta .poster { animation: settle linear both; animation-timeline: view(); animation-range: entry 0% cover 32%; }
-    .pair .poster:last-child { animation-name: settle-late; }
+    .act .screen, .statement .screen, .final-cta .screen { animation: settle linear both; animation-timeline: view(); animation-range: entry 0% cover 32%; }
     @keyframes settle { from { transform: translateY(56px); } }
-    @keyframes settle-late { from { transform: translateY(120px); } }
   }
 }
 

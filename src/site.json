@@ -19,7 +19,7 @@
   "ogImageAlt": "LessLate. Leave on time. For real. A leave time of 08:30 in large light numerals on a pale pearl background.",
   "icon": "/assets/lesslate-icon.png",
   "appDescription": "An iPhone app that helps you leave on time. Set a leave time, get an alarm when it is time to go, and receive follow up reminders until LessLate confirms you have left.",
-  "appScreenshots": ["now", "out", "armed", "today"],
+  "appScreenshots": ["now", "armed", "home", "routines"],
   "brief": [
     "LessLate is an iPhone app that helps you leave on time.",
     "It sets a leave-time alarm, sends follow up reminders if you are still at your starting place, and confirms departure when you move more than 50 metres away.",

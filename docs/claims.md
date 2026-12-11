@@ -60,36 +60,34 @@ These are published today and nothing in the 2.0.1 code contradicts them, but no
 | Turning analytics off clears the unsent queue and does not delete events already received | Support |
 | Starting a Live Activity later in the background is not guaranteed | Support |
 
-## Home page after the round 3 design pass
+## Home page pictures and claims
 
-The home page now leads with pictures and carries far less text. Its claims, and where each was checked:
+The home page leads with pictures and carries little text. Its claims, and where each was checked:
 
 | Claim | Source |
 |---|---|
-| "The alarm that checks you’ve actually left." | App Store still 01, approved |
+| "The alarm that checks you’ve actually left." | Approved App Store subhead; Code: `DepartureProgressPolicy.swift` |
 | "No account needed. Your reminders stay on your iPhone." | Listing: "Your reminder information stays on your device. No LessLate account is required." The brief suggested "data stays on your iPhone"; the narrower wording is used because the privacy policy says Apple Maps, RevenueCat and optional analytics receive some data |
 | "LessLate rings at your leave time, then checks you’ve gone." | Listing; Code: `DepartureProgressPolicy.swift` |
-| "Tapping Stop isn’t leaving. The alarm repeats until you’re actually out, then confirms it." | Code: `ReminderPressure.swift`, `DepartureProgressPolicy.swift`; App Store stills 04 and 02 |
-| "Widgets, a Live Activity and one weekly routine. All free." | Code: no entitlement check in `LessLateWidgets/`, `LiveActivityEligibility`, `freeRoutineCount = 1`; App Store stills 05 and 06 |
-| "Plus works out when to leave, and saves your regular trips." | Listing; App Store stills 03 and 07 |
+| "Tapping Stop isn’t leaving. The alarm repeats until you’re actually out, then confirms it." | Code: `ReminderPressure.swift`, `DepartureProgressPolicy.swift` |
+| "Widgets, a Live Activity and one weekly routine. All free." | Code: no entitlement check in `LessLateWidgets/`, `LiveActivityEligibility`, `freeRoutineCount = 1` |
+| "Plus works out when to leave, and saves your regular trips." | Listing |
 | Free: "Leave by reminders, the departure check, widgets and one weekly routine." Plus: "Arrive by, saved trips, more routines and a choice of reminder timing." | As in "Verified" above |
 | "Departure detection depends on location accuracy and permissions. Travel times are estimates." | Live site wording, shortened |
 
-The seven App Store stills (`poster-*` in `src/screens.json`) and the cards cropped from the approved search art (`art-cards`) are shown whole, with their approved headlines baked in. Their alt text repeats those headlines. The five-country availability line and the privacy summary band were removed from the home page; the privacy policy is unchanged.
+No App Store still or header art is used on the site. Every picture is a clean capture from the 2.0.1 (20) Debug build in the Simulator, with invented data and no text added: a whole screen in a CSS phone frame (`armed`, `now`, `home`, `lock`, `routines`) or an exact crop of one card or detail (`now-card`, `moving-card`, `out-map`, `trips-card`, `set-card`). All the words around them are page text. Each home section's background runs between its own screen's top and bottom edge colours, sampled per mode by `scripts/prepare-images.mjs`.
 
 ## Dark appearance screens
 
-In dark mode every app screen on the site is the same screen captured in dark appearance. The dark captures were made on 11 December 2026 from the 2.0.1 (20) Debug build, on the same simulator and with the same invented data as the light set. The seven stills and the two cards were drawn again with the same layout and headlines, with only the background, text and bezel colours moved to the dark Pearl palette. Nothing in the app UI was repainted.
+In dark mode every picture is the same screen captured in dark appearance on 11 December 2026, on the same simulator, with the same invented data, state and framing as the light capture. Nothing in the app UI was repainted.
 
 Where a dark picture differs from the light one:
 
 | Picture | Difference | Why |
 |---|---|---|
-| `poster-arrive` | Dark shows "By car 35 min" and "Leave by 10:25"; light shows 29 min and 10:31 | The travel time is Apple Maps' live estimate at the moment of capture. The alt text names the 11:00 arrival and the station, not the leave time |
-| `poster-glance` | The Lock Screen's Live Activity and notification are light in both | iOS kept them light on the light peach wallpaper while the screen was awake. The Home Screen widgets are dark |
-| `poster-arrive`, `poster-trips` | Status bar composited from a banner-free capture of the same sheet, as in the light set | A Debug build shows a "TEST PLUS ACCESS" banner in the Plus state. Only the banner pixels were replaced |
-
-`today` has no dark version. It is not shown on any page; it is only listed in the app's structured data.
+| `home`, `lock` | The wallpaper is the same light peach in both, and the Lock Screen's Live Activity and notification stay light | iOS keeps them light on a light wallpaper while the screen is awake. The Home Screen widgets are dark. Those two sections keep dark text in dark mode so it passes AA on the peach |
+| `moving-card` | The ruler under "28 m to go" labels the marker 22 m in dark and the midpoint 25 m in light | Both are the app's own ruler at 22 m so far |
+| `trips-card` | Status bar composited from a banner-free capture of the same sheet, as in the light set (the status bar is outside the crop) | A Debug build shows a "TEST PLUS ACCESS" banner in the Plus state. Only the banner pixels were replaced |
 
 ## Deliberately left out
 

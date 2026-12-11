@@ -9,8 +9,16 @@
     ],
     "source": "f-armed.png",
     "sourceSha256": "90a3db67f7eaf2c3cf8b7e27dfd4f3ee7d8ee9a2844ca882be9c605c5de67c33",
+    "edges": {
+      "top": "#EAE4DF",
+      "bottom": "#EAE5DA"
+    },
     "dark": {
-      "sourceSha256": "56d89d3fc8be208ed83c9bfeb3e9775485388b18eea72480704ab9d08772f271"
+      "sourceSha256": "56d89d3fc8be208ed83c9bfeb3e9775485388b18eea72480704ab9d08772f271",
+      "edges": {
+        "top": "#3C526C",
+        "bottom": "#3D4F6D"
+      }
     }
   },
   "now": {
@@ -23,11 +31,19 @@
     ],
     "source": "f-now.png",
     "sourceSha256": "e53f5ee4d27a969e23cce2d5232120b11367fd4558d6d732320898d8eb0504a4",
+    "edges": {
+      "top": "#F7AC8C",
+      "bottom": "#FBDCAB"
+    },
     "dark": {
-      "sourceSha256": "c6061abec4be0d9bcae5a09bb495d6594fbb994b414a9bc22d5f66a12bee20d5"
+      "sourceSha256": "c6061abec4be0d9bcae5a09bb495d6594fbb994b414a9bc22d5f66a12bee20d5",
+      "edges": {
+        "top": "#653932",
+        "bottom": "#1A222A"
+      }
     }
   },
-  "out": {
+  "home": {
     "width": 1320,
     "height": 2868,
     "widths": [
@@ -35,13 +51,21 @@
       880,
       1320
     ],
-    "source": "f-out.png",
-    "sourceSha256": "12f1471090c6ff1609a1ae2204dfe6d1ac220a49da78994c6d5fca6a76cc9b8d",
+    "source": "f-home-peach.png",
+    "sourceSha256": "e9e417931b410c747bc3e03c4b3af40e0aeb8c0340a0d52521bca8489e89513e",
+    "edges": {
+      "top": "#FFCFBA",
+      "bottom": "#FFCFB9"
+    },
     "dark": {
-      "sourceSha256": "f7875040b7ca256db5511bd595fa760194d1338e8f063523ff2c90adcf7ca5d4"
+      "sourceSha256": "c2fd0cec68c2fdb097c691de55ea64ee65d4ac8fcb8bd041f2da3602a92d1c37",
+      "edges": {
+        "top": "#FFCFBA",
+        "bottom": "#FFCFB9"
+      }
     }
   },
-  "today": {
+  "lock": {
     "width": 1320,
     "height": 2868,
     "widths": [
@@ -49,8 +73,19 @@
       880,
       1320
     ],
-    "source": "f-today-2.png",
-    "sourceSha256": "a7c3e2fbc811db9647b85ad2f3c82247d83882cfdf1deaeb781eea0d6b63e7a4"
+    "source": "f-lock-peach.png",
+    "sourceSha256": "8ea248a34073f96ed5f8dbc5387cf79864307e4ac902b32e5980c8884e1acf47",
+    "edges": {
+      "top": "#EBBDA9",
+      "bottom": "#E6BBA7"
+    },
+    "dark": {
+      "sourceSha256": "56b7d574833355174e20cfa9ea808383cde0019bc616ca40b025f50fb832b8d0",
+      "edges": {
+        "top": "#EBBDA9",
+        "bottom": "#E6BAA7"
+      }
+    }
   },
   "routines": {
     "width": 1320,
@@ -62,8 +97,16 @@
     ],
     "source": "f-routines.png",
     "sourceSha256": "9864683ce4fed9200a7b0750b09cfb8301dd498fddf3b240e7dc1d910756e962",
+    "edges": {
+      "top": "#DDE3DE",
+      "bottom": "#EFF0F0"
+    },
     "dark": {
-      "sourceSha256": "84da4baa89e56daf624345d84909878db1a2bb2606a358b4ceac9d9df46472be"
+      "sourceSha256": "84da4baa89e56daf624345d84909878db1a2bb2606a358b4ceac9d9df46472be",
+      "edges": {
+        "top": "#1C2E37",
+        "bottom": "#0D161C"
+      }
     }
   },
   "set-card": {
@@ -75,125 +118,141 @@
       1320
     ],
     "source": "f-set-leaveby.png",
-    "sourceSha256": "80d54da529d440be4421c472c730a9c45fc2b76e0dee54776672b79a4d938612",
     "crop": {
       "left": 0,
       "top": 690,
       "width": 1320,
       "height": 1040
     },
-    "dark": {
-      "sourceSha256": "7c4b69ff67bfd7d5a58736b0ccab20c1d4bf94f3302044f33ddbfef997fbb689"
-    }
-  },
-  "poster-hero": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880
-    ],
-    "source": "large/01-hero.png",
-    "sourceSha256": "21a7f2a11fbf8d4389ec8d4268911314041f12313efccd2793a8a72b1c9289c6",
-    "dark": {
-      "sourceSha256": "8e9d66b2e5a981fb69141338db65b3e28d80b9edec63d71b42c684f8a7089cf8"
-    }
-  },
-  "poster-out": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880
-    ],
-    "source": "large/02-out-the-door.png",
-    "sourceSha256": "059bef3cc6df2f7cc242d9b7f5a7fdf2e6812924e35d962eac10e3e6c790c6f5",
-    "dark": {
-      "sourceSha256": "fcdeddda6534efe35fd9b3acc46cbabb2fd6f9cad7009fe00d87de2e6a6c9e13"
-    }
-  },
-  "poster-arrive": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880
-    ],
-    "source": "large/03-arrive-by.png",
-    "sourceSha256": "599d99b7eb1be451b62ff6165ff32b81c462c1a8e45f4742c085cc41a7e4bd7b",
-    "dark": {
-      "sourceSha256": "c5085581c33117e1b4a630c50065d4763fba3a9336caf400003af1d46adbe146"
-    }
-  },
-  "poster-ringing": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880
-    ],
-    "source": "large/04-keeps-ringing.png",
-    "sourceSha256": "dc6d8f496426694e279ca9a7eccfad6967410a1ea7bd5c3f8b4a20919950c8ec",
-    "dark": {
-      "sourceSha256": "f682b491a78724d1f43933c216dc8ce4deec68a59a2743cc3af67a1c4b2009b6"
-    }
-  },
-  "poster-glance": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880
-    ],
-    "source": "large/05-at-a-glance.png",
-    "sourceSha256": "be7ab329bb7e579a2fc29751ce6740ea474eebefe6e88c6ff6b4ddc5923bfb32",
-    "dark": {
-      "sourceSha256": "1bc241e6854fcd93d424ac1f6c5412db708ff4da86e5cbd326fd42b3d681e8bd"
-    }
-  },
-  "poster-routines": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880
-    ],
-    "source": "large/06-routines.png",
-    "sourceSha256": "b8022cd593407e240873eb6e218eedde5673ca2875fa79342ee63f70051ca71b",
-    "dark": {
-      "sourceSha256": "b59bbba43a971812e65fc72ecd036cddd438915b56366eb70fee40cf8d26e6ba"
-    }
-  },
-  "poster-trips": {
-    "width": 1320,
-    "height": 2868,
-    "widths": [
-      440,
-      880
-    ],
-    "source": "large/07-saved-trips.png",
-    "sourceSha256": "1204a4a0fb104c746b34502e0ecf94eecb4295c2ac5131cec2b43ffc7f63f4ee",
-    "dark": {
-      "sourceSha256": "7f349614dfd1a7ebc44aa607708474d2837082e84b46a96ca3904999c01b7323"
-    }
-  },
-  "art-cards": {
-    "width": 2160,
-    "height": 880,
-    "widths": [
-      800,
-      1600
-    ],
-    "source": "search.png",
-    "sourceSha256": "fb7f5b19c74497e9bc0b367c8db90b0d4966018c025da857c34dd3e88f4bb618",
-    "crop": {
-      "left": 840,
-      "top": 950,
-      "width": 2160,
-      "height": 880
+    "sourceSha256": "80d54da529d440be4421c472c730a9c45fc2b76e0dee54776672b79a4d938612",
+    "edges": {
+      "top": "#DDE3DE",
+      "bottom": "#EFF0F0"
     },
     "dark": {
-      "sourceSha256": "dce45fa70963afb152d6e982b51935002ec264b52717f824d1755a9349fb5554"
+      "crop": {
+        "left": 0,
+        "top": 586,
+        "width": 1320,
+        "height": 1040
+      },
+      "sourceSha256": "ff816af9e1da973b527778487522f8c7cb21fd90693f07746d4cbc60c6b6e3b8",
+      "edges": {
+        "top": "#1C2E37",
+        "bottom": "#0D161C"
+      }
+    }
+  },
+  "now-card": {
+    "width": 1320,
+    "height": 1200,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-now.png",
+    "crop": {
+      "left": 0,
+      "top": 500,
+      "width": 1320,
+      "height": 1200
+    },
+    "sourceSha256": "e53f5ee4d27a969e23cce2d5232120b11367fd4558d6d732320898d8eb0504a4",
+    "edges": {
+      "top": "#F7AC8C",
+      "bottom": "#FBDCAB"
+    },
+    "dark": {
+      "sourceSha256": "c6061abec4be0d9bcae5a09bb495d6594fbb994b414a9bc22d5f66a12bee20d5",
+      "edges": {
+        "top": "#653932",
+        "bottom": "#1A222A"
+      }
+    }
+  },
+  "moving-card": {
+    "width": 1320,
+    "height": 860,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-keepmoving-28.png",
+    "crop": {
+      "left": 0,
+      "top": 500,
+      "width": 1320,
+      "height": 860
+    },
+    "sourceSha256": "b97b88792fbc4f388811342ff413cff26e888177f05f3aef9fa989a27161d30f",
+    "edges": {
+      "top": "#F7AC8C",
+      "bottom": "#FBDCAB"
+    },
+    "dark": {
+      "sourceSha256": "b3ef7618890003d898bddba79eb3e75dcc3d9313d25c128f728533e3529a76e8",
+      "edges": {
+        "top": "#643931",
+        "bottom": "#1A222A"
+      }
+    }
+  },
+  "out-map": {
+    "width": 1320,
+    "height": 1040,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-out.png",
+    "crop": {
+      "left": 0,
+      "top": 340,
+      "width": 1320,
+      "height": 1040
+    },
+    "sourceSha256": "12f1471090c6ff1609a1ae2204dfe6d1ac220a49da78994c6d5fca6a76cc9b8d",
+    "edges": {
+      "top": "#F2F1EC",
+      "bottom": "#EFF0F0"
+    },
+    "dark": {
+      "sourceSha256": "f7875040b7ca256db5511bd595fa760194d1338e8f063523ff2c90adcf7ca5d4",
+      "edges": {
+        "top": "#394E66",
+        "bottom": "#0D161C"
+      }
+    }
+  },
+  "trips-card": {
+    "width": 1320,
+    "height": 1260,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-savedtrips-plus-statusbar.png",
+    "crop": {
+      "left": 0,
+      "top": 440,
+      "width": 1320,
+      "height": 1260
+    },
+    "sourceSha256": "4f80fefce891e5a1af097dddce166bcb009e4b6e1dda39616673e470e37f7262",
+    "edges": {
+      "top": "#B1B6B2",
+      "bottom": "#EFF0F0"
+    },
+    "dark": {
+      "sourceSha256": "7e8699fd6285f395ebd40af69a995262eaed2a8fe3a737f9c58fdfa1c1347a39",
+      "edges": {
+        "top": "#0F181D",
+        "bottom": "#0D161C"
+      }
     }
   }
 }

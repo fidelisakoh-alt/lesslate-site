@@ -35,9 +35,9 @@ The output (`index.html`, the page folders, `tokens.css`, `sitemap.xml`, `llms.t
 
 ## Design
 
-The site follows the app's Pearl design system (v11.1). `src/tokens.json` holds the values copied from the app, `tokens.css` is generated from it for light and dark, and `styles.css` may only use those tokens. Numbers and headings are set in Nunito Light (SIL Open Font License, `assets/fonts/OFL.txt`), self hosted as one 14 KB file; body text uses the system font. Pictures are real app captures and the approved 2.0.1 App Store stills, served as AVIF and WebP. Each has a dark appearance version of the same size, and the page shows whichever matches the system colour scheme. Brand marks are the D5 kit files, not redrawn.
+The site follows the app's Pearl design system (v11.1). `src/tokens.json` holds the values copied from the app, `tokens.css` is generated from it for light and dark, and `styles.css` may only use those tokens. Numbers and headings are set in Nunito Light (SIL Open Font License, `assets/fonts/OFL.txt`), self hosted as one 14 KB file; body text uses the system font. Pictures are clean 2.0.1 app captures, shown as a phone in a CSS frame or as a cropped card, served as AVIF and WebP. Each has a dark appearance capture of the same size, and the page shows whichever matches the system colour scheme. Each home section's gradient is sampled from its own screen. Brand marks are the D5 kit files, not redrawn.
 
-The header stays fixed so "Get LessLate" is always in reach. Motion is small and CSS only: the hero phones rise once on load and the stills settle as they scroll into view. All of it sits inside `prefers-reduced-motion: no-preference`, and it moves position only, so nothing is hidden if an animation does not run.
+The header stays fixed so "Get LessLate" is always in reach. Motion is small and CSS only: the hero phones rise once on load and the other pictures settle as they scroll into view. All of it sits inside `prefers-reduced-motion: no-preference`, and it moves position only, so nothing is hidden if an animation does not run.
 
 ## Rules that stand
 
