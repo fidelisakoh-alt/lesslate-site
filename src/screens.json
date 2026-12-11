@@ -254,5 +254,27 @@
         "bottom": "#0D161C"
       }
     }
+  },
+  "set": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-set-leaveby.png",
+    "sourceSha256": "e7240aaea66a63fa66b068d70773b393a613512a3976a1e15b75dae33fb2a0fa",
+    "edges": {
+      "top": "#DDE3DE",
+      "bottom": "#EFF0F0"
+    },
+    "dark": {
+      "sourceSha256": "6c0011a60ba274cbb01a4b97e9d2955be14bff998fea434f0ee0d0c1806972c4",
+      "edges": {
+        "top": "#1C2E37",
+        "bottom": "#0D161C"
+      }
+    }
   }
 }
