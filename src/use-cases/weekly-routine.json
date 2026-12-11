@@ -1,0 +1,62 @@
+{
+  "path": "/weekly-routine/",
+  "title": "A weekly routine for the commute or school run | LessLate",
+  "description": "Set one LessLate routine for a journey you repeat, such as a commute or school run. A worked example with real times, setup steps and answers.",
+  "lastmod": "release",
+  "breadcrumb": "Weekly routine",
+  "reviewed": false,
+  "need": "Someone who leaves at the same time on set days wants one alarm that repeats each week and checks they have actually left, without setting it up every morning.",
+  "unique": {
+    "type": "worked-example",
+    "evidence": "Routine editor in LessLate 2.0.1 (AutomaticRoutineEditorView.swift: name, Time, Repeat on, Starting place, Use My Current Location) and the approved capture raw/f-routines.png. The sum 08:45 minus 20 minus 5 minutes is plain arithmetic."
+  },
+  "eyebrow": "Guide",
+  "h1": "One alarm for the journey you make every week.",
+  "lede": "A weekly routine rings at the same leave time on the days you pick, then checks you have gone. This guide walks through a school run from the first sum to the front door.",
+  "sections": [
+    {
+      "id": "what-it-does",
+      "heading": "What a weekly routine is for",
+      "html": "<p>Some departures never change. The 08:15 train, the school gates, the Thursday class. Setting a fresh reminder for each of them is one more job on a busy morning, and it is the first job to be forgotten.</p>\n<p>A routine in LessLate holds three things: a leave time, the weekdays it applies to and the place you set off from. On each of those weekdays it rings at that time without you opening the app. One routine comes with the free plan.</p>\n<ll-screen name=\"routines\" alt=\"The Routines list in LessLate. A routine called Morning commute is set for 08:15 on Monday to Friday, with its switch turned on.\" caption=\"A weekday routine in Routines\"></ll-screen>"
+    },
+    {
+      "id": "worked-example",
+      "heading": "A worked example: the school run",
+      "html": "<div class=\"callout\" data-unique=\"worked-example\">\n<p>The gates open at <strong class=\"time\">08:45</strong>. The walk takes <strong>20 minutes</strong>, and five minutes in hand covers shoes, bags and the door that needs locking twice.</p>\n<p><span class=\"time\">08:45</span> minus 20 minutes is <span class=\"time\">08:25</span>. Take off the five spare minutes and the leave time is <strong class=\"time\">08:20</strong>.</p>\n</div>\n<p>So the routine is called School run, its time is <span class=\"time\">08:20</span> and it repeats from Monday to Friday. Its starting place is home, saved once while you are standing there.</p>\n<p>You choose the time yourself. A routine keeps to it every week, whatever the roads are doing, so build your own margin into the sum as the example does.</p>"
+    },
+    {
+      "id": "set-it-up",
+      "heading": "Setting up the routine",
+      "html": "<ol>\n<li>Go to the <strong>Routines</strong> tab and choose <strong>New routine</strong>.</li>\n<li>Type a name you will recognise at a glance, such as School run.</li>\n<li>Turn the wheel under <strong>Time</strong> to 08:20.</li>\n<li>In <strong>Repeat on</strong>, select the five weekday circles and leave Saturday and Sunday clear.</li>\n<li>While you are at home, choose <strong>Use My Current Location</strong> so the routine knows where the journey begins.</li>\n<li>Choose <strong>Save</strong>. The list now shows the day and time it will next ring.</li>\n</ol>\n<p>Do the location step at the real starting point. If you save it from the office, the check will be measured from the office.</p>"
+    },
+    {
+      "id": "on-the-day",
+      "heading": "What happens at 08:20",
+      "html": "<p>The alarm rings. Stopping it is the start, because that is when LessLate begins measuring how far you are from home. Walk out with your iPhone, and once you are past 50 metres the departure is confirmed and the routine is finished for that day.</p>\n<p>If you are still inside, it nudges you again. For a routine you have just created, those nudges come five minutes apart.</p>\n<p>The <a href=\"/how-it-works/#departure\">guide to the departure check</a> explains exactly what counts as having left.</p>"
+    },
+    {
+      "id": "one-or-several",
+      "heading": "One routine or several",
+      "html": "<p>One routine suits one repeating journey. A second pattern, for example an earlier start on Fridays or a weekend match, needs its own routine, and more than one routine is part of <a href=\"/plus/\">LessLate Plus</a>.</p>\n<p>If the arrival time is fixed but the journey varies, a routine is the wrong tool. Arrive by, also in Plus, starts from when you must be there. The <a href=\"/support/#routines\">Support page</a> covers editing, pausing and deleting a routine.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a routine ring on some weekdays and not others?",
+      "a": "A routine rings only on the weekdays you select, so Monday, Wednesday and Friday on their own is fine. Each routine has a single time. A different time on another weekday needs a second routine, which needs LessLate Plus."
+    },
+    {
+      "q": "What do I do in the school holidays or on a day off?",
+      "a": "Turn off the Routine enabled switch and the routine is paused until you turn it back on. Its name, time, weekdays and starting place are kept while it is paused."
+    },
+    {
+      "q": "Does a routine move its alarm when traffic is bad?",
+      "a": "A routine does not move. It rings at the time you gave it. Working a leave time out from an Apple Maps journey estimate is what Arrive by does, and Arrive by is part of LessLate Plus."
+    }
+  ],
+  "related": [
+    { "href": "/how-it-works/#weekly", "label": "Saved trips or weekly routines" },
+    { "href": "/support/#routines", "label": "Support: weekly routines" },
+    { "href": "/plus/", "label": "LessLate Plus" }
+  ]
+}
