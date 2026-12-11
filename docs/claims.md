@@ -88,8 +88,8 @@ Head of LessLate set this wording in the round 2 review of the preview (11 Decem
 
 ## Needs confirmation before release
 
-1. **Rename sentence on `/subscriptions/`.** The wording from the round 2 review is on the preview and is on hold for Fidelis's approval. See "Intentional uses of the old name" below.
-2. **Privacy wording for widgets and the App Group.** Decided in the round 2 review and applied. See "Wording set by review" below.
+1. **Rename sentence on `/subscriptions/`.** The wording from the round 2 review is on the preview and is on hold for Fidelis's approval. See "Intentional uses of the old name" above.
+2. **Privacy wording for widgets and the App Group.** Decided in the round 2 review and applied. See "Wording set by review" above.
 3. **Reminder timing.** The listing says "a choice of reminder timing". Support and the terms name the intervals (every minute, 2 minutes, 5 minutes) from the code. Product Lead to confirm.
 4. **Prices and minimum iOS** against the live listing on release day.
 5. **`applicationCategory`** in the app's structured data is still `ProductivityApplication`, as on the live site.
