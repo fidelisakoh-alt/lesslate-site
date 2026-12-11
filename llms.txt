@@ -1,0 +1,29 @@
+# LessLate
+
+> LessLate is an iPhone app that helps you leave on time. It sets a leave-time alarm, sends follow up reminders if you are still at your starting place, and confirms departure when you move more than 50 metres away.
+
+## In brief
+
+- LessLate is an iPhone app that helps you leave on time.
+- It sets a leave-time alarm, sends follow up reminders if you are still at your starting place, and confirms departure when you move more than 50 metres away.
+- It needs iOS 26.0 or later.
+- It has no account.
+- Free: Leave by reminders, follow up reminders every 2 minutes, departure detection, Today, Home Screen and Lock Screen widgets, and one automatic weekly routine.
+- LessLate Plus: Arrive by, saved trips, more than one automatic weekly routine and a choice of reminder timing.
+- UK App Store prices: £4.99 a month or £39.99 a year. Other regions show local prices.
+
+## Product
+
+- [Home](https://lesslate.app/): What LessLate is, how a departure runs from the plan to out of the door, and what is free.
+- [How it works](https://lesslate.app/how-it-works/): The departure check, the 50 metre rule, how Arrive by works out a leave time, saved trips and weekly routines, and known limits.
+- [Plans and pricing](https://lesslate.app/plus/): Every Free and LessLate Plus feature in one table, UK App Store prices, billing periods, and how to cancel or restore.
+- [FAQ](https://lesslate.app/faq/): Short, verified answers about how LessLate works, what counts as leaving, plans and prices, location access and analytics.
+
+## Help
+
+- [Support](https://lesslate.app/support/): Step by step help for reminders, Arrive by, saved trips, routines, widgets, permissions, Settings, purchases and contacting support.
+
+## Legal
+
+- [Privacy policy](https://lesslate.app/privacy/): What stays on your iPhone, what Apple Maps, RevenueCat and optional Mixpanel analytics receive, and your choices.
+- [Subscription terms](https://lesslate.app/subscriptions/): Billing, renewal, cancellation, what happens if LessLate Plus ends, and how to restore a purchase.
