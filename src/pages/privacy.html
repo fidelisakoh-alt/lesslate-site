@@ -3,11 +3,17 @@
   "path": "/privacy/",
   "title": "LessLate Privacy Policy | Location and optional analytics",
   "description": "How LessLate handles on device reminders, Apple Maps, RevenueCat purchases and optional Mixpanel analytics. No location data is sent to Mixpanel.",
-  "lastmod": "2026-09-28",
+  "lastmod": "release",
   "breadcrumb": "Privacy policy",
   "footer": {
     "label": "Privacy",
     "order": 4
+  },
+  "llms": {
+    "section": "Legal",
+    "label": "Privacy policy",
+    "order": 6,
+    "description": "What stays on your iPhone, what Apple Maps, RevenueCat and optional Mixpanel analytics receive, and your choices."
   }
 }
 -->
@@ -35,14 +41,14 @@
 </nav>
 </aside>
 <div class="document-body">
-<p class="updated">Updated 28 September 2026</p>
+<p class="updated">Updated {{updated}}</p>
 <section id="summary">
 <h2>The short version</h2>
 <ul>
 <li>No LessLate account is required.</li>
 <li>Reminder records, saved trips, routines, preferences and departure history are stored on your iPhone.</li>
 <li>Departure detection is processed on your device. Map and route features make separate requests to Apple Maps.</li>
-<li>RevenueCat helps validate purchases and manage Pro entitlement.</li>
+<li>RevenueCat helps validate purchases and manage LessLate Plus entitlement.</li>
 <li>Optional usage analytics is off by default. It starts only if you turn on <strong>Share anonymous usage analytics</strong>.</li>
 <li>No location data, reminder names or user entered text is sent to Mixpanel.</li>
 <li>LessLate does not use IDFA or cross company tracking for analytics. There are no advertising trackers on this website.</li>
@@ -62,13 +68,13 @@
 </section>
 <section id="purchases">
 <h2>Purchases and RevenueCat</h2>
-<p>Apple processes App Store payments. LessLate uses RevenueCat to validate purchase status, restore purchases and determine whether Pro is active. RevenueCat may process its generated app user identifier, transaction and receipt information, subscription status, product identifiers and related purchase metadata.</p>
+<p>Apple processes App Store payments. LessLate uses RevenueCat to validate purchase status, restore purchases and determine whether LessLate Plus is active. RevenueCat may process its generated app user identifier, transaction and receipt information, subscription status, product identifiers and related purchase metadata.</p>
 <p>No LessLate account, location coordinates, reminder names or destination content is supplied to RevenueCat by LessLate. Payment card details are handled by Apple and are not supplied to LessLate.</p>
 <p>RevenueCat supports app functionality and subscription reporting. See <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a> and <a href="https://www.revenuecat.com/dpa">data processing terms</a>.</p>
 </section>
 <section id="analytics">
 <h2>Optional usage analytics with Mixpanel</h2>
-<p><strong>Share usage analytics</strong> is off by default. During onboarding, you can choose to share analytics or continue without sharing. You can change your choice at any time in <strong>Set → Permissions &amp; Privacy → Share usage analytics</strong>. Choosing not to share does not remove app features.</p>
+<p><strong>Share usage analytics</strong> is off by default. During onboarding, you can choose to share analytics or continue without sharing. You can change your choice at any time in <strong>Set → Settings → Share usage analytics</strong>. Choosing not to share does not remove app features.</p>
 <p>After you opt in, the app sends a limited set of product events to Mixpanel’s EU ingestion endpoint. Events cover app sessions, tabs, reminder setup and results, cancellations, alarm opening, departure checks, follow ups, journey outcomes, routine actions, paywall views, purchase or restore results and permission results.</p>
 <p>LessLate uses a random pseudonymous installation identifier. It does not identify that installation with your name, email, Apple Account or RevenueCat identifier. The event records are pseudonymous because events from an installation can be grouped together.</p>
 <h3>What is included</h3>
