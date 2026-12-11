@@ -1,0 +1,129 @@
+{
+  "armed": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-armed.png",
+    "sourceSha256": "90a3db67f7eaf2c3cf8b7e27dfd4f3ee7d8ee9a2844ca882be9c605c5de67c33"
+  },
+  "lock": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-lock-peach.png",
+    "sourceSha256": "8ea248a34073f96ed5f8dbc5387cf79864307e4ac902b32e5980c8884e1acf47"
+  },
+  "home": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-home-peach.png",
+    "sourceSha256": "e9e417931b410c747bc3e03c4b3af40e0aeb8c0340a0d52521bca8489e89513e"
+  },
+  "now": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-now.png",
+    "sourceSha256": "e53f5ee4d27a969e23cce2d5232120b11367fd4558d6d732320898d8eb0504a4"
+  },
+  "moving": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-keepmoving-28.png",
+    "sourceSha256": "b97b88792fbc4f388811342ff413cff26e888177f05f3aef9fa989a27161d30f"
+  },
+  "out": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-out.png",
+    "sourceSha256": "12f1471090c6ff1609a1ae2204dfe6d1ac220a49da78994c6d5fca6a76cc9b8d"
+  },
+  "today": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-today-2.png",
+    "sourceSha256": "a7c3e2fbc811db9647b85ad2f3c82247d83882cfdf1deaeb781eea0d6b63e7a4"
+  },
+  "routines": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-routines.png",
+    "sourceSha256": "9864683ce4fed9200a7b0750b09cfb8301dd498fddf3b240e7dc1d910756e962"
+  },
+  "arrive": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-confirm-destination-statusbar.png",
+    "sourceSha256": "87d7640963dbae7d258e39a5caa760229a62f7a8dcf2af498bd1a4ffab7acec7"
+  },
+  "saved": {
+    "width": 1320,
+    "height": 2868,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-savedtrips-plus-statusbar.png",
+    "sourceSha256": "4f80fefce891e5a1af097dddce166bcb009e4b6e1dda39616673e470e37f7262"
+  },
+  "set-card": {
+    "width": 1320,
+    "height": 1040,
+    "widths": [
+      440,
+      880,
+      1320
+    ],
+    "source": "f-set-leaveby.png",
+    "sourceSha256": "80d54da529d440be4421c472c730a9c45fc2b76e0dee54776672b79a4d938612",
+    "crop": {
+      "left": 0,
+      "top": 690,
+      "width": 1320,
+      "height": 1040
+    }
+  }
+}

@@ -35,6 +35,8 @@
       { "pattern": "\\bLesslate\\b", "why": "The name is LessLate, with a capital L in the middle." },
       { "pattern": "LessLate\\+", "why": "The subscription is LessLate Plus." },
       { "pattern": "LessLate Premium", "why": "The subscription is LessLate Plus." },
+      { "pattern": "\\bPro\\b", "why": "LessLate Pro is now LessLate Plus. Only an element marked data-retired-name may say Pro." },
+      { "pattern": "Permissions (&amp;|&|and) Privacy", "why": "That screen is called Settings in 2.0.1." },
       { "pattern": "—", "why": "No em dashes in site copy." }
     ]
   },

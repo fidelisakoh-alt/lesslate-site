@@ -12,6 +12,7 @@ LessLate is an iPhone app that helps you leave on time. It sets a leave-time ala
 
 ## Pages
 
+- Home: https://lesslate.app/
 - How it works: https://lesslate.app/how-it-works/
 - Support: https://lesslate.app/support/
 - Privacy policy: https://lesslate.app/privacy/
