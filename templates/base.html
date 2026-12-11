@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{language}}">
+<head>
+{{head}}
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="/" aria-label="LessLate home"><picture><source srcset="/assets/brand/lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/lockup-light.svg" alt="LessLate" width="146" height="28"></picture></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+<nav id="site-nav" aria-label="Main navigation">
+{{nav}}
+<a class="nav-download" href="{{appStoreUrl}}">Get LessLate</a>
+</nav>
+</div>
+</header>
+<main id="main">
+{{main}}
+</main>
+<footer class="site-footer">
+<div class="wrap footer-top">
+<div>
+<a class="logo" href="/" aria-label="LessLate home"><picture><source srcset="/assets/brand/lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/lockup-light.svg" alt="LessLate" width="146" height="28" loading="lazy"></picture></a>
+<p>Less rushing. Less late.</p>
+</div>
+<nav aria-label="Footer">
+{{footerNav}}
+</nav>
+</div>
+<div class="wrap footer-bottom">
+<p>© {{year}} LessLate</p>
+</div>
+</footer>
+</body>
+</html>

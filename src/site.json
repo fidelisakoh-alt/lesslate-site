@@ -1,0 +1,46 @@
+{
+  "name": "LessLate",
+  "origin": "https://lesslate.app",
+  "language": "en-GB",
+  "locale": "en_GB",
+  "appStoreUrl": "https://apps.apple.com/gb/app/lesslate/id6799200806",
+  "appStoreId": "6799200806",
+  "softwareVersion": "2.0.1",
+  "releaseDate": "2026-12-11",
+  "ios": "iOS 26.0",
+  "priceMonthly": "£4.99",
+  "priceAnnual": "£39.99",
+  "priceMonthlyValue": "4.99",
+  "priceAnnualValue": "39.99",
+  "priceCurrency": "GBP",
+  "themeColorLight": "#EFF0F0",
+  "themeColorDark": "#0D161C",
+  "ogImage": "/assets/lesslate-social-preview.png",
+  "ogImageAlt": "LessLate. Knowing when to leave isn’t the problem. Leaving is.",
+  "icon": "/assets/lesslate-icon.png",
+  "appDescription": "An iPhone app that helps you leave on time. Set a leave time, get an alarm when it is time to go, and receive follow up reminders until LessLate confirms you have left.",
+  "appScreenshots": [],
+  "brief": [
+    "LessLate is an iPhone app that helps you leave on time.",
+    "It sets a leave-time alarm, sends follow up reminders if you are still at your starting place, and confirms departure when you move more than 50 metres away.",
+    "It needs {{ios}} or later.",
+    "It has no account.",
+    "Free: Leave by reminders, follow up reminders every 2 minutes, departure detection, Today, Home Screen and Lock Screen widgets, and one automatic weekly routine.",
+    "LessLate Plus: Arrive by, saved trips, more than one automatic weekly routine and a choice of reminder timing.",
+    "UK App Store prices: {{priceMonthly}} a month or {{priceAnnual}} a year. Other regions show local prices."
+  ],
+  "naming": {
+    "forbidden": [
+      { "pattern": "\\bLess Late\\b", "why": "The name is LessLate, one word." },
+      { "pattern": "\\bLesslate\\b", "why": "The name is LessLate, with a capital L in the middle." },
+      { "pattern": "LessLate\\+", "why": "The subscription is LessLate Plus." },
+      { "pattern": "LessLate Premium", "why": "The subscription is LessLate Plus." },
+      { "pattern": "—", "why": "No em dashes in site copy." }
+    ]
+  },
+  "useCase": {
+    "minWords": 300,
+    "shingle": 12,
+    "bannedTerms": ["ADHD", "anxiety", "autism", "dementia", "diagnos", "medical", "therapy", "treatment", "cure"]
+  }
+}
