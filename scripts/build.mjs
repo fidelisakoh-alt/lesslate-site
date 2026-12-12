@@ -365,7 +365,7 @@ function structuredData(page) {
   const { origin } = site;
   const id = hash => `${origin}/#${hash}`;
   const graph = [
-    { '@type': 'Organization', '@id': id('organization'), name: site.name, url: `${origin}/`, logo: { '@type': 'ImageObject', url: origin + site.icon, width: 512, height: 512 }, sameAs: [site.appStoreUrl] },
+    { '@type': 'Organization', '@id': id('organization'), name: site.name, url: `${origin}/`, logo: { '@type': 'ImageObject', url: origin + site.icon, width: 512, height: 512 }, sameAs: [site.appStoreUrl], description: site.organizationDescription },
     { '@type': 'WebSite', '@id': id('website'), url: `${origin}/`, name: site.name, inLanguage: site.language, publisher: { '@id': id('organization') } },
     {
       '@type': 'WebPage', '@id': `${page.url}#webpage`, url: page.url, name: page.meta.title, description: page.meta.description,
@@ -391,7 +391,7 @@ function structuredData(page) {
     graph.push({
       '@type': 'MobileApplication', '@id': id('app'), name: site.name, url: `${origin}/`, description: site.appDescription,
       applicationCategory: 'ProductivityApplication', operatingSystem: `${site.ios} or later`, softwareVersion: site.softwareVersion,
-      downloadUrl: site.appStoreUrl, sameAs: site.appStoreUrl, inLanguage: site.language, image: origin + site.icon,
+      downloadUrl: site.appStoreUrl, sameAs: site.appStoreUrl, isAccessibleForFree: true, featureList: site.featureList, inLanguage: site.language, image: origin + site.icon,
       screenshot: site.appScreenshots.map(name => ({ '@type': 'ImageObject', url: `${origin}/assets/screens/lesslate-${name}-1320.webp`, width: screens[name].width, height: screens[name].height })),
       offers: [offer('LessLate Free', '0'), offer('LessLate Plus Monthly', site.priceMonthlyValue, 'P1M'), offer('LessLate Plus Annual', site.priceAnnualValue, 'P1Y')],
       publisher: { '@id': id('organization') },
@@ -558,6 +558,14 @@ if (llmsPages.length) {
 ${site.brief.map(line => `- ${fill(line, facts)}`).join('\n')}
 
 ${sections.map(section => `## ${section}\n\n${llmsPages.filter(p => p.meta.llms.section === section).map(p => `- [${p.meta.llms.label}](${p.url}): ${p.meta.llms.description}`).join('\n')}`).join('\n\n')}
+
+## Download
+
+- [LessLate on the App Store](${site.appStoreUrl}): The official listing. Free to download, iPhone only.
+
+## Optional
+
+- [Key facts and every FAQ answer in one file](${site.origin}/llms-full.txt): The same verified facts as plain text.
 `;
   write('llms.txt', llms);
   const full = `# ${site.name}: key facts
