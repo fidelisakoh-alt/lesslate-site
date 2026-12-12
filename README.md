@@ -16,6 +16,7 @@ The output (`index.html`, the page folders, `tokens.css`, `sitemap.xml`, `llms.t
 
 - [`docs/adding-a-page.md`](docs/adding-a-page.md): sources, page metadata, the use-case template and what the build checks.
 - [`docs/claims.md`](docs/claims.md): every product claim and where it was verified.
+- [`docs/seo.md`](docs/seo.md): crawlers allowed, structured data in place, search console steps.
 - [`docs/release-day.md`](docs/release-day.md): the checklist for publishing a release.
 - [`docs/contrast.md`](docs/contrast.md): generated text contrast table.
 

@@ -27,3 +27,11 @@
 
 - [Privacy policy](https://lesslate.app/privacy/): What stays on your iPhone, what Apple Maps, RevenueCat and optional Mixpanel analytics receive, and your choices.
 - [Subscription terms](https://lesslate.app/subscriptions/): Billing, renewal, cancellation, what happens if LessLate Plus ends, and how to restore a purchase.
+
+## Download
+
+- [LessLate on the App Store](https://apps.apple.com/gb/app/lesslate/id6799200806): The official listing. Free to download, iPhone only.
+
+## Optional
+
+- [Key facts and every FAQ answer in one file](https://lesslate.app/llms-full.txt): The same verified facts as plain text.

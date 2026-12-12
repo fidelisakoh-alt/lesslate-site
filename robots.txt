@@ -1,8 +1,31 @@
-# Public search access, including Googlebot, Bingbot, OAI-SearchBot,
-# Applebot and PerplexityBot. No previous training opt-out existed.
-# GPTBot and Applebot-Extended continue to inherit public access.
-User-agent: *
-Allow: /
+# lesslate.app is open to search engines and AI search and answer crawlers.
+# Only the pages marked noindex in their own HTML (the 404 page and the
+# unreviewed /weekly-routine/ page) are kept out of results, and that is
+# done with a robots meta tag, not here.
+# A crawler with its own group below ignores the "*" group, so the same
+# rules are repeated for each named crawler.
+
+# Search engines
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+# AI search and answer crawlers
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+# AI training crawlers and opt-out controls (allowed)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Disallow: /__review/
+Allow: /
+
+User-agent: *
+Disallow: /__review/
+Allow: /
 
 Sitemap: https://lesslate.app/sitemap.xml
