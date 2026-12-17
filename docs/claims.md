@@ -133,8 +133,29 @@ The time blindness page describes the term as many people use it. It does not sa
 
 The calendar sentence is the exception. See item 6 above.
 
-## Comparisons (17 December 2026)
+## Comparisons (checked 17 December 2026)
 
-`/compare/plain-alarm/` and `/compare/apple-reminders/`. These pages restate claims already listed above: a leave time alarm, follow ups while you are still near the saved starting place, a tap does not complete the reminder, departure after two readings more than 50 metres away with accuracy within 25 metres, free Leave by with a 2 minute follow up, and no account. Wording was changed so no page repeats 12 words in a row from another. No new LessLate behaviour is stated.
+`/compare/plain-alarm/` and `/compare/apple-reminders/`. The drafts' source-verification tables are not published. Each page keeps a visible note that the Apple column was checked against Apple Support on 17 December 2026. LessLate claims on these pages are the ones already listed above (Leave by, follow ups, 50 metres and two readings each accurate to 25 metres, free 2 minute interval, Plus intervals of every 1, 2 or 5 minutes, one free weekly routine, get ready nudge, Arrive by with Apple Maps estimates, no account, iOS 26.0 minimum, UK prices). A few sentences were reworded so the page does not repeat 12 words in a row from another page. The underlying claim is unchanged.
 
-The Clock alarm is described only as a bell at a chosen time that ends when you silence it. Apple Reminders is described only as a task list you mark finished yourself, including a task that has a time. No other Apple feature is claimed.
+The calendar sentence appears again on both comparison pages. It is still item 6 above, and it is not closed by these pages.
+
+Left out on purpose, for either product: battery use, Silent Mode, Focus, and lock screen behaviour. Apple's Reminders page says urgent reminder alarms can sound when the device is silenced or a Focus is on. That sentence is not used.
+
+### Apple Support URLs checked on 17 December 2026
+
+| What was checked | Used in the published copy | URL |
+|---|---|---|
+| Clock alarms can be set for any time and repeated on chosen days. Snooze is optional ("Turn on to see a Snooze button with your alarm"). Snooze Duration chooses how long the alarm is paused. Label, sound and repeat. | Yes, on `/compare/plain-alarm/` | https://support.apple.com/en-gb/guide/iphone/set-an-alarm-iph2909d3a74/ios (iOS 27) and https://support.apple.com/en-gb/guide/iphone/set-an-alarm-iph2909d3a74/26/ios/26 (iOS 26) |
+| Label, sound and repeat, also on the alarms overview published 2 December 2026 | Yes, label, sound and repeat only | https://support.apple.com/en-gb/118444 |
+| Snooze length can be adjusted from 1 to 15 minutes on iOS 26 | No. The page says only that you choose the duration | https://support.apple.com/en-gb/123075 |
+| From iOS 26.2 a reminder can be marked urgent and Reminders sets an alarm for when it is due. If date and time are unset, they default to the next hour. Urgent reminders need iCloud Reminders. Location reminders: choose a place, arriving or leaving, and the area size. iCloud keeps reminders updated across devices on the same Apple Account. Subtasks, shared lists and assigned reminders. Siri example: "Remind me to go to the supermarket when I leave here." | Yes, on `/compare/apple-reminders/` | https://support.apple.com/en-gb/102484 (published 10 October 2026) |
+| Same urgent, date, early reminder and location details in the iPhone user guide | Yes | https://support.apple.com/en-gb/guide/iphone/add-details-iphec7a1de82/ios (iOS 27) and https://support.apple.com/en-gb/guide/iphone/add-details-iphec7a1de82/26/ios/26 (iOS 26) |
+| What's new in iOS 26, including urgent reminders | Yes, as the iOS 26.2 context | https://support.apple.com/en-gb/guide/iphone/iphfed2c4091/26/ios/26 |
+| Urgent reminder alarms offer snooze "if you're not ready to tick the reminder off" | Yes | https://support.apple.com/en-gb/123075 (About iOS 26 Updates, iOS 26.2 section) |
+| Urgent reminder alarms only activate on the device Find My uses as your location. They also provide Live Activity support | No | https://support.apple.com/en-gb/102484 and https://support.apple.com/en-gb/123075 |
+| iOS 26.4 and 26.7 notes: mark reminders urgent from the Quick Toolbar or by touch and hold, and filter them in Smart Lists | No | https://support.apple.com/en-gb/123075 |
+| iOS 27 update notes mention no change to urgent reminders | Checked, not stated | https://support.apple.com/en-gb/149076 |
+
+Not confirmed on Apple Support, and not stated in the copy: whether a Clock alarm rings again by itself if ignored, whether stopping a Clock alarm is the end of it, whether an urgent reminder alarm repeats if ignored, whether dismissing it leaves the reminder open until it is ticked off, and the snooze length for an urgent reminder alarm.
+
+"Built in" for Clock and Reminders is common knowledge. It is not stated on the Apple Support pages checked. The copy says "Built in" and does not call either app free.

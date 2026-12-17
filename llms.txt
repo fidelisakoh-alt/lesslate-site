@@ -26,6 +26,11 @@
 - [Morning routine](https://lesslate.app/morning-routine/): How to pick one morning leave time, prepare the night before, and let one free weekly routine ring until you are out of the house.
 - [Appointments](https://lesslate.app/appointments-on-time/): How to plan a leave time for an appointment, including check-in, and how Leave by and Arrive by follow up until you go.
 
+## Comparisons
+
+- [Plain alarm](https://lesslate.app/compare/plain-alarm/): How the iPhone Clock alarm compares with LessLate when the question is whether you have left, not only whether the alarm has rung.
+- [Apple Reminders](https://lesslate.app/compare/apple-reminders/): How timed, urgent and location alerts in Apple Reminders compare with a LessLate alarm that follows up until it confirms you have left.
+
 ## Help
 
 - [Support](https://lesslate.app/support/): Step by step help for reminders, Arrive by, saved trips, routines, widgets, permissions, Settings, purchases and contacting support.
@@ -34,11 +39,6 @@
 
 - [Privacy policy](https://lesslate.app/privacy/): What stays on your iPhone, what Apple Maps, RevenueCat and optional Mixpanel analytics receive, and your choices.
 - [Subscription terms](https://lesslate.app/subscriptions/): Billing, renewal, cancellation, what happens if LessLate Plus ends, and how to restore a purchase.
-
-## Compare
-
-- [Plain iPhone alarm](https://lesslate.app/compare/plain-alarm/): How a LessLate leave time alarm differs from the iPhone Clock: it keeps alerting until a departure is confirmed.
-- [Apple Reminders](https://lesslate.app/compare/apple-reminders/): How LessLate differs from Apple Reminders: a leave time alarm that stays active until departure is confirmed, rather than a list you complete.
 
 ## Download
 

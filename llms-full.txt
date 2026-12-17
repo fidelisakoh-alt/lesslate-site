@@ -108,6 +108,42 @@ Yes. If you are still at your starting place after the alarm, follow up reminder
 
 No. You set the leave time yourself, or use Arrive by with LessLate Plus to work it out from a destination and arrival time.
 
+## LessLate vs Apple Reminders
+
+### Can Apple Reminders remind me to leave on time?
+
+Yes, you can set a reminder for your leave time, and from iOS 26.2 you can mark it as urgent so Reminders sets an alarm for when it is due. Apple says urgent reminder alarms offer snooze if you are not ready to tick the reminder off.
+
+### What is an urgent reminder on iPhone?
+
+An urgent reminder is a reminder marked as urgent. From iOS 26.2, Reminders sets an alarm for when that reminder is due. If the date and time are not already set, they default to the next hour.
+
+### Can Apple Reminders alert me when I leave a place?
+
+Yes. You can add a location to a reminder and choose whether to be notified when you arrive or when you leave. That alert is triggered by leaving. It is different from checking, after a leave time alarm, whether you have left.
+
+### How is LessLate different from Apple Reminders?
+
+LessLate is built for the leave time. At that moment it sounds an alarm. If you have not moved on from where you started, more reminders follow, and they stop once LessLate confirms you are over 50 metres away. Reminders does more jobs, including lists and shared tasks.
+
+## LessLate vs a plain iPhone alarm
+
+### Is a normal iPhone alarm enough to leave on time?
+
+It can be, if you leave when it rings. A plain alarm rings at the time you set. If Snooze is on, you can pause it for the snooze duration you choose. It does not check whether you have left.
+
+### What is the difference between LessLate and a plain alarm?
+
+Both ring at a time you set. LessLate also checks whether you are still at your starting place after you stop the alarm, and sends follow up reminders if you are. Once LessLate confirms you have gone more than 50 metres from that spot, the reminder is over.
+
+### Can I snooze a plain iPhone alarm?
+
+Yes, if Snooze is turned on for that alarm. Apple says turning on Snooze shows a Snooze button with the alarm, and Snooze Duration sets how long the alarm is paused.
+
+### Is LessLate free to use instead of an alarm?
+
+Yes. The download is free, and so are Leave by reminders, the 2 minute follow ups, departure detection and a single automatic weekly routine. LessLate Plus is an optional subscription.
+
 ## How to stop being late for work
 
 ### How do I stop being late for work?
@@ -154,8 +190,8 @@ Turn off the Routine enabled switch. The routine keeps its details and stays pau
 - ADHD and time blindness: https://lesslate.app/adhd-time-blindness/
 - Morning routine: https://lesslate.app/morning-routine/
 - Appointments: https://lesslate.app/appointments-on-time/
+- Plain alarm: https://lesslate.app/compare/plain-alarm/
+- Apple Reminders: https://lesslate.app/compare/apple-reminders/
 - Support: https://lesslate.app/support/
 - Privacy policy: https://lesslate.app/privacy/
 - Subscription terms: https://lesslate.app/subscriptions/
-- Plain iPhone alarm: https://lesslate.app/compare/plain-alarm/
-- Apple Reminders: https://lesslate.app/compare/apple-reminders/
