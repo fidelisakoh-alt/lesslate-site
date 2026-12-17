@@ -157,3 +157,5 @@ Turn off the Routine enabled switch. The routine keeps its details and stays pau
 - Support: https://lesslate.app/support/
 - Privacy policy: https://lesslate.app/privacy/
 - Subscription terms: https://lesslate.app/subscriptions/
+- Plain iPhone alarm: https://lesslate.app/compare/plain-alarm/
+- Apple Reminders: https://lesslate.app/compare/apple-reminders/

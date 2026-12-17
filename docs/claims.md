@@ -132,3 +132,9 @@ Claims on these pages are the ones already listed above (leave time alarm, follo
 The time blindness page describes the term as many people use it. It does not say LessLate treats ADHD, and it says the page is not health advice and not a substitute for professional support.
 
 The calendar sentence is the exception. See item 6 above.
+
+## Comparisons (17 December 2026)
+
+`/compare/plain-alarm/` and `/compare/apple-reminders/`. These pages restate claims already listed above: a leave time alarm, follow ups while you are still near the saved starting place, a tap does not complete the reminder, departure after two readings more than 50 metres away with accuracy within 25 metres, free Leave by with a 2 minute follow up, and no account. Wording was changed so no page repeats 12 words in a row from another. No new LessLate behaviour is stated.
+
+The Clock alarm is described only as a bell at a chosen time that ends when you silence it. Apple Reminders is described only as a task list you mark finished yourself, including a task that has a time. No other Apple feature is claimed.
