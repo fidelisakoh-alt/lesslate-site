@@ -56,6 +56,6 @@
   "useCase": {
     "minWords": 300,
     "shingle": 12,
-    "bannedTerms": ["ADHD", "anxiety", "autism", "dementia", "diagnos", "medical", "therapy", "treatment", "cure"]
+    "bannedTerms": ["anxiety", "autism", "dementia", "diagnos", "medical", "therapy", "treatment", "cure"]
   }
 }

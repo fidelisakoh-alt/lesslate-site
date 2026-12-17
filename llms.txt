@@ -19,6 +19,13 @@
 - [Plans and pricing](https://lesslate.app/plus/): Every Free and LessLate Plus feature in one table, UK App Store prices, billing periods, and how to cancel or restore.
 - [FAQ](https://lesslate.app/faq/): Short, verified answers about how LessLate works, what counts as leaving, plans and prices, location access and analytics.
 
+## Guides
+
+- [Late for work](https://lesslate.app/late-for-work/): How to work backwards from an arrival time to a leave time, and how a LessLate alarm follows up until you have left for work.
+- [ADHD and time blindness](https://lesslate.app/adhd-time-blindness/): A practical way to leave on time when time blindness makes the moment to go easy to miss, using a leave time alarm and follow ups.
+- [Morning routine](https://lesslate.app/morning-routine/): How to pick one morning leave time, prepare the night before, and let one free weekly routine ring until you are out of the house.
+- [Appointments](https://lesslate.app/appointments-on-time/): How to plan a leave time for an appointment, including check-in, and how Leave by and Arrive by follow up until you go.
+
 ## Help
 
 - [Support](https://lesslate.app/support/): Step by step help for reminders, Arrive by, saved trips, routines, widgets, permissions, Settings, purchases and contacting support.

@@ -121,3 +121,14 @@ Head of LessLate set this wording in the round 2 review of the preview (11 Decem
 3. **Reminder timing.** The listing says "a choice of reminder timing". Support and the terms name the intervals (every minute, 2 minutes, 5 minutes) from the code. Product Lead to confirm.
 4. **Prices and minimum iOS** against the live listing on release day.
 5. **`applicationCategory`** in the app's structured data is still `ProductivityApplication`, as on the live site.
+6. **Calendar.** `/appointments-on-time/` says LessLate does not read your calendar, and the FAQ says it does not connect to one. The draft's source note is that no EventKit use was found in the 2.0.1 era source. Product Lead to confirm before this is treated as closed.
+
+## Problem guides (17 December 2026)
+
+`/late-for-work/`, `/adhd-time-blindness/`, `/morning-routine/` and `/appointments-on-time/`. Fidelis approved the drafts for building on 17 December 2026, including the word ADHD on the time blindness page. The drafts' internal claims tables are not published.
+
+Claims on these pages are the ones already listed above (leave time alarm, follow ups, 50 metres and two readings, free 2 minute interval, Plus intervals, one free weekly routine and a 5 minute follow up on a new routine, widgets, Momentum Run within 5 minutes, get ready nudge, Arrive by, saved trips, pause keeps a routine, no account, iOS 26.0, Today and Tomorrow shortcuts). A few sentences were reworded so the page does not repeat 12 words in a row from another page. The underlying claim is unchanged.
+
+The time blindness page describes the term as many people use it. It does not say LessLate treats ADHD, and it says the page is not health advice and not a substitute for professional support.
+
+The calendar sentence is the exception. See item 6 above.
