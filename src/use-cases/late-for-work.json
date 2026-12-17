@@ -1,0 +1,87 @@
+{
+  "path": "/late-for-work/",
+  "title": "How to stop being late for work | LessLate",
+  "description": "Always late for work? Work backwards to a leave time, set a free LessLate alarm for it, and get follow up reminders until it confirms you have left.",
+  "lastmod": "2026-12-17",
+  "breadcrumb": "Late for work",
+  "reviewed": true,
+  "schema": ["FAQPage"],
+  "need": "Someone who keeps arriving late for work needs one leave time worked back from arrival, plus a reminder that continues until they have actually left.",
+  "unique": {
+    "type": "worked-example",
+    "evidence": "Plain arithmetic: arrive by 09:00, minus a 30 minute journey, minus 10 minutes getting ready, minus a 5 minute margin, is 08:15. The Set screen is the approved 2.0.1 Leave by capture (src/screens.json, set)."
+  },
+  "eyebrow": "Guide",
+  "h1": "How to stop being late for work",
+  "lede": "To stop being late for work, decide the time you need to walk out of the door, not the time you need to arrive, and set an alarm for that moment. Work backwards: arrival time, minus the journey, minus getting ready, minus a few minutes in hand. Then make leaving harder to put off. LessLate is a free iPhone app that sets an alarm at your leave time, then follows up if you have not left your starting place. Once LessLate confirms you have moved more than 50 metres away, that reminder is over.",
+  "cta": "Set your first leave time tonight. LessLate is free to download on iPhone with {{ios}} or later. No account needed.",
+  "llms": {
+    "section": "Guides",
+    "label": "Late for work",
+    "order": 4.1,
+    "description": "How to work backwards from an arrival time to a leave time, and how a LessLate alarm follows up until you have left for work."
+  },
+  "sections": [
+    {
+      "id": "door",
+      "heading": "Start from the door, not the desk",
+      "html": "<p>Most lateness is planned around the arrival time. You know you need to be at work at 09:00, so 08:30 feels like plenty, and one more email turns 08:30 into 08:42. A leave time is easier to act on because it tells you exactly when to stop what you are doing.</p>"
+    },
+    {
+      "id": "leave-time",
+      "heading": "Work out your leave time",
+      "html": "<p>Take the time you need to arrive. Subtract the journey on a normal day, not a good one. Subtract the time you need between deciding to go and actually going: shoes, coat, bag, keys, locking up. Then subtract a small margin.</p>\n<p>Worked example:</p>\n<div class=\"callout\" data-unique=\"worked-example\">\n<ul>\n<li>Arrive at work by <span class=\"time\">09:00</span>.</li>\n<li>Journey: 30 minutes.</li>\n<li>Getting ready to leave: 10 minutes.</li>\n<li>Margin: 5 minutes.</li>\n<li>Leave time: <span class=\"time\">09:00</span> minus 30, minus 10, minus 5 = <strong class=\"time\">08:15</strong>.</li>\n</ul>\n</div>\n<p>Write that time down. It is the time your alarm should go off.</p>"
+    },
+    {
+      "id": "set-alarm",
+      "heading": "Set an alarm for the leave time",
+      "html": "<p>Any alarm can tell you the time. The harder part is what happens after it rings. If you stop it and carry on with what you were doing, nothing notices.</p>\n<p>With LessLate, you choose your Leave by time on the Set screen, using the Today and Tomorrow shortcuts or the time wheel. When you set the reminder, LessLate saves your current location as the starting place. When the alarm goes off, it means it is time to leave.</p>\n<ll-screen name=\"set\" alt=\"Leave by on the Set screen, with Today selected, a time shown in large numerals, and the button that sets the reminder.\" caption=\"Leave by on the Set screen\"></ll-screen>"
+    },
+    {
+      "id": "still-there",
+      "heading": "What happens if you are still there",
+      "html": "<p>Stopping the alarm starts the <a href=\"/how-it-works/#departure\">departure check</a>, and stopping it does not finish the reminder. LessLate checks your distance from the saved starting place. If you are still there, follow up reminders come again, every 2 minutes on the free plan. When LessLate confirms you have moved more than 50 metres away, the reminder ends.</p>\n<p>Take your iPhone with you, so the check can see you leave. LessLate needs Always Location and Precise Location for this.</p>"
+    },
+    {
+      "id": "commute",
+      "heading": "Make a regular commute automatic",
+      "html": "<p>If you leave for work at the same time on the same days, <a href=\"/weekly-routine/\">a weekly routine</a> rings at that leave time on the days you choose, without setting it again each day. One automatic weekly routine is free. More than one needs <a href=\"/plus/\">LessLate Plus</a>. A routine keeps to the time you gave it and does not change with traffic.</p>\n<p>The same idea, aimed at the morning itself, is in <a href=\"/morning-routine/\">getting out of the house on time</a>.</p>"
+    },
+    {
+      "id": "arrival",
+      "heading": "If your arrival time is fixed and the journey changes",
+      "html": "<p>LessLate Plus includes Arrive by. You choose a destination and confirm it on a map. Then set your arrival time and how you travel. Arrive by puts the leave time first, using an Apple Maps estimate. That estimate is not a guaranteed arrival time, so keep your own margin.</p>\n<p>For a one-off time on a letter or message, see <a href=\"/appointments-on-time/\">getting to appointments on time</a>.</p>"
+    },
+    {
+      "id": "limits",
+      "heading": "Be honest about the limits",
+      "html": "<p>LessLate helps with departure reminders. It does not guarantee you will be on time, and it does not replace your own travel planning. One reminder is checked at a time. It needs an iPhone with {{ios}} or later.</p>\n<p>If the moment to leave arrives before you notice it, read <a href=\"/adhd-time-blindness/\">ADHD and time blindness: getting out the door</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I stop being late for work?",
+      "a": "Decide the time you need to leave, not just the time you need to arrive. Work backwards from your arrival time, take off the journey, getting ready and a small margin, and set an alarm for that leave time."
+    },
+    {
+      "q": "How do I work out what time to leave for work?",
+      "a": "Subtract your normal journey time, the time you need to get ready to go, and a few minutes in hand from the time you need to arrive. For example, arriving at 09:00 with a 30 minute journey, 10 minutes to get ready and 5 minutes in hand means leaving at 08:15."
+    },
+    {
+      "q": "Is there an app that reminds me to leave for work until I actually go?",
+      "a": "LessLate sets an alarm at your leave time. It keeps sending reminders if you are still at your starting place. The reminder ends when LessLate confirms you have moved more than 50 metres away."
+    },
+    {
+      "q": "Is LessLate free to use for work reminders?",
+      "a": "Yes. Leave by reminders, follow up reminders every 2 minutes, departure detection and one automatic weekly routine are free. LessLate Plus is optional."
+    }
+  ],
+  "related": [
+    { "href": "/how-it-works/#departure", "label": "How the departure check works" },
+    { "href": "/weekly-routine/", "label": "Weekly routine" },
+    { "href": "/morning-routine/", "label": "Morning routine" },
+    { "href": "/appointments-on-time/", "label": "Appointments" },
+    { "href": "/adhd-time-blindness/", "label": "Time blindness" },
+    { "href": "/faq/", "label": "Questions and answers" }
+  ]
+}

@@ -72,12 +72,88 @@ Open the LessLate Plus screen and choose Restore Purchases. You can reach that s
 
 You can email LessLate support using the address in the contact section of the Support page. For a bug, include your app version, iPhone model and iOS version, what you expected and what happened.
 
+## ADHD and time blindness: getting out the door on time
+
+### What is time blindness in ADHD?
+
+Time blindness is a term many people, including many people with ADHD, use for losing track of how much time has passed. It can make it easy to miss the moment to leave.
+
+### How can I leave on time if I have ADHD and lose track of time?
+
+Set your leave time in advance, keep it visible, and use a reminder that follows up if you have not gone. LessLate alarms you at your leave time and follows up if you are still at your starting place.
+
+### Is there an app that helps with ADHD time blindness when leaving the house?
+
+LessLate is a leave time alarm for iPhone. It sends follow up reminders while you are still at your starting place, every 2 minutes on the free plan, and ends the reminder when it confirms you have moved more than 50 metres away, or when you end it yourself.
+
+### Can I see my leave time without opening the app?
+
+Yes. Home Screen and Lock Screen widgets in LessLate show the next leave time.
+
+## How to get to appointments on time
+
+### How do I make sure I get to an appointment on time?
+
+Plan to arrive a little early for check-in, then work backwards: take off the journey, parking or walking in, and time to get ready. Set an alarm for that leave time.
+
+### Can LessLate tell me when to leave for an appointment?
+
+With LessLate Plus, Arrive by works out a leave time from your destination, arrival time and travel estimate. On the free plan, you choose the leave time yourself.
+
+### Will LessLate remind me again if I have not left?
+
+Yes. If you are still at your starting place after the alarm, follow up reminders come again until LessLate confirms you have moved more than 50 metres away, or you end the reminder.
+
+### Does LessLate connect to my calendar?
+
+No. You set the leave time yourself, or use Arrive by with LessLate Plus to work it out from a destination and arrival time.
+
+## How to stop being late for work
+
+### How do I stop being late for work?
+
+Decide the time you need to leave, not just the time you need to arrive. Work backwards from your arrival time, take off the journey, getting ready and a small margin, and set an alarm for that leave time.
+
+### How do I work out what time to leave for work?
+
+Subtract your normal journey time, the time you need to get ready to go, and a few minutes in hand from the time you need to arrive. For example, arriving at 09:00 with a 30 minute journey, 10 minutes to get ready and 5 minutes in hand means leaving at 08:15.
+
+### Is there an app that reminds me to leave for work until I actually go?
+
+LessLate sets an alarm at your leave time. It keeps sending reminders if you are still at your starting place. The reminder ends when LessLate confirms you have moved more than 50 metres away.
+
+### Is LessLate free to use for work reminders?
+
+Yes. Leave by reminders, follow up reminders every 2 minutes, departure detection and one automatic weekly routine are free. LessLate Plus is optional.
+
+## How to get out of the house on time in the morning
+
+### How can I get out of the house on time in the morning?
+
+Choose one leave time, get keys, bags and coats ready the night before, and set an alarm for the leave time. A weekly routine can ring at the same leave time on the days you choose.
+
+### Can LessLate remind me at the same time every weekday?
+
+Yes. An automatic weekly routine rings at the leave time you set on the weekdays you select. One routine is free, and more need LessLate Plus.
+
+### What happens if I stop the alarm but stay inside?
+
+Stopping the alarm starts the departure check. Stay inside and further reminders follow, until LessLate confirms a move of more than 50 metres, or you end the reminder yourself.
+
+### How do I pause a routine during a holiday?
+
+Turn off the Routine enabled switch. The routine keeps its details and stays paused until you turn it back on.
+
 ## Pages
 
 - Home: https://lesslate.app/
 - How it works: https://lesslate.app/how-it-works/
 - Plans and pricing: https://lesslate.app/plus/
 - FAQ: https://lesslate.app/faq/
+- Late for work: https://lesslate.app/late-for-work/
+- ADHD and time blindness: https://lesslate.app/adhd-time-blindness/
+- Morning routine: https://lesslate.app/morning-routine/
+- Appointments: https://lesslate.app/appointments-on-time/
 - Support: https://lesslate.app/support/
 - Privacy policy: https://lesslate.app/privacy/
 - Subscription terms: https://lesslate.app/subscriptions/

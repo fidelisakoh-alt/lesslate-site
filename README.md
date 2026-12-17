@@ -32,6 +32,10 @@ The output (`index.html`, the page folders, `tokens.css`, `sitemap.xml`, `llms.t
 | `/privacy/` | `src/pages/privacy.html` | Linked from the App Store listing. Legal text: change with care |
 | `/subscriptions/` | `src/pages/subscriptions.html` | Linked from the App Store listing. Legal text: change with care |
 | `/weekly-routine/` | `src/use-cases/weekly-routine.json` | Pilot use-case page, `noindex` until reviewed |
+| `/late-for-work/` | `src/use-cases/late-for-work.json` | Leave time for work |
+| `/adhd-time-blindness/` | `src/use-cases/adhd-time-blindness.json` | Time blindness and getting out the door |
+| `/morning-routine/` | `src/use-cases/morning-routine.json` | A fixed morning leave time |
+| `/appointments-on-time/` | `src/use-cases/appointments-on-time.json` | Leave time for an appointment |
 | `/404.html` | `src/pages/404.html` | `noindex` |
 
 ## Design

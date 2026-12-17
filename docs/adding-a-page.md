@@ -51,8 +51,10 @@ Copy `src/use-cases/weekly-routine.json`. The build refuses the page unless all 
 3. One element tied to the real product, declared in `unique` (`worked-example`, `screen` or `steps`, with its evidence) and marked in the page with `data-unique="<type>"`.
 4. At least two FAQ questions of its own, answered from verified facts.
 5. Links to at least two other pages, and a link to it from at least one other page.
-6. No health or medical terms (the list is in `src/site.json`). No location or keyword swap pages and no unsourced competitor claims; those are for the reviewer to judge.
+6. No health or medical terms (the list is in `src/site.json`). ADHD is allowed on these pages; Fidelis approved that on 16 December 2026. The other terms stay banned. No location or keyword swap pages and no unsourced competitor claims; those are for the reviewer to judge.
 7. It is published with `noindex` and left out of the sitemap and `llms.txt` until Product Lead and the Head of LessLate have reviewed it. Then set `"reviewed": true`.
+
+Optional fields follow the ordinary page: `llms` adds an indexable, reviewed page to `llms.txt` and `llms-full.txt`, and `schema` can include `FAQPage`. That `FAQPage` data is built from the page's own `faq` list, not from `src/faq.json`. `cta` is one sentence above the App Store badge.
 
 Record every product claim on the page in `docs/claims.md` with its source.
 

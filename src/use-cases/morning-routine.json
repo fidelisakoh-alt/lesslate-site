@@ -1,0 +1,87 @@
+{
+  "path": "/morning-routine/",
+  "title": "Getting out of the house on time in the morning | LessLate",
+  "description": "Getting out of the house on time starts with one fixed leave time. See how to set it, and how a free LessLate alarm follows up until you have gone.",
+  "lastmod": "2026-12-17",
+  "breadcrumb": "Morning routine",
+  "reviewed": true,
+  "schema": ["FAQPage"],
+  "need": "Someone whose mornings slip away in small delays needs one fixed leave time that rings on the days they go out, then follows up if they are still inside.",
+  "unique": {
+    "type": "steps",
+    "evidence": "Routine editor labels from LessLate 2.0.1 (AutomaticRoutineEditorView): Routines, New routine, Repeat on, Use My Current Location, Save. The list capture is the approved Routines screen (src/screens.json, routines)."
+  },
+  "eyebrow": "Guide",
+  "h1": "How to get out of the house on time in the morning",
+  "lede": "To get out of the house on time in the morning, pick one leave time for the days you go out, prepare what you can the night before, and set an alarm for the leave time itself rather than for waking up. LessLate is a free iPhone app with one automatic weekly routine, which rings at the same leave time on the days you choose. If you are still at home after the alarm, further reminders follow until LessLate confirms you have moved more than 50 metres away.",
+  "cta": "Set one morning leave time and let the routine keep it. LessLate is a free download for iPhone with {{ios}} or later.",
+  "llms": {
+    "section": "Guides",
+    "label": "Morning routine",
+    "order": 4.3,
+    "description": "How to pick one morning leave time, prepare the night before, and let one free weekly routine ring until you are out of the house."
+  },
+  "sections": [
+    {
+      "id": "choose",
+      "heading": "Choose the leave time once",
+      "html": "<p>Mornings go wrong in small steps: one more look at your phone, one more thing to find. A fixed leave time gives the morning a clear end point. Work it out once, from the time you need to arrive, and use the same time on the days that follow the same pattern. A worked commute sum is on <a href=\"/late-for-work/\">late for work</a>.</p>"
+    },
+    {
+      "id": "night-before",
+      "heading": "Do the searching the night before",
+      "html": "<p>Keys, bag, coat, pass, lunch. Anything you have to look for in the morning eats into the time between the alarm and the door. Put them by the door the night before, so the leave alarm means \"go\", not \"start looking\".</p>"
+    },
+    {
+      "id": "routine",
+      "heading": "Set a weekly routine",
+      "html": "<p>In LessLate, open the Routines tab:</p>\n<ol data-unique=\"steps\">\n<li>Choose <strong>New routine</strong>.</li>\n<li>Give it a name, set the leave time, and choose the days in <strong>Repeat on</strong>.</li>\n<li>While you are standing at home, choose <strong>Use My Current Location</strong>. That tells the routine where you leave from.</li>\n<li>Choose <strong>Save</strong>.</li>\n</ol>\n<ll-screen name=\"routines\" alt=\"The Routines list, showing a weekday Morning commute at 08:15 with its switch turned on.\" caption=\"A weekday routine on the Routines list\"></ll-screen>\n<p>On each chosen day the routine rings at that time without you opening the app. One automatic weekly routine is free. A second pattern, such as an earlier start on one day, needs a second routine, which is part of <a href=\"/plus/\">LessLate Plus</a>. A longer school-run walk-through is the <a href=\"/weekly-routine/\">weekly routine guide</a>.</p>"
+    },
+    {
+      "id": "after",
+      "heading": "After the alarm",
+      "html": "<p>Stopping the alarm starts the departure check. If you are still inside, follow up reminders come again. A routine you have just created follows up five minutes apart. Take your iPhone as you go. Once you are past 50 metres, that day's departure is confirmed and the routine is finished.</p>"
+    },
+    {
+      "id": "days-off",
+      "heading": "Days off and holidays",
+      "html": "<p>Turn off the Routine enabled switch to pause a routine. Its name, time, days and starting place are kept until you turn it back on.</p>"
+    },
+    {
+      "id": "journey",
+      "heading": "If the morning journey changes",
+      "html": "<p>A routine keeps to the time you gave it. If the arrival time is fixed but the journey varies, Arrive by, in LessLate Plus, works out a leave time from an Apple Maps estimate instead. That is the tool for <a href=\"/appointments-on-time/\">appointments</a> as well as a changing commute. <a href=\"/how-it-works/#smart-leave\">How Arrive by does the sum</a> is in the main guide.</p>"
+    },
+    {
+      "id": "limits",
+      "heading": "Limits",
+      "html": "<p>Set the location at the place you really leave from. If it is saved somewhere else, the check is measured from there. A routine needs a starting place for the departure check to follow up. LessLate does not guarantee punctuality.</p>\n<p>When the problem is losing the feeling of time passing, see <a href=\"/adhd-time-blindness/\">ADHD and time blindness</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How can I get out of the house on time in the morning?",
+      "a": "Choose one leave time, get keys, bags and coats ready the night before, and set an alarm for the leave time. A weekly routine can ring at the same leave time on the days you choose."
+    },
+    {
+      "q": "Can LessLate remind me at the same time every weekday?",
+      "a": "Yes. An automatic weekly routine rings at the leave time you set on the weekdays you select. One routine is free, and more need LessLate Plus."
+    },
+    {
+      "q": "What happens if I stop the alarm but stay inside?",
+      "a": "Stopping the alarm starts the departure check. Stay inside and further reminders follow, until LessLate confirms a move of more than 50 metres, or you end the reminder yourself."
+    },
+    {
+      "q": "How do I pause a routine during a holiday?",
+      "a": "Turn off the Routine enabled switch. The routine keeps its details and stays paused until you turn it back on."
+    }
+  ],
+  "related": [
+    { "href": "/weekly-routine/", "label": "Weekly routine example" },
+    { "href": "/how-it-works/", "label": "How it works" },
+    { "href": "/plus/", "label": "LessLate Plus" },
+    { "href": "/late-for-work/", "label": "Late for work" },
+    { "href": "/appointments-on-time/", "label": "Appointments on time" },
+    { "href": "/adhd-time-blindness/", "label": "Time blindness" }
+  ]
+}

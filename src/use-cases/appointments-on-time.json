@@ -1,0 +1,87 @@
+{
+  "path": "/appointments-on-time/",
+  "title": "How to get to appointments on time | LessLate",
+  "description": "To get to an appointment on time, plan back from the arrival time to your leave time. LessLate alarms you at that time and follows up until you leave.",
+  "lastmod": "2026-12-17",
+  "breadcrumb": "Appointments",
+  "reviewed": true,
+  "schema": ["FAQPage"],
+  "need": "Someone with a fixed appointment needs a leave time that includes the journey, check-in and getting ready, then a reminder that follows up until they leave.",
+  "unique": {
+    "type": "worked-example",
+    "evidence": "Plain arithmetic: appointment at 14:30, arrive by 14:20 to check in, minus a 25 minute journey, minus 5 minutes parking and walking, minus 5 minutes getting ready, is 13:45."
+  },
+  "eyebrow": "Guide",
+  "h1": "How to get to appointments on time",
+  "lede": "To get to an appointment on time, work out when you need to leave, not just when the appointment starts, and include check-in, parking or walking in. Then set an alarm for that leave time. LessLate is a free iPhone app that alarms you at a leave time you choose. With LessLate Plus, Arrive by can work out the leave time from your destination and arrival time. Either way, if you are still at your starting place after the alarm, follow up reminders come again until LessLate confirms you have left.",
+  "cta": "Work out your leave time for your next appointment, and let LessLate follow through. Free to download on iPhone with {{ios}} or later.",
+  "llms": {
+    "section": "Guides",
+    "label": "Appointments",
+    "order": 4.4,
+    "description": "How to plan a leave time for an appointment, including check-in, and how Leave by and Arrive by follow up until you go."
+  },
+  "sections": [
+    {
+      "id": "plan",
+      "heading": "Plan back from the appointment",
+      "html": "<p>Appointments often start before the time on the letter or message, because of check-in or forms. Plan to arrive a little early, then work backwards.</p>\n<p>Worked example:</p>\n<div class=\"callout\" data-unique=\"worked-example\">\n<ul>\n<li>Appointment at <span class=\"time\">14:30</span>. Arrive by <span class=\"time\">14:20</span> to check in.</li>\n<li>Journey: 25 minutes.</li>\n<li>Parking and walking in: 5 minutes.</li>\n<li>Getting ready to leave: 5 minutes.</li>\n<li>Leave time: <span class=\"time\">14:20</span> minus 25, minus 5, minus 5 = <strong class=\"time\">13:45</strong>.</li>\n</ul>\n</div>"
+    },
+    {
+      "id": "leave-by",
+      "heading": "Option 1: set the leave time yourself (free)",
+      "html": "<p>On the Set screen, choose Leave by and pick the time with the Today and Tomorrow shortcuts or the time wheel. Your current location is saved then, as the starting place. At 13:45 the alarm tells you it is time to go. The same backwards sum, for a job rather than a booking, is <a href=\"/late-for-work/\">how to stop being late for work</a>.</p>"
+    },
+    {
+      "id": "arrive-by",
+      "heading": "Option 2: let Arrive by work it out (LessLate Plus)",
+      "html": "<p>Choose <a href=\"/how-it-works/#smart-leave\">Arrive by</a>, pick the destination and confirm it on a map. Next, set the arrival time and the way you are travelling. Arrive by shows your leave time first, worked out from an Apple Maps estimate. Apple Maps supplies estimates for driving, public transport, walking and cycling where available. An estimate is not a guaranteed arrival time, so add your own margin for check-in.</p>"
+    },
+    {
+      "id": "get-ready",
+      "heading": "Get ready before the leave time",
+      "html": "<p>LessLate can send a get ready nudge before your leave time. It does not move the alarm. It is a prompt to start getting ready.</p>"
+    },
+    {
+      "id": "stay-put",
+      "heading": "If you stop the alarm and stay put",
+      "html": "<p>Stopping the alarm starts the departure check. If you are still at your starting place, you get another reminder. The free plan repeats that every 2 minutes. LessLate ends the reminder once it confirms you have moved more than 50 metres away. You can also end it yourself if your plans change.</p>"
+    },
+    {
+      "id": "regular",
+      "heading": "Regular appointments",
+      "html": "<p>If you go to the same place often, <a href=\"/plus/\">LessLate Plus</a> lets you save it as a saved trip. Setting a trip creates one reminder. Its leave time is worked out fresh from where you are.</p>\n<ll-screen name=\"trips-card\" class=\"crop\" alt=\"Two saved trips, a weekday commute and a gym visit, each showing when to leave and when to arrive.\" caption=\"Saved trips in LessLate Plus\"></ll-screen>\n<p>A repeating morning, at a time you choose rather than a fresh estimate, is the <a href=\"/morning-routine/\">morning routine</a>.</p>"
+    },
+    {
+      "id": "limits",
+      "heading": "Limits",
+      "html": "<p>Estimates refresh when you open the app. LessLate does not watch traffic in the background. LessLate does not read your calendar. LessLate helps with departure reminders and does not guarantee punctuality.</p>\n<p>More answers are in the <a href=\"/faq/\">FAQ</a>. If leaving is hard because time disappears while you are still at home, see <a href=\"/adhd-time-blindness/\">ADHD and time blindness</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I make sure I get to an appointment on time?",
+      "a": "Plan to arrive a little early for check-in, then work backwards: take off the journey, parking or walking in, and time to get ready. Set an alarm for that leave time."
+    },
+    {
+      "q": "Can LessLate tell me when to leave for an appointment?",
+      "a": "With LessLate Plus, Arrive by works out a leave time from your destination, arrival time and travel estimate. On the free plan, you choose the leave time yourself."
+    },
+    {
+      "q": "Will LessLate remind me again if I have not left?",
+      "a": "Yes. If you are still at your starting place after the alarm, follow up reminders come again until LessLate confirms you have moved more than 50 metres away, or you end the reminder."
+    },
+    {
+      "q": "Does LessLate connect to my calendar?",
+      "a": "No. You set the leave time yourself, or use Arrive by with LessLate Plus to work it out from a destination and arrival time."
+    }
+  ],
+  "related": [
+    { "href": "/how-it-works/#smart-leave", "label": "Arrive by maths" },
+    { "href": "/plus/", "label": "What Plus adds" },
+    { "href": "/faq/", "label": "FAQ" },
+    { "href": "/late-for-work/", "label": "Late for work" },
+    { "href": "/morning-routine/", "label": "Morning routine" },
+    { "href": "/adhd-time-blindness/", "label": "Time blindness" }
+  ]
+}

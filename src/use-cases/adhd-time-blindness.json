@@ -1,0 +1,87 @@
+{
+  "path": "/adhd-time-blindness/",
+  "title": "ADHD and time blindness: getting out the door | LessLate",
+  "description": "ADHD and time blindness can make leaving on time hard. LessLate gives you a leave time alarm and follows up until it confirms you have moved 50 metres away.",
+  "lastmod": "2026-12-17",
+  "breadcrumb": "Time blindness",
+  "reviewed": true,
+  "schema": ["FAQPage"],
+  "need": "Someone who loses track of time needs the leave time chosen in advance, kept visible, and followed up until they are actually away from the door.",
+  "unique": {
+    "type": "screen",
+    "evidence": "Approved 2.0.1 Keep moving capture (src/screens.json, moving-card) showing metres still to go before departure completes at 50 metres."
+  },
+  "eyebrow": "Guide",
+  "h1": "ADHD and time blindness: getting out the door on time",
+  "lede": "If you have ADHD, or you know the feeling of time blindness, the moment to leave can arrive before you notice it. A practical help is to stop relying on spotting the clock yourself. Set your leave time in advance, keep it visible, and use a reminder that does not end just because you stopped it. LessLate is a free iPhone app that alarms you at your leave time. Further reminders follow if you are still at your starting place. It ends the reminder when it confirms you have moved more than 50 metres away, or when you end it yourself.",
+  "cta": "Put your next leave time outside your head. LessLate is free to download on iPhone. It needs {{ios}} or later.",
+  "llms": {
+    "section": "Guides",
+    "label": "ADHD and time blindness",
+    "order": 4.2,
+    "description": "A practical way to leave on time when time blindness makes the moment to go easy to miss, using a leave time alarm and follow ups."
+  },
+  "sections": [
+    {
+      "id": "time-blindness",
+      "heading": "ADHD, time blindness and leaving on time",
+      "html": "<p>Many people with ADHD describe time blindness as losing the feeling of time passing. Twenty minutes can feel like five, and \"I have loads of time\" can turn into \"I am late\" without warning. Not everyone with ADHD experiences this, and people without ADHD can lose track of time too. This page is not health advice. It is about one practical moment: the time you need to leave.</p>"
+    },
+    {
+      "id": "visible",
+      "heading": "Make the leave time visible",
+      "html": "<p>A start time tells you when something begins. A leave time tells you when to move. Work out your leave time in advance and set it, so you do not have to calculate it while you are busy.</p>\n<p>Widgets can help here. Home Screen and Lock Screen widgets in LessLate show the next leave time, so you can see it without opening the app.</p>"
+    },
+    {
+      "id": "keeps-going",
+      "heading": "Use a reminder that keeps going",
+      "html": "<p>A single alarm or notification is easy to stop and forget, especially when you are in the middle of something. The useful question is what happens in the minutes after the alarm.</p>\n<p>In LessLate, stopping the alarm starts a departure check. If you are still at your starting place, further reminders follow. On the free plan they are every 2 minutes. <a href=\"/plus/\">LessLate Plus</a> lets you choose every minute or every 5 minutes. The reminder ends when LessLate confirms you have left, which means two location readings in a row more than 50 metres from your starting place.</p>\n<div data-unique=\"screen\">\n<ll-screen name=\"moving-card\" class=\"crop\" alt=\"The Keep moving card, with metres already walked, metres still to go, and a note that departure completes at 50 metres.\" caption=\"Keep moving, with metres still to go\"></ll-screen>\n</div>"
+    },
+    {
+      "id": "warning",
+      "heading": "Give yourself a warning before the leave time",
+      "html": "<p>A get ready nudge can arrive before your leave time. The nudge is its own notification, and the alarm stays where it is. Use it as a prompt to start finishing what you are doing.</p>"
+    },
+    {
+      "id": "progress",
+      "heading": "See your progress without pressure",
+      "html": "<p>The Home Screen has a Momentum Run widget that counts on time departures in a row. An on time departure is one confirmed within 5 minutes after the leave time. It is there if you find a streak motivating, and easy to ignore if you do not.</p>"
+    },
+    {
+      "id": "simple",
+      "heading": "Keep the setup simple",
+      "html": "<p>You do not need an account. Your reminders stay on your iPhone. Start with one Leave by reminder for a journey you know well. A fixed morning is covered in <a href=\"/morning-routine/\">getting out of the house</a>, and a commute sum is in <a href=\"/late-for-work/\">late for work</a>.</p>"
+    },
+    {
+      "id": "limits",
+      "heading": "Limits",
+      "html": "<p>LessLate needs Always Location and Precise Location. Take your iPhone with you, including while it is locked or another app is open, so the check can see you leave. LessLate helps with departure reminders. It does not guarantee punctuality, and it is not a substitute for professional support.</p>\n<p>The <a href=\"/how-it-works/#departure\">departure check</a>, the <a href=\"/faq/\">questions and answers</a> and <a href=\"/support/#permissions\">permissions in Support</a> go further. For a booked time, see <a href=\"/appointments-on-time/\">appointments on time</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is time blindness in ADHD?",
+      "a": "Time blindness is a term many people, including many people with ADHD, use for losing track of how much time has passed. It can make it easy to miss the moment to leave."
+    },
+    {
+      "q": "How can I leave on time if I have ADHD and lose track of time?",
+      "a": "Set your leave time in advance, keep it visible, and use a reminder that follows up if you have not gone. LessLate alarms you at your leave time and follows up if you are still at your starting place."
+    },
+    {
+      "q": "Is there an app that helps with ADHD time blindness when leaving the house?",
+      "a": "LessLate is a leave time alarm for iPhone. It sends follow up reminders while you are still at your starting place, every 2 minutes on the free plan, and ends the reminder when it confirms you have moved more than 50 metres away, or when you end it yourself."
+    },
+    {
+      "q": "Can I see my leave time without opening the app?",
+      "a": "Yes. Home Screen and Lock Screen widgets in LessLate show the next leave time."
+    }
+  ],
+  "related": [
+    { "href": "/how-it-works/#departure", "label": "Departure check" },
+    { "href": "/support/#permissions", "label": "Permissions in Support" },
+    { "href": "/faq/", "label": "FAQ" },
+    { "href": "/late-for-work/", "label": "Late for work" },
+    { "href": "/morning-routine/", "label": "Mornings" },
+    { "href": "/appointments-on-time/", "label": "Appointments" }
+  ]
+}

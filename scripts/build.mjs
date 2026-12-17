@@ -207,9 +207,16 @@ function loadUseCase(file) {
   const sections = data.sections.map(s => `<section id="${s.id}">\n<h2>${s.heading}</h2>\n${s.html}\n</section>`).join('\n');
   const faqHtml = (data.faq ?? []).map(item => `<details>\n<summary>${esc(item.q)}</summary>\n<p>${esc(item.a)}</p>\n</details>`).join('\n');
   const related = (data.related ?? []).map(link => `<li><a href="${link.href}">${esc(link.label)}</a></li>`).join('\n');
-  const body = fill(template, { ...facts, eyebrow: esc(data.eyebrow), h1: data.h1, lede: esc(data.lede), sections, faq: faqHtml, related, updated: '{{updated}}' });
+  // Empty when a page has no cta, so reviewed pages can add the badge without changing other use-case HTML.
+  const cta = data.cta
+    ? `\n<section id="download">\n<p>${esc(data.cta)}</p>\n<a class="store-badge" href="{{appStoreUrl}}"><img src="/assets/app-store-badge.svg" alt="Download LessLate on the App Store" width="180" height="60" loading="lazy"></a>\n</section>`
+    : '';
+  const body = fill(template, { ...facts, eyebrow: esc(data.eyebrow), h1: data.h1, lede: esc(data.lede), sections, faq: faqHtml, related, cta, updated: '{{updated}}' });
   const meta = {
     path: data.path, title: data.title, description: data.description, lastmod: data.lastmod, breadcrumb: data.breadcrumb,
+    llms: data.llms,
+    // FAQPage for a use-case page is that page's own questions, not src/faq.json.
+    schema: data.schema,
     // Rule 7: a use-case page stays out of search until Product Lead and Head of LessLate have reviewed it.
     robots: data.reviewed === true ? undefined : 'noindex, follow',
   };
@@ -398,9 +405,11 @@ function structuredData(page) {
     });
   }
   if (types.includes('FAQPage')) {
+    // Use-case pages publish their own questions. /faq/ keeps the shared list in src/faq.json.
+    const faqItems = page.useCase?.faq?.length ? page.useCase.faq : faq;
     graph.push({
       '@type': 'FAQPage', '@id': `${page.url}#faq`,
-      mainEntity: faq.map(item => ({ '@type': 'Question', name: fill(item.q, facts), acceptedAnswer: { '@type': 'Answer', text: fill(item.a, facts) } })),
+      mainEntity: faqItems.map(item => ({ '@type': 'Question', name: fill(item.q, facts), acceptedAnswer: { '@type': 'Answer', text: fill(item.a, facts) } })),
     });
   }
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
@@ -494,7 +503,8 @@ for (const page of pages) {
   if (page.useCase) errors.push(...checkUseCase(page.useCase, page.body, pages.filter(p => p !== page), site.useCase));
   if (page.meta.schema?.includes('FAQPage')) {
     const visible = textOf(page.body);
-    for (const item of faq) for (const part of [item.q, item.a]) {
+    const faqItems = page.useCase?.faq?.length ? page.useCase.faq : faq;
+    for (const item of faqItems) for (const part of [item.q, item.a]) {
       if (!visible.includes(textOf(esc(fill(part, facts))))) errors.push(`${label}: FAQ text in JSON-LD is not visible word for word: "${part.slice(0, 50)}"`);
     }
   }
@@ -579,6 +589,7 @@ ${facts.brief}
 ## Questions and answers
 
 ${faq.map(item => `### ${fill(item.q, facts)}\n\n${fill(item.a, facts)}`).join('\n\n')}
+${indexable.filter(p => p.useCase?.faq?.length).map(p => `\n## ${p.useCase.h1}\n\n${p.useCase.faq.map(item => `### ${fill(item.q, facts)}\n\n${fill(item.a, facts)}`).join('\n\n')}`).join('\n')}
 
 ## Pages
 
