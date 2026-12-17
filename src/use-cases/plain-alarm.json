@@ -1,0 +1,82 @@
+{
+  "path": "/compare/plain-alarm/",
+  "title": "LessLate vs a plain iPhone alarm: leaving on time",
+  "description": "Is a normal iPhone alarm enough to leave on time? Compare the Clock alarm with LessLate, which follows up until it confirms you have moved 50 metres away.",
+  "lastmod": "2026-12-17",
+  "breadcrumb": "Plain alarm comparison",
+  "reviewed": true,
+  "schema": ["FAQPage"],
+  "need": "Someone who already sets a Clock alarm needs to know whether a ring at a set time is enough, or whether leaving still needs a check after the alarm stops.",
+  "unique": {
+    "type": "worked-example",
+    "evidence": "A minute-by-minute leave for work at 08:15: the Clock alarm ends when it is stopped, while LessLate keeps following up until two readings confirm a move of more than 50 metres. Apple Clock behaviour checked against Apple Support (UK) on 17 December 2026."
+  },
+  "eyebrow": "Comparison",
+  "h1": "LessLate vs a plain iPhone alarm",
+  "lede": "A plain iPhone alarm rings at the time you set, and it can repeat on the days you choose. If you turn on Snooze, a Snooze button appears and pauses the alarm for the length you pick. A plain alarm is tied to the clock, not to whether you have left. LessLate is a free iPhone app that also alarms you at your leave time. After you stop the alarm, LessLate checks whether you are still at your starting place and sends follow up reminders if you are. Once LessLate confirms you have gone more than 50 metres from that spot, the reminder is over.",
+  "cta": "Pick tomorrow's leave time this evening and let LessLate ring for it. Download it free on an iPhone running {{ios}} or later. There is no account to create.",
+  "llms": {
+    "section": "Comparisons",
+    "label": "Plain alarm",
+    "order": 4.5,
+    "description": "How the iPhone Clock alarm compares with LessLate when the question is whether you have left, not only whether the alarm has rung."
+  },
+  "sections": [
+    {
+      "id": "enough",
+      "heading": "Is a normal iPhone alarm enough to leave on time?",
+      "html": "<p>It can be, if you leave when it rings. A Clock alarm is built in and quick to set. You choose the time, and you can add a label, pick a sound and repeat it on set days of the week.</p>\n<p>The question is what happens in the minutes after it rings. If you stop the alarm and carry on with what you were doing, the alarm has done its job. It was set for a time, and that time has passed.</p>"
+    },
+    {
+      "id": "comparison",
+      "heading": "Comparison",
+      "html": "<p>Checked against Apple Support on 17 December 2026, covering iOS 26 and iOS 27.</p>\n<div class=\"compare\">\n<table>\n<caption>Plain iPhone alarm and LessLate</caption>\n<thead>\n<tr><th scope=\"col\">Feature</th><th scope=\"col\">Plain iPhone alarm (Clock)</th><th scope=\"col\">LessLate</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Rings at a time you set</th><td><span class=\"compare-label\">Plain iPhone alarm (Clock)</span>Yes</td><td><span class=\"compare-label\">LessLate</span>Yes, Leave by</td></tr>\n<tr><th scope=\"row\">Repeats on chosen days</th><td><span class=\"compare-label\">Plain iPhone alarm (Clock)</span>Yes, Repeat</td><td><span class=\"compare-label\">LessLate</span>Yes, one automatic weekly routine is free</td></tr>\n<tr><th scope=\"row\">Snooze</th><td><span class=\"compare-label\">Plain iPhone alarm (Clock)</span>Optional. Snooze pauses the alarm for the duration you choose</td><td><span class=\"compare-label\">LessLate</span>Follow ups repeat if you are still where you started, every 2 minutes when using the free plan</td></tr>\n<tr><th scope=\"row\">Checks whether you have left</th><td><span class=\"compare-label\">Plain iPhone alarm (Clock)</span>No. It is set for a time</td><td><span class=\"compare-label\">LessLate</span>Yes. Departure is confirmed after two readings in a row more than 50 metres away, each accurate to 25 metres</td></tr>\n<tr><th scope=\"row\">Works out a leave time from a destination</th><td><span class=\"compare-label\">Plain iPhone alarm (Clock)</span>No</td><td><span class=\"compare-label\">LessLate</span>Arrive by, with LessLate Plus</td></tr>\n<tr><th scope=\"row\">Cost</th><td><span class=\"compare-label\">Plain iPhone alarm (Clock)</span>Built in</td><td><span class=\"compare-label\">LessLate</span>Free download. Leave by is free. LessLate Plus is optional</td></tr>\n<tr><th scope=\"row\">Needs</th><td><span class=\"compare-label\">Plain iPhone alarm (Clock)</span>iPhone</td><td><span class=\"compare-label\">LessLate</span>iPhone with {{ios}} or later</td></tr>\n</tbody>\n</table>\n</div>"
+    },
+    {
+      "id": "minutes",
+      "heading": "The minutes after the alarm",
+      "html": "<p>Worked example:</p>\n<div class=\"callout\" data-unique=\"worked-example\">\n<ul>\n<li>Leave by <span class=\"time\">08:15</span> to reach work by <span class=\"time\">09:00</span>.</li>\n<li><span class=\"time\">08:15</span>: the alarm rings. You stop it and answer one more message.</li>\n<li><span class=\"time\">08:24</span>: you are still at home.</li>\n<li>With a plain alarm, nothing checks whether you are still at home.</li>\n<li>With LessLate, stopping the alarm starts the departure check. While you remain at the place you started from, LessLate reminds you again, every 2 minutes if you use the free plan.</li>\n<li>After LessLate confirms a move of more than 50 metres from your starting place, the reminder stops.</li>\n</ul>\n</div>\n<p>Keep your iPhone on you when you go, so the check can tell that you have left. LessLate needs Always Location and Precise Location for this.</p>"
+    },
+    {
+      "id": "plain-better",
+      "heading": "When a plain alarm is the better choice",
+      "html": "<ul>\n<li>You already leave as soon as your alarm rings, and you do not need a follow up.</li>\n<li>You want a wake up alarm. LessLate is for leaving, not for waking up.</li>\n<li>Your iPhone cannot run {{ios}} or later. LessLate needs {{ios}} or later.</li>\n<li>You want the simplest possible reminder, with no location permission.</li>\n</ul>"
+    },
+    {
+      "id": "fits",
+      "heading": "Where LessLate fits",
+      "html": "<p>LessLate fits when the alarm is not the problem, and the minutes after it are. It is for people who stop the alarm, get pulled back into something else, and leave later than planned.</p>\n<ul>\n<li><strong>Leave by</strong> rings at the leave time you choose. It is free.</li>\n<li><strong>Follow up reminders</strong> come again if you are still at your starting place. They are every 2 minutes on the free plan. LessLate Plus lets you choose every 1, 2 or 5 minutes.</li>\n<li><strong>Departure check.</strong> Once LessLate confirms you have gone more than 50 metres from that spot, the reminder is over. Stopping the alarm begins that check rather than ending the reminder.</li>\n<li><strong>Get ready nudge.</strong> A separate notification can arrive before your leave time, as a prompt to start finishing what you are doing.</li>\n<li><strong>Weekly routine.</strong> The free version includes a single automatic weekly routine. Extra routines come with LessLate Plus.</li>\n<li><strong>Arrive by</strong>, with LessLate Plus, works out a leave time from a destination and an arrival time, using Apple Maps estimates. An estimate is not a guaranteed arrival time.</li>\n</ul>\n<p>LessLate needs no account. LessLate Plus costs {{priceMonthly}} a month or {{priceAnnual}} a year in the UK App Store.</p>"
+    },
+    {
+      "id": "limits",
+      "heading": "Limits to keep in mind",
+      "html": "<p>LessLate is there to help you get out of the door, but it cannot promise you will arrive on time. It checks one reminder at a time. LessLate does not read your calendar, so you set the leave time yourself.</p>\n<p>The <a href=\"/how-it-works/#departure\">departure check</a> sets out the 50 metre rule. <a href=\"/late-for-work/\">Late for work</a> shows a commute sum. <a href=\"/adhd-time-blindness/\">ADHD and time blindness</a> is about missing the moment to go. Further answers are in the <a href=\"/faq/\">FAQ</a>, and the other comparison is <a href=\"/compare/apple-reminders/\">LessLate vs Apple Reminders</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a normal iPhone alarm enough to leave on time?",
+      "a": "It can be, if you leave when it rings. A plain alarm rings at the time you set. If Snooze is on, you can pause it for the snooze duration you choose. It does not check whether you have left."
+    },
+    {
+      "q": "What is the difference between LessLate and a plain alarm?",
+      "a": "Both ring at a time you set. LessLate also checks whether you are still at your starting place after you stop the alarm, and sends follow up reminders if you are. Once LessLate confirms you have gone more than 50 metres from that spot, the reminder is over."
+    },
+    {
+      "q": "Can I snooze a plain iPhone alarm?",
+      "a": "Yes, if Snooze is turned on for that alarm. Apple says turning on Snooze shows a Snooze button with the alarm, and Snooze Duration sets how long the alarm is paused."
+    },
+    {
+      "q": "Is LessLate free to use instead of an alarm?",
+      "a": "Yes. The download is free, and so are Leave by reminders, the 2 minute follow ups, departure detection and a single automatic weekly routine. LessLate Plus is an optional subscription."
+    }
+  ],
+  "related": [
+    { "href": "/", "label": "Home" },
+    { "href": "/how-it-works/#departure", "label": "Departure check" },
+    { "href": "/faq/", "label": "FAQ" },
+    { "href": "/late-for-work/", "label": "Late for work" },
+    { "href": "/adhd-time-blindness/", "label": "Time blindness" },
+    { "href": "/compare/apple-reminders/", "label": "Apple Reminders" }
+  ]
+}
