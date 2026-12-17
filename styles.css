@@ -267,8 +267,44 @@ main > :first-child { padding-top: calc(64px + var(--space-48)); }
 .document-body .screen { margin: 0 auto var(--space-48); }
 .updated { font-size: 0.9375rem; color: var(--label-secondary); }
 .callout { padding: var(--space-24); border-radius: var(--radius-m); background: var(--bg-paper); box-shadow: 0 0 0 1px var(--separator); }
-.callout p:last-child { margin-bottom: 0; }
+.callout p:last-child, .callout ul:last-child, .callout ol:last-child { margin-bottom: 0; }
 .table-scroll { overflow-x: auto; margin-bottom: var(--space-16); border-radius: var(--radius-m); background: var(--bg-paper); box-shadow: 0 0 0 1px var(--separator); }
+/* Comparison tables stack into cards on a phone so long cells wrap instead of scrolling sideways. */
+.compare { margin-bottom: var(--space-16); }
+.compare table { table-layout: fixed; }
+.compare th, .compare td { overflow-wrap: anywhere; }
+.compare thead th { border-top: 0; }
+.compare thead th:first-child { width: 28%; }
+.compare-label { display: none; }
+@media (max-width: 640px) {
+  .compare table, .compare tbody, .compare tr, .compare th, .compare td { display: block; width: 100%; }
+  .compare thead { display: none; }
+  .compare caption { display: block; width: auto; padding: 0 0 var(--space-12); }
+  .compare tr {
+    margin-bottom: var(--space-12);
+    padding: var(--space-16);
+    border-radius: var(--radius-m);
+    background: var(--bg-paper);
+    box-shadow: 0 0 0 1px var(--separator);
+  }
+  .compare tr:last-child { margin-bottom: 0; }
+  .compare tbody th, .compare td { padding: 0; border: 0; }
+  .compare tbody th { margin-bottom: var(--space-12); font-weight: 600; }
+  .compare td + td { margin-top: var(--space-12); }
+  .compare-label {
+    display: block;
+    margin-bottom: var(--space-4);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--label-secondary);
+  }
+}
+@media (min-width: 641px) {
+  .compare { overflow: hidden; border-radius: var(--radius-m); background: var(--bg-paper); box-shadow: 0 0 0 1px var(--separator); }
+  .compare table { margin: 0; }
+}
 table { width: 100%; margin: 0; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.4; }
 caption { padding: var(--space-16); text-align: left; font-weight: 600; }
 th, td { padding: var(--space-12) var(--space-16); border-top: 1px solid var(--separator); text-align: left; vertical-align: top; }

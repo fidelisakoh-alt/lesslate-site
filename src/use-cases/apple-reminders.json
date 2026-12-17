@@ -1,0 +1,88 @@
+{
+  "path": "/compare/apple-reminders/",
+  "title": "LessLate vs Apple Reminders: which helps you leave on time",
+  "description": "Can Apple Reminders make you leave on time? Compare timed, urgent and location reminders with LessLate, which follows up until it confirms you left.",
+  "lastmod": "2026-12-17",
+  "breadcrumb": "Apple Reminders comparison",
+  "reviewed": true,
+  "schema": ["FAQPage"],
+  "need": "Someone who already uses Apple Reminders needs to know whether a timed, urgent or location alert checks that they left, or only fires at a time or a place.",
+  "unique": {
+    "type": "worked-example",
+    "evidence": "Plain contrast between an Apple location reminder that fires when you leave, and a LessLate leave-time alarm that afterwards checks you have gone more than 50 metres. Apple Reminders behaviour checked against Apple Support (UK) on 17 December 2026."
+  },
+  "eyebrow": "Comparison",
+  "h1": "LessLate vs Apple Reminders",
+  "lede": "Apple Reminders can alert you at a time you choose, and it can alert you when you arrive at or leave a place. From iOS 26.2, you can mark a reminder as urgent, and Reminders sets an alarm for when it is due. Apple says urgent reminder alarms offer snooze if you are not ready to tick the reminder off. LessLate is built around one moment: your leave time. At that moment it sounds an alarm. If you have not moved on from where you started, more reminders follow, and they stop once LessLate confirms you are over 50 metres away.",
+  "cta": "Choose your next leave time and let LessLate alarm you for it. Free to download on an iPhone running {{ios}} or later. You do not need an account.",
+  "llms": {
+    "section": "Comparisons",
+    "label": "Apple Reminders",
+    "order": 4.6,
+    "description": "How timed, urgent and location alerts in Apple Reminders compare with a LessLate alarm that follows up until it confirms you have left."
+  },
+  "sections": [
+    {
+      "id": "can-it",
+      "heading": "Can Apple Reminders make me leave on time?",
+      "html": "<p>It can help, if a reminder at the right time is enough for you. Reminders is built in, and keeps your lists up to date across your Apple devices when you use iCloud. You can set a due date and time, repeat a reminder, and ask for an early reminder before the scheduled time.</p>\n<p>For leaving on time, the useful question is the same as with any reminder: what happens after it goes off, if you are still there.</p>"
+    },
+    {
+      "id": "kinds",
+      "heading": "Three kinds of Reminders alert",
+      "html": "<ul>\n<li><strong>A timed reminder.</strong> You set a date and time, and the reminder alerts you then.</li>\n<li><strong>An urgent reminder.</strong> From iOS 26.2, you can turn on Urgent for a reminder, and Reminders sets an alarm for when it is due. Apple says alarms for urgent reminders offer snooze if you are not ready to tick the reminder off. Marking a reminder as urgent needs iCloud Reminders.</li>\n<li><strong>A location reminder.</strong> You choose a place, then choose whether to be notified when you arrive or when you leave, and you can set the size of the reminder area.</li>\n</ul>"
+    },
+    {
+      "id": "difference",
+      "heading": "Leaving a place is not the same as checking that you left",
+      "html": "<div class=\"callout\" data-unique=\"worked-example\">\n<p>A \"when leaving\" reminder is triggered by leaving. It is useful for things like \"remind me to go to the supermarket when I leave here\", which is one of Apple's own Siri examples.</p>\n<p>A leave time alarm works the other way round. It goes off at the time you should go. The question after that is whether you have actually left. LessLate answers that question. After you stop the alarm, it checks your distance from the starting place it saved when you set the reminder. If you are still there, follow up reminders come again. The reminder is finished only after LessLate confirms you are more than 50 metres from that starting point.</p>\n</div>"
+    },
+    {
+      "id": "comparison",
+      "heading": "Comparison",
+      "html": "<p>Checked against Apple Support on 17 December 2026, on the Apple Support pages for iOS 26 and iOS 27.</p>\n<div class=\"compare\">\n<table>\n<caption>Apple Reminders and LessLate</caption>\n<thead>\n<tr><th scope=\"col\">Feature</th><th scope=\"col\">Apple Reminders</th><th scope=\"col\">LessLate</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Alerts you at a time you set</th><td><span class=\"compare-label\">Apple Reminders</span>Yes</td><td><span class=\"compare-label\">LessLate</span>Yes, Leave by alarm</td></tr>\n<tr><th scope=\"row\">Alarm-style alert at a set time</th><td><span class=\"compare-label\">Apple Reminders</span>Yes, urgent reminders from iOS 26.2</td><td><span class=\"compare-label\">LessLate</span>Yes</td></tr>\n<tr><th scope=\"row\">Snooze</th><td><span class=\"compare-label\">Apple Reminders</span>Apple says urgent reminder alarms offer snooze if you are not ready to tick the reminder off</td><td><span class=\"compare-label\">LessLate</span>Follow ups repeat while you remain where you started, every 2 minutes on the free version</td></tr>\n<tr><th scope=\"row\">Alerts you when you leave a place</th><td><span class=\"compare-label\">Apple Reminders</span>Yes, location reminders</td><td><span class=\"compare-label\">LessLate</span>No. LessLate alerts you at your leave time</td></tr>\n<tr><th scope=\"row\">Checks whether you have left after the leave time</th><td><span class=\"compare-label\">Apple Reminders</span>No</td><td><span class=\"compare-label\">LessLate</span>Yes. Two readings in a row beyond 50 metres, each accurate to 25 metres, confirm departure</td></tr>\n<tr><th scope=\"row\">Lists, subtasks, tags and shared lists</th><td><span class=\"compare-label\">Apple Reminders</span>Yes</td><td><span class=\"compare-label\">LessLate</span>No. LessLate does one job</td></tr>\n<tr><th scope=\"row\">Syncs across your Apple devices with iCloud</th><td><span class=\"compare-label\">Apple Reminders</span>Yes</td><td><span class=\"compare-label\">LessLate</span>LessLate needs no account</td></tr>\n<tr><th scope=\"row\">Works out a leave time from a destination</th><td><span class=\"compare-label\">Apple Reminders</span>No</td><td><span class=\"compare-label\">LessLate</span>Yes, with Arrive by in LessLate Plus</td></tr>\n<tr><th scope=\"row\">Cost</th><td><span class=\"compare-label\">Apple Reminders</span>Built in</td><td><span class=\"compare-label\">LessLate</span>Free to download, Leave by included. Plus is an optional subscription</td></tr>\n</tbody>\n</table>\n</div>"
+    },
+    {
+      "id": "reminders-better",
+      "heading": "When Apple Reminders is the better choice",
+      "html": "<ul>\n<li>You want one app for lists, shopping, subtasks and tasks shared with other people.</li>\n<li>You want reminders to stay up to date across your iPhone, iPad and Mac.</li>\n<li>You want a reminder when you arrive somewhere or leave somewhere, such as picking something up on the way.</li>\n<li>An urgent reminder at the right time is enough to get you moving.</li>\n</ul>"
+    },
+    {
+      "id": "fits",
+      "heading": "Where LessLate fits",
+      "html": "<p>LessLate fits when you get the reminder, stop it, and are still at home or at your desk a few minutes later.</p>\n<ul>\n<li><strong>Leave by</strong> sounds an alarm at your chosen leave time, at no cost.</li>\n<li><strong>Follow up reminders</strong> repeat while you remain at the place you started from. The free version repeats them every 2 minutes, and LessLate Plus offers every 1, 2 or 5 minutes.</li>\n<li><strong>Departure check.</strong> LessLate treats you as gone once you are over 50 metres from the starting place it saved, and it needs two readings in a row beyond that line, each accurate to 25 metres. Pressing Stop begins the check but does not count as leaving.</li>\n<li><strong>Get ready nudge.</strong> Before the leave time, a separate notification can prompt you to start getting ready.</li>\n<li><strong>Weekly routine.</strong> One automatic weekly routine is free and rings at the same leave time on the days you choose.</li>\n</ul>\n<p>Keep the iPhone with you as you go, because the check relies on it to notice your departure. LessLate needs Always Location and Precise Location for this. It needs an iPhone with {{ios}} or later.</p>"
+    },
+    {
+      "id": "limits",
+      "heading": "Limits to know about",
+      "html": "<p>LessLate is a departure reminder, not a promise that you will arrive on time. Only one reminder is checked at once. LessLate does not keep to-do lists, and it does not read your calendar. You enter your own leave time, unless you use Arrive by in LessLate Plus.</p>\n<p>For a booked time, see <a href=\"/appointments-on-time/\">appointments on time</a>. A commute sum is on <a href=\"/late-for-work/\">late for work</a>. <a href=\"/adhd-time-blindness/\">ADHD and time blindness</a> covers losing the moment. Mechanism detail is in the <a href=\"/how-it-works/#departure\">departure check</a> and the <a href=\"/faq/\">FAQ</a>. The paired comparison is <a href=\"/compare/plain-alarm/\">LessLate vs a plain alarm</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can Apple Reminders remind me to leave on time?",
+      "a": "Yes, you can set a reminder for your leave time, and from iOS 26.2 you can mark it as urgent so Reminders sets an alarm for when it is due. Apple says urgent reminder alarms offer snooze if you are not ready to tick the reminder off."
+    },
+    {
+      "q": "What is an urgent reminder on iPhone?",
+      "a": "An urgent reminder is a reminder marked as urgent. From iOS 26.2, Reminders sets an alarm for when that reminder is due. If the date and time are not already set, they default to the next hour."
+    },
+    {
+      "q": "Can Apple Reminders alert me when I leave a place?",
+      "a": "Yes. You can add a location to a reminder and choose whether to be notified when you arrive or when you leave. That alert is triggered by leaving. It is different from checking, after a leave time alarm, whether you have left."
+    },
+    {
+      "q": "How is LessLate different from Apple Reminders?",
+      "a": "LessLate is built for the leave time. At that moment it sounds an alarm. If you have not moved on from where you started, more reminders follow, and they stop once LessLate confirms you are over 50 metres away. Reminders does more jobs, including lists and shared tasks."
+    }
+  ],
+  "related": [
+    { "href": "/", "label": "Home" },
+    { "href": "/how-it-works/#departure", "label": "Departure check" },
+    { "href": "/faq/", "label": "FAQ" },
+    { "href": "/late-for-work/", "label": "Late for work" },
+    { "href": "/adhd-time-blindness/", "label": "Time blindness" },
+    { "href": "/appointments-on-time/", "label": "Appointments" },
+    { "href": "/compare/plain-alarm/", "label": "Plain alarm" }
+  ]
+}
