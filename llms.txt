@@ -19,6 +19,10 @@
 - [Plans and pricing](https://lesslate.app/plus/): Every Free and LessLate Plus feature in one table, UK App Store prices, billing periods, and how to cancel or restore.
 - [FAQ](https://lesslate.app/faq/): Short, verified answers about how LessLate works, what counts as leaving, plans and prices, location access and analytics.
 
+## Tools
+
+- [Leave time calculator](https://lesslate.app/what-time-should-i-leave/): A free calculator: subtract check-in or parking, the journey, getting ready and a margin from an arrival time. Nothing is stored or sent.
+
 ## Guides
 
 - [Late for work](https://lesslate.app/late-for-work/): How to work backwards from an arrival time to a leave time, and how a LessLate alarm follows up until you have left for work.

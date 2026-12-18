@@ -123,6 +123,19 @@ Head of LessLate set this wording in the round 2 review of the preview (11 Decem
 5. **`applicationCategory`** in the app's structured data is still `ProductivityApplication`, as on the live site.
 6. **Calendar.** `/appointments-on-time/` says LessLate does not read your calendar, and the FAQ says it does not connect to one. The draft's source note is that no EventKit use was found in the 2.0.1 era source. Product Lead to confirm before this is treated as closed.
 
+## Leave time calculator (17 December 2026)
+
+`/what-time-should-i-leave/`. The visitor types an arrival time and four amounts in minutes. The page subtracts them in the browser. It does not call a map, a traffic service or any other host, and it says that nothing entered is stored or sent. The button links to the App Store only. The calculated time is not passed into the app.
+
+| Claim | Where it appears | Source |
+|---|---|---|
+| Leave by is free, and the visitor sets that alarm in the app | Calculator FAQ | Listing, already verified above (Leave by reminders are free) |
+| Follow up reminders every 2 minutes on the free plan, while you remain at your starting place | Calculator FAQ | Already verified above |
+| Departure is confirmed after two consecutive readings more than 50 metres away, each accurate to 25 metres | Calculator FAQ | Already verified above |
+| Needs iOS 26.0 or later. No account is required | Calculator FAQ | Already verified above |
+
+Left out on purpose: battery use, Focus, Silent Mode, lock screen behaviour, and calendar reading. The page does not mention them.
+
 ## Problem guides (17 December 2026)
 
 `/late-for-work/`, `/adhd-time-blindness/`, `/morning-routine/` and `/appointments-on-time/`. Fidelis approved the drafts for building on 17 December 2026, including the word ADHD on the time blindness page. The drafts' internal claims tables are not published.

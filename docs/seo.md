@@ -7,7 +7,7 @@ What is in place, and what needs a person with an account.
 - Every page has its own title, description, canonical URL, Open Graph and Twitter tags and `lang="en-GB"`. The build checks length and uniqueness.
 - `robots.txt` allows Googlebot, Bingbot, Applebot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, Claude-SearchBot, Claude-User, GPTBot, ClaudeBot, Google-Extended and Applebot-Extended. A crawler with its own group ignores the `*` group, so the rules are repeated in the named group. Pages are kept out of results with a robots meta tag, never here.
 - `sitemap.xml` lists indexable pages only. `llms.txt` and `llms-full.txt` are generated from the same facts as the pages.
-- `MobileApplication` data is on the home page only. `FAQPage` data is on `/faq/` and on each reviewed use-case guide and comparison, matching that page's visible questions. There are no ratings, review counts or user numbers in the data because none exist yet. Add `aggregateRating` only from real App Store figures.
+- `MobileApplication` data is on the home page only. `WebApplication` data is on the leave time calculator. `FAQPage` data is on `/faq/`, on each reviewed use-case guide and comparison, and on the leave time calculator, matching that page's visible questions. There are no ratings, review counts or user numbers in the data because none exist yet. Add `aggregateRating` only from real App Store figures.
 - `apple-itunes-app` carries app id 6799200806 on every page.
 
 ## Needs an account (Fidelis)

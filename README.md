@@ -38,6 +38,7 @@ The output (`index.html`, the page folders, `tokens.css`, `sitemap.xml`, `llms.t
 | `/appointments-on-time/` | `src/use-cases/appointments-on-time.json` | Leave time for an appointment |
 | `/compare/plain-alarm/` | `src/use-cases/plain-alarm.json` | LessLate and a plain iPhone alarm |
 | `/compare/apple-reminders/` | `src/use-cases/apple-reminders.json` | LessLate and Apple Reminders |
+| `/what-time-should-i-leave/` | `src/pages/what-time-should-i-leave.html` | Free leave time calculator |
 | `/404.html` | `src/pages/404.html` | `noindex` |
 
 ## Design
