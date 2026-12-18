@@ -180,12 +180,31 @@ Stopping the alarm starts the departure check. Stay inside and further reminders
 
 Turn off the Routine enabled switch. The routine keeps its details and stays paused until you turn it back on.
 
+## What time should I leave?
+
+### How does this work?
+
+Put in the time you need to arrive. Then add the journey, how long it takes to get out the door, any parking or check-in, and a little extra buffer. The leave time shows straight away.
+
+### What if it says the day before?
+
+You need to leave on the day before you arrive. For a 00:20 arrival, a 30 minute journey, 10 minutes to get out the door and 5 extra minutes, you would leave at 23:35 the day before.
+
+### Is what I type saved?
+
+No. Nothing you enter is saved.
+
+### Can LessLate ring at this time?
+
+Yes. LessLate is free on iPhone. It rings at the leave time you choose, and it follows up if you have not left yet. It needs iOS 26.0 or later. You do not need an account.
+
 ## Pages
 
 - Home: https://lesslate.app/
 - How it works: https://lesslate.app/how-it-works/
 - Plans and pricing: https://lesslate.app/plus/
 - FAQ: https://lesslate.app/faq/
+- Leave time calculator: https://lesslate.app/what-time-should-i-leave/
 - Late for work: https://lesslate.app/late-for-work/
 - ADHD and time blindness: https://lesslate.app/adhd-time-blindness/
 - Morning routine: https://lesslate.app/morning-routine/

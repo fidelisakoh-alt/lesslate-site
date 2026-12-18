@@ -29,7 +29,7 @@ Create `src/pages/<name>.html`:
 <section class="document-hero sky sky-plan">...</section>
 ```
 
-Optional front matter: `nav` and `footer` (`{ "label", "order" }`) add the page to the menus, `llms` (`{ "section", "label", "order", "description" }`) adds it to `llms.txt`, `schema` adds `MobileApplication` or `FAQPage` data, `ogImage` and `ogImageAlt` give the page its own social image, `ogTitle` and `ogDescription` override the social text, `preloadScreen` preloads a hero screen, `robots` overrides the default.
+Optional front matter: `nav` and `footer` (`{ "label", "order" }`) add the page to the menus, `llms` (`{ "section", "label", "order", "description" }`) adds it to `llms.txt`, `schema` adds `MobileApplication`, `WebApplication` or `FAQPage` data, `faq` (an array of `{ "q", "a" }`) is that page's own questions, `ogImage` and `ogImageAlt` give the page its own social image, `ogTitle` and `ogDescription` override the social text, `preloadScreen` preloads a hero screen, `robots` overrides the default. A page with `faq` publishes those questions in `FAQPage` data and in `llms-full.txt`. `/faq/` leaves `faq` unset and keeps the shared list in `src/faq.json`.
 
 The head, canonical URL, Open Graph and Twitter tags, JSON-LD, its Content Security Policy hash, the menus and the sitemap all come from that file. Nothing else needs editing.
 
@@ -38,7 +38,8 @@ In the body you can use:
 - `{{ios}}`, `{{priceMonthly}}`, `{{priceAnnual}}`, `{{appStoreUrl}}`, `{{updated}}` and any other string in `src/site.json`.
 - `<ll-screen name="now" alt="What the screen shows" caption="Optional"></ll-screen>` for a real app screen. A whole screen shows as a phone in a CSS frame. Add `eager` for the first image on a page, `class="crop"` for a cropped card or detail and `class="crop wide"` for a wide one.
 - `class="scene scene-<name>"` on a section gives it a gradient between that screen's top and bottom edge colours, in light and dark, with text colours the build has checked for AA.
-- `<ll-faq></ll-faq>` for the FAQ list. `set="home"` shows the home subset, `group="plans"` shows one group and `open` shows the answers.
+- `<ll-faq></ll-faq>` for the shared FAQ list. `set="home"` shows the home subset, `group="plans"` shows one group and `open` shows the answers.
+- `<ll-page-faq></ll-page-faq>` for the questions in this page's `faq` array. The build checks that each question and answer appears in the page word for word.
 
 `lastmod` is the day the page's content really changed, not the build date. Use `"release"` for pages that change with an app release; it reads `releaseDate` from `src/site.json`.
 

@@ -358,12 +358,27 @@ function renderFaq(tag) {
   return `<div class="faq-list">\n${items.map(item => `<details id="${item.id}"${open ? ' open' : ''}>\n<summary>${esc(fill(item.q, facts))}</summary>\n<p>${esc(fill(item.a, facts))}</p>\n</details>`).join('\n')}\n</div>`;
 }
 
+/** <ll-page-faq></ll-page-faq> renders the questions in this page's own front matter. */
+function renderPageFaq(page) {
+  const items = page.meta.faq ?? [];
+  if (!items.length) throw new Error('ll-page-faq: add a faq array to this page\'s front matter');
+  return `<div class="faq-list">\n${items.map(item => `<details>\n<summary>${esc(fill(item.q, facts))}</summary>\n<p>${esc(fill(item.a, facts))}</p>\n</details>`).join('\n')}\n</div>`;
+}
+
 function renderBody(page) {
   const vars = { ...facts, updated: longDate(page.meta.lastmod) };
   return fill(page.body, vars)
     .replace(/<ll-screen\b[^>]*><\/ll-screen>/g, renderScreen)
     .replace(/<ll-faq\b[^>]*><\/ll-faq>/g, renderFaq)
+    .replace(/<ll-page-faq\s*><\/ll-page-faq>/g, () => renderPageFaq(page))
     .trim();
+}
+
+/** Use-case pages and ordinary pages with a faq array publish those questions. /faq/ keeps src/faq.json. */
+function faqFor(page) {
+  if (page.useCase?.faq?.length) return page.useCase.faq;
+  if (page.meta.faq?.length) return page.meta.faq;
+  return faq;
 }
 
 // ---------- head, structured data ----------
@@ -404,9 +419,18 @@ function structuredData(page) {
       publisher: { '@id': id('organization') },
     });
   }
+  if (types.includes('WebApplication')) {
+    graph.push({
+      '@type': 'WebApplication', '@id': `${page.url}#calculator`, url: page.url,
+      name: page.meta.breadcrumb || page.meta.title, description: page.meta.description,
+      applicationCategory: 'UtilitiesApplication', operatingSystem: 'Web', isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: site.priceCurrency },
+      publisher: { '@id': id('organization') },
+    });
+  }
   if (types.includes('FAQPage')) {
-    // Use-case pages publish their own questions. /faq/ keeps the shared list in src/faq.json.
-    const faqItems = page.useCase?.faq?.length ? page.useCase.faq : faq;
+    // Use-case pages and pages with their own faq array publish those questions. /faq/ keeps src/faq.json.
+    const faqItems = faqFor(page);
     graph.push({
       '@type': 'FAQPage', '@id': `${page.url}#faq`,
       mainEntity: faqItems.map(item => ({ '@type': 'Question', name: fill(item.q, facts), acceptedAnswer: { '@type': 'Answer', text: fill(item.a, facts) } })),
@@ -503,7 +527,7 @@ for (const page of pages) {
   if (page.useCase) errors.push(...checkUseCase(page.useCase, page.body, pages.filter(p => p !== page), site.useCase));
   if (page.meta.schema?.includes('FAQPage')) {
     const visible = textOf(page.body);
-    const faqItems = page.useCase?.faq?.length ? page.useCase.faq : faq;
+    const faqItems = faqFor(page);
     for (const item of faqItems) for (const part of [item.q, item.a]) {
       if (!visible.includes(textOf(esc(fill(part, facts))))) errors.push(`${label}: FAQ text in JSON-LD is not visible word for word: "${part.slice(0, 50)}"`);
     }
@@ -589,7 +613,11 @@ ${facts.brief}
 ## Questions and answers
 
 ${faq.map(item => `### ${fill(item.q, facts)}\n\n${fill(item.a, facts)}`).join('\n\n')}
-${indexable.filter(p => p.useCase?.faq?.length).map(p => `\n## ${p.useCase.h1}\n\n${p.useCase.faq.map(item => `### ${fill(item.q, facts)}\n\n${fill(item.a, facts)}`).join('\n\n')}`).join('\n')}
+${indexable.filter(p => p.useCase?.faq?.length || p.meta.faq?.length).map(p => {
+    const items = p.useCase?.faq?.length ? p.useCase.faq : p.meta.faq;
+    const heading = p.useCase?.h1 ?? p.meta.breadcrumb ?? p.meta.title;
+    return `\n## ${heading}\n\n${items.map(item => `### ${fill(item.q, facts)}\n\n${fill(item.a, facts)}`).join('\n\n')}`;
+  }).join('\n')}
 
 ## Pages
 
