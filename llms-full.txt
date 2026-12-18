@@ -182,21 +182,21 @@ Turn off the Routine enabled switch. The routine keeps its details and stays pau
 
 ## What time should I leave?
 
-### How is the leave time worked out?
+### How does this work?
 
-Start at the arrival time you typed. Subtract the minutes for arriving early, such as check-in or parking, then the journey, then getting ready, then the margin. The sum runs on your device. It does not fetch a route or live traffic.
+Put in the time you need to arrive. Then add the journey, how long it takes to get out the door, any parking or check-in, and a little extra buffer. The leave time shows straight away.
 
-### What if the leave time falls on the day before?
+### What if it says the day before?
 
-When the minutes you subtract pass midnight, the result is the day before you arrive. An arrival at 00:20, with no check-in, a 30 minute journey, 10 minutes getting ready and a 5 minute margin, means leaving at 23:35 the day before.
+You need to leave on the day before you arrive. For a 00:20 arrival, a 30 minute journey, 10 minutes to get out the door and 5 extra minutes, you would leave at 23:35 the day before.
 
-### Does this page save what I type?
+### Is what I type saved?
 
-No. Nothing you enter is stored or sent. Closing the page clears the figures. The calculator has no account and does not contact a map service.
+No. Nothing you enter is saved.
 
-### Can LessLate alarm me for this leave time?
+### Can LessLate ring at this time?
 
-Yes. Leave by is free, and you type the time into the app yourself, because this page only opens the App Store. On the free plan, follow up reminders come every 2 minutes while you remain at your starting place. LessLate confirms departure after two consecutive readings more than 50 metres away, each accurate to 25 metres. It needs iOS 26.0 or later. No account is required.
+Yes. LessLate is free on iPhone. It rings at the leave time you choose, and it follows up if you have not left yet. It needs iOS 26.0 or later. You do not need an account.
 
 ## Pages
 

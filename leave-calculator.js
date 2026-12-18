@@ -1,24 +1,25 @@
 'use strict';
 // Leave time calculator for /what-time-should-i-leave/.
-// Arithmetic only. Nothing is stored or sent, and no other host is contacted.
+// The sum stays in the browser. Nothing is saved, and no other host is contacted.
 (function () {
   const form = document.querySelector('#leave-calculator');
   const panel = document.querySelector('#leave-panel');
   const clock = document.querySelector('#leave-clock');
   const when = document.querySelector('#leave-when');
-  const steps = document.querySelector('#leave-steps');
+  const summary = document.querySelector('#leave-summary');
+  const rows = document.querySelector('#leave-rows');
   const error = document.querySelector('#leave-error');
   const cta = document.querySelector('#leave-cta');
-  if (!form || !panel || !clock || !when || !steps || !error || !cta) return;
+  if (!form || !panel || !clock || !when || !summary || !rows || !error || !cta) return;
 
   const arrivalInput = form.querySelector('#arrival');
-  const minuteInputs = [
-    [form.querySelector('#early'), 'check-in or parking'],
-    [form.querySelector('#journey'), 'the journey'],
-    [form.querySelector('#ready'), 'getting ready'],
-    [form.querySelector('#margin'), 'the margin'],
+  const parts = [
+    [form.querySelector('#journey'), 'Journey'],
+    [form.querySelector('#door'), 'Getting out the door'],
+    [form.querySelector('#parking'), 'Parking or check-in'],
+    [form.querySelector('#buffer'), 'Extra buffer'],
   ];
-  if (!arrivalInput || minuteInputs.some(([input]) => !input)) return;
+  if (!arrivalInput || parts.some(([input]) => !input)) return;
 
   const DAY = 24 * 60;
   const MAX_MINUTES = 7 * DAY;
@@ -29,10 +30,9 @@
     const hours = Number(match[1]);
     const minutes = Number(match[2]);
     if (hours > 23 || minutes > 59) return null;
-    return hours * 60 + minutes;
+    return { minutes: hours * 60 + minutes, clockText: clockText(hours * 60 + minutes) };
   }
 
-  // An empty box counts as zero so clearing a field does not blank the result.
   function readMinutes(input) {
     const raw = input.value.trim();
     if (raw === '') return 0;
@@ -40,6 +40,12 @@
     const n = Number(raw);
     if (n > MAX_MINUTES) return null;
     return n;
+  }
+
+  function clockText(totalMinutes) {
+    const hours = Math.floor(totalMinutes / 60);
+    const minutes = totalMinutes % 60;
+    return `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}`;
   }
 
   function dayPhrase(offset) {
@@ -55,47 +61,61 @@
       mins += DAY;
       offset -= 1;
     }
-    const hours = Math.floor(mins / 60);
-    const minutes = mins % 60;
-    const clockText = `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}`;
-    return { clockText, phrase: dayPhrase(offset) };
+    return { clockText: clockText(mins), phrase: dayPhrase(offset) };
   }
 
-  function amount(n) {
-    return n === 1 ? '1 minute' : `${n} minutes`;
-  }
-
-  function timeSpan(clockText) {
+  function timeSpan(value) {
     const span = document.createElement('span');
     span.className = 'time';
-    span.textContent = clockText;
+    span.textContent = value;
     return span;
   }
 
-  function setCta(clockText) {
+  function setCta(value) {
     cta.replaceChildren();
-    if (!clockText) {
-      cta.textContent = 'Get LessLate on the App Store';
+    if (!value) {
+      cta.textContent = 'Get LessLate';
       return;
     }
     cta.append('Set an alarm for ');
-    cta.append(timeSpan(clockText));
+    cta.append(timeSpan(value));
     cta.append(' with LessLate');
+  }
+
+  function setSummary(total, arrivalClock) {
+    summary.replaceChildren();
+    summary.append(`${total === 1 ? '1 minute' : `${total} minutes`} before `);
+    summary.append(timeSpan(arrivalClock));
+  }
+
+  function setRows(values) {
+    rows.replaceChildren();
+    values.forEach(([n, label]) => {
+      if (!n) return;
+      const row = document.createElement('div');
+      const term = document.createElement('dt');
+      term.textContent = label;
+      const detail = document.createElement('dd');
+      detail.textContent = n === 1 ? '1 min' : `${n} min`;
+      row.append(term, detail);
+      rows.append(row);
+    });
   }
 
   function render() {
     const arrival = readArrival(arrivalInput.value);
-    const parts = minuteInputs.map(([input]) => readMinutes(input));
+    const minutes = parts.map(([input]) => readMinutes(input));
     arrivalInput.setAttribute('aria-invalid', arrival === null ? 'true' : 'false');
-    minuteInputs.forEach(([input], i) => input.setAttribute('aria-invalid', parts[i] === null ? 'true' : 'false'));
+    parts.forEach(([input], i) => input.setAttribute('aria-invalid', minutes[i] === null ? 'true' : 'false'));
 
-    if (arrival === null || parts.some(n => n === null)) {
+    if (arrival === null || minutes.some(n => n === null)) {
       panel.classList.add('is-invalid');
       clock.textContent = '';
       when.textContent = '';
-      steps.replaceChildren();
+      summary.replaceChildren();
+      rows.replaceChildren();
       error.hidden = false;
-      error.textContent = 'Enter an arrival time, and whole minutes from 0 up to 7 days.';
+      error.textContent = 'Enter when you need to arrive, and use whole minutes.';
       setCta(null);
       return;
     }
@@ -104,28 +124,12 @@
     error.hidden = true;
     error.textContent = '';
 
-    let cursor = arrival;
-    const start = place(cursor);
-    steps.replaceChildren();
-    const startItem = document.createElement('li');
-    startItem.append('Start at ');
-    startItem.append(timeSpan(start.clockText));
-    startItem.append('.');
-    steps.append(startItem);
-
-    minuteInputs.forEach(([, label], i) => {
-      cursor -= parts[i];
-      const placed = place(cursor);
-      const item = document.createElement('li');
-      item.append(`Minus ${amount(parts[i])} for ${label}: `);
-      item.append(timeSpan(placed.clockText));
-      item.append(placed.phrase ? `, ${placed.phrase}.` : '.');
-      steps.append(item);
-    });
-
-    const result = place(cursor);
+    const total = minutes.reduce((sum, n) => sum + n, 0);
+    const result = place(arrival.minutes - total);
     clock.textContent = result.clockText;
     when.textContent = result.phrase;
+    setSummary(total, arrival.clockText);
+    setRows(minutes.map((n, i) => [n, parts[i][1]]));
     setCta(result.clockText);
   }
 

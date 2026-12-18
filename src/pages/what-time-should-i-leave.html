@@ -2,32 +2,32 @@
 {
   "path": "/what-time-should-i-leave/",
   "title": "What time should I leave? Free calculator | LessLate",
-  "description": "Work out when to leave from an arrival time, a journey, check-in or parking, getting ready and a margin. Updates as you type. Nothing is stored or sent.",
-  "lastmod": "2026-12-17",
+  "description": "Enter when you need to arrive and how long the journey takes. This free calculator gives you a clear leave time. Nothing you enter is saved.",
+  "lastmod": "2026-12-18",
   "breadcrumb": "What time should I leave?",
   "schema": ["WebApplication", "FAQPage"],
   "llms": {
     "section": "Tools",
     "label": "Leave time calculator",
     "order": 4.05,
-    "description": "A free calculator: subtract check-in or parking, the journey, getting ready and a margin from an arrival time. Nothing is stored or sent."
+    "description": "Find when to leave by working back from the time you need to arrive. Nothing you enter is saved."
   },
   "faq": [
     {
-      "q": "How is the leave time worked out?",
-      "a": "Start at the arrival time you typed. Subtract the minutes for arriving early, such as check-in or parking, then the journey, then getting ready, then the margin. The sum runs on your device. It does not fetch a route or live traffic."
+      "q": "How does this work?",
+      "a": "Put in the time you need to arrive. Then add the journey, how long it takes to get out the door, any parking or check-in, and a little extra buffer. The leave time shows straight away."
     },
     {
-      "q": "What if the leave time falls on the day before?",
-      "a": "When the minutes you subtract pass midnight, the result is the day before you arrive. An arrival at 00:20, with no check-in, a 30 minute journey, 10 minutes getting ready and a 5 minute margin, means leaving at 23:35 the day before."
+      "q": "What if it says the day before?",
+      "a": "You need to leave on the day before you arrive. For a 00:20 arrival, a 30 minute journey, 10 minutes to get out the door and 5 extra minutes, you would leave at 23:35 the day before."
     },
     {
-      "q": "Does this page save what I type?",
-      "a": "No. Nothing you enter is stored or sent. Closing the page clears the figures. The calculator has no account and does not contact a map service."
+      "q": "Is what I type saved?",
+      "a": "No. Nothing you enter is saved."
     },
     {
-      "q": "Can LessLate alarm me for this leave time?",
-      "a": "Yes. Leave by is free, and you type the time into the app yourself, because this page only opens the App Store. On the free plan, follow up reminders come every 2 minutes while you remain at your starting place. LessLate confirms departure after two consecutive readings more than 50 metres away, each accurate to 25 metres. It needs {{ios}} or later. No account is required."
+      "q": "Can LessLate ring at this time?",
+      "a": "Yes. LessLate is free on iPhone. It rings at the leave time you choose, and it follows up if you have not left yet. It needs {{ios}} or later. You do not need an account."
     }
   ]
 }
@@ -36,34 +36,32 @@
 <div class="wrap">
 <p class="overline">Free calculator</p>
 <h1>What time should I leave?</h1>
-<p class="lede">Your leave time is your arrival time, minus the journey, minus check-in or parking, minus getting ready, minus a margin. Enter your times below to work it out.</p>
+<p class="lede">Enter when you need to arrive, how long it takes to get there, and a few minutes to get out the door. The calculator works backwards to give you a clear leave time.</p>
 </div>
 </section>
 <div class="wrap leave-page">
 <section id="calculator">
-<h2>Your times</h2>
-<p>Change any figure and the leave time updates straight away. You type the journey yourself, so there is no map and no traffic lookup.</p>
 <form id="leave-calculator" class="leave-tool" autocomplete="off">
 <div class="leave-fields">
 <div class="leave-field">
-<label for="arrival">Arrival time</label>
+<label for="arrival">When do you need to arrive?</label>
 <input id="arrival" name="arrival" type="time" value="09:00" autocomplete="off" required>
-</div>
-<div class="leave-field">
-<label for="early">Arrive early by (check-in, parking) <span class="leave-unit">minutes</span></label>
-<input id="early" name="early" type="number" inputmode="numeric" min="0" max="10080" step="1" value="0" autocomplete="off">
 </div>
 <div class="leave-field">
 <label for="journey">Journey time <span class="leave-unit">minutes</span></label>
 <input id="journey" name="journey" type="number" inputmode="numeric" min="0" max="10080" step="1" value="30" autocomplete="off">
 </div>
 <div class="leave-field">
-<label for="ready">Getting ready to leave <span class="leave-unit">minutes</span></label>
-<input id="ready" name="ready" type="number" inputmode="numeric" min="0" max="10080" step="1" value="10" autocomplete="off">
+<label for="door">Getting out the door <span class="leave-unit">minutes</span></label>
+<input id="door" name="door" type="number" inputmode="numeric" min="0" max="10080" step="1" value="10" autocomplete="off">
 </div>
 <div class="leave-field">
-<label for="margin">Margin <span class="leave-unit">minutes</span></label>
-<input id="margin" name="margin" type="number" inputmode="numeric" min="0" max="10080" step="1" value="5" autocomplete="off">
+<label for="parking">Parking or check-in <span class="leave-unit">minutes</span></label>
+<input id="parking" name="parking" type="number" inputmode="numeric" min="0" max="10080" step="1" value="0" autocomplete="off">
+</div>
+<div class="leave-field">
+<label for="buffer">Extra buffer <span class="leave-unit">minutes</span></label>
+<input id="buffer" name="buffer" type="number" inputmode="numeric" min="0" max="10080" step="1" value="5" autocomplete="off">
 </div>
 </div>
 <div class="leave-panel" id="leave-panel">
@@ -73,26 +71,24 @@
 <span class="leave-clock time" id="leave-clock">08:15</span>
 <span class="leave-when" id="leave-when"></span>
 </p>
+<p class="leave-summary" id="leave-summary">45 minutes before <span class="time">09:00</span></p>
 <p class="leave-error" id="leave-error" hidden></p>
 </div>
-<ol class="leave-steps" id="leave-steps">
-<li>Start at <span class="time">09:00</span>.</li>
-<li>Minus 0 minutes for check-in or parking: <span class="time">09:00</span>.</li>
-<li>Minus 30 minutes for the journey: <span class="time">08:30</span>.</li>
-<li>Minus 10 minutes for getting ready: <span class="time">08:20</span>.</li>
-<li>Minus 5 minutes for the margin: <span class="time">08:15</span>.</li>
-</ol>
+<dl class="leave-rows" id="leave-rows">
+<div><dt>Journey</dt><dd>30 min</dd></div>
+<div><dt>Getting out the door</dt><dd>10 min</dd></div>
+<div><dt>Extra buffer</dt><dd>5 min</dd></div>
+</dl>
 <a class="button leave-cta" id="leave-cta" href="{{appStoreUrl}}">Set an alarm for <span class="time">08:15</span> with LessLate</a>
+<p class="leave-help">Free on iPhone. LessLate rings at your leave time and follows up if you have not left yet.</p>
 </div>
 </form>
-<p class="note">Nothing you enter is stored or sent.</p>
+<p class="note">Nothing you enter is saved.</p>
 </section>
 <section id="example">
-<h2>A worked example</h2>
-<p>These are the calculator's starting figures, written out so the sum can be read with scripts turned off.</p>
+<h2>Example: getting to work for 09:00</h2>
 <div class="callout">
-<p>Arrival is <span class="time">09:00</span>. Check-in and parking take 0 minutes, so the time stays <span class="time">09:00</span>. A journey of 30 minutes moves it to <span class="time">08:30</span>. Ten minutes to get out of the door moves it to <span class="time">08:20</span>. A margin of 5 minutes moves it to <span class="time">08:15</span>.</p>
-<p>Leave at <strong class="time">08:15</strong>.</p>
+<p>You need to be at work for <span class="time">09:00</span>. The journey takes 30 minutes, getting out the door takes 10, and you give yourself 5 extra minutes. Leave at <strong class="time">08:15</strong>.</p>
 </div>
 </section>
 <section id="questions">
@@ -100,15 +96,13 @@
 <ll-page-faq></ll-page-faq>
 </section>
 <section id="next">
-<h2>Use the time</h2>
-<p>The button opens LessLate on the App Store. It cannot fill the time in for you. On the free plan you set that alarm yourself with Leave by.</p>
+<h2>Ready to leave on time?</h2>
 <ul class="related">
 <li><a href="/late-for-work/">Late for work</a></li>
 <li><a href="/appointments-on-time/">Appointments on time</a></li>
 <li><a href="/morning-routine/">Morning routine</a></li>
 <li><a href="/compare/plain-alarm/">Plain iPhone alarm</a></li>
 </ul>
-<p>For the check that follows the alarm, read <a href="/how-it-works/#departure">how LessLate confirms you have left</a>.</p>
 <p class="updated">Last updated {{updated}}</p>
 </section>
 </div>

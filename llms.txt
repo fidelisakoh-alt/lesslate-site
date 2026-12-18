@@ -21,7 +21,7 @@
 
 ## Tools
 
-- [Leave time calculator](https://lesslate.app/what-time-should-i-leave/): A free calculator: subtract check-in or parking, the journey, getting ready and a margin from an arrival time. Nothing is stored or sent.
+- [Leave time calculator](https://lesslate.app/what-time-should-i-leave/): Find when to leave by working back from the time you need to arrive. Nothing you enter is saved.
 
 ## Guides
 
